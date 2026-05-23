@@ -1,0 +1,576 @@
+                         KEY PARAMETERS DRIVING TRANSISTOR DEGRADATION
+                               IN ADVANCED STRAINED SIGE CHANNELS
+               V. Huard1, C. Ndiaye1,2, M. Arabi1, N. Parihar3 X. Federspiel1, S. Mhira1,2, S. Mahapatra3 and A. Bravaix2
+                                  1
+                                    STMicroelectronics – 850 rue Jean Monnet 38926 Crolles, France
+                                  2
+                                    ISEN-REER, IM2NP, Place G. Pompidou, 83000 Toulon, France
+                             3
+                               Department of Electrical Engineering, IIT Bombay, Mumbai 400076, India
+                          phone: + 33(0)438922907 ; fax : + 33(0)438923227 ; email : vincent.huard@st.com
+
+Abstract— This paper proposes new physical explanations to
+explain altogether the impact of compressive strain, germanium                                       II.    DEVICE AND PROCESS SPLITS
+content (in channel) and nitrogen content (in gate stack). Both                        Devices used in our study were fabricated at
+compressive strain and Ge content impact on NBTI degradation                       STMicroelectronics Company. These are pMOSFETs
+is found to related to the modifications in the band structure in                  fabricated in 14nm Ultra-Thin Body (UTB) –FDSOI node
+the channel. Excellent agreement between theory and
+                                                                                   which are composed of a dual work-function gate-first High-K
+experimental results shed new light on the NBTI degradation
+                                                                                   Metal Gate (HKMG) integration, on a 6 nm-thick dual
+mechanism and the physics lying behind. Similarly, HCI
+degradation process dependences is well explained by the energy-                   SOI/cSiGe film with a 20nm (tBOX) thick-oxide (BOX) and a
+driven model.                                                                      dual in-situ doped SiGeB for N/P raised source-drain on
+                                                                                   channel (Fig. 1). Gate stack processing and the corresponding
+    Keywords- NBTI; HCI; compressive strain; BAT mode; enery-                      gate chemical composition were previously detailed in [9]. For
+driven model                                                                       this study, several process splits have been realized where both
+                                                                                   the Germaniun content in the channel is varied from 25% to
+                           I.     INTRODUCTION                                     35% (with one Silicon only for reference) and Nitrogen content
+                                                                                   in the stack (Low, Medium and High). These splits have been
+    In parallel to the FinFET technology scaling, there is now                     done to enable separating out the respective contribution of the
+a FDSOI technology scaling roadmap down to 12nm node for                           channel and the gate stack for the degradation modes under
+the time being. Among the various markets that FDSOI                               study.
+technology can serve the best, the automotive and IoT ones are
+the most interesting both for their technical challenges as well
+as the large expected growth.
+    In advanced nodes like FDSOI, it is now becoming a must-
+have to boost pMOS transistors speed by introducing strained
+Silicon-Germanium (SiGe) channels [1-4]. Due to the
+combined effect of Ge bandgap reduction and smaller in-plane
+effective mass due to uniaxial compressive strain along the
+channel [5], the mobility and the threshold voltage are
+improved and thus the performances.
+    On another hand, recent works had raised the modeling
+concern regarding the NBTI degradation modulation by both
+germanium (Ge) content [6] and mechanical strain [7].
+Though some basic understanding have been presented, like
+an increased Ge content is reducing the NBTI degradation, no
+                                                                                   Figure 1: PMOS transistor TEM cross-section in 14nm UTB-FDSOI CMOS
+physical explanation has been proposed so far.                                     technology used in this study.
+    This paper will propose new physical explanations to
+explain altogether the impact of mechanical strain, germanium                           III.   NBTI DEGRADATION AND UNIAXIAL COMPRESSIVE
+content and nitrogen content (in gate stack) on NBTI and HCI                                                    STRAIN IMPACT
+degradations in pMOS transistors. In a first part, the                                 The strained-SiGe channel (cSiGe) and SiGeB for source-
+experimental setup and silicon dataset will be presented. In a                     drain are used to enhance pMOS performance thanks to the
+second part, the role of the compressive strain will be                            intrinsic mechanical strain. cSiGe is realized before Shallow
+thoroughly described both experimentally and theoretically. In                     Trench Isolation (STI) patterning. The strain is measured by
+a third part, the role of Ge content in the channel and Nitrogen                   Nano-Beam Diffraction (NBD) technique and it is observed in
+content in the gate stack will be assessed both experimentally                     Fig. 2 that the strain tends to relax at the edges of the film. The
+and theoretically. Finally, HCI degradation modulation                             strain distribution from the NBD scan along the SiGe channel
+through these process changes will be explained using State-                       (25% of Germanium in this case). We can see that the strain is
+of-the-art energy-driven model [8].                                                relaxed and the relaxation increases as the transistor gets closer
+                                                                                   to the active edge (or STI) while it decreases far from the STI,
+                                                                                   inducing an increase in the uniaxial compressive strain.
+
+
+
+
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+978-1-5386-5479-8/18/$31.00        ©2018 IEEE                                                                                                            P-TX.4-1
+                                                                                                                                                                       -0.25
+                                                                                                Strain measured after STI brick
+                                                       0.4                                                                                                                            Fresh (no aging)
+
+
+
+
+  Strain ε xx m easured by N BD [% ]
+                                                                                                                                          pMOS threshold voltage (V)
+                                                                                                                                                                                      after DC stress
+                                                                                                                                                                        -0.3
+                                                                                                                                                                                      after recovery
+                                                       0.0                             Relaxation
+                                                                                                                                                                       -0.35
+
+                                                       -0.4
+                                                                                                                                                                        -0.4
+
+                                                       -0.8                                                                                                            -0.45        Projected Vth without mechanical strain
+                                                                  Fully strained Si0.75Ge0.25
+                                                       -1.2                                                                                                             -0.5
+                                                                                                                                                                                0          0.5        1        1.5         2         2.5
+                                                                                                                                                                                         Uniaxial compressive strain (GPa)
+                                                       -1.6                                                                       Figure 4: Vth linear variation with uniaxial compressive strain for fresh
+                                                              0     100 200 300 400 500 600 700 800                               situation (e.g. no aging) (blue), after NBTI degradation stress (orange) and
+                                                                                                                                  recovery (gray).
+                                                                              Distance from STI [nm]
+Figure 2: Strain is relaxed on active edge after STI formation as measured by
+nanobeam diffraction.                                                                                                                 Experimental data are reproduced by the model and for
+                                                                                                                                  different increased stress times in Fig. 4.
+    A model of the mechanical strain is established by using the
+stress model developed in [10]. The following model is
+described by the equation in Fig. 3, as initially proposed by                                                                                                               Projected Vth shift
+                                                                                                                                                                       80
+Bertholon [11] to explain the strain along the active length                                                                                                                without mechanical strain                 Time 1 - Voltage 1
+(lac).                                                                                                                                                                 70                                             Time 2 - Voltage 1
+
+
+
+
+                                                                                                                                    Treshold voltage shift (mV)
+                                                                                                                                                                                                                      Time 2 - Voltage 2
+                                                                                                                                                                       60
+
+                                                                                                                                                                       50
+                                                       2,5
+                                                                                                                                                                       40
+
+
+
+
+              Longitudinal Mechanical Stress σ (GPa)
+                                                       2,0                                                                                                             30
+
+                                                                                                                                                                       20
+                                                       1,5
+                                                                                                                                                                       10
+                                                       1,0                                                                                                             0
+                                                                                  Gate                                                                                      0            0.5         1          1.5            2           2.5
+                                                                       SA                       SB          SA=59nm
+                                                                                                                                                                                         Uniaxial compressive strain (GPa)
+                                                       0,5                                                  SA=80nm
+                                                                                         DRAI
+                                                                                         N                  SA=149nm              Figure 5: Vth shifts as function of uniaxial compressive strain for different
+                                                                              SOURCE                        SA=239nm              stress conditions (time and voltage).
+                                                       0,0                                                  SA=419nm
+                                                                       Length of active: Lac                SA=950nm
+
+                                                         0,0            0,2              0,4         0,6       0,8         1,0
+
+                                                                         Relative Position along the active                           The resulting Vth drifts show that the drifts are greater for
+Figure 3: Stress value along active position modelled for various SA with λ=                                                      small strain (i.e. small SA) while it is reduced for higher strain
+104nm and β= 0.124                                                                                                                (Fig. 5). This is coming from the fact that the strain sensitivity
+                                                                                                                                  is increased with NBTI degradation.
+   In [7], we had already reported that threshold voltage Vth
+presents a linear dependence with the compressive strain,                                                                             To quantify the strain induced pMOS threshold voltage
+which can be described by two terms, a first one without strain                                                                   shift, deformation potential theory is used to calculate hole
+dependence and a strain dependent part as expressed in (1).                                                                       affinity, bandgap narrowing and density of states as a function
+           ܸ௧௛ ሺܵ‫ܣ‬ǡ ܵ‫ܤ‬ሻ ൌ ܸ௧௛ ሺߪ ൌ Ͳሻ ൅ ܵ଴ Ǥ ߪ   (1)                                                                              of uniaxial compressive strain (inset in Fig. 6 from [5]).
+where S0 is the strain sensitivity (S0 in the range of 100-
+150mV/GPa) and ı is the strain amplitude.
+
+
+
+
+              Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                                                                                    P-TX.4-2
+                                                                                                                           In order to confirm this assumption, NBTI stress have been
+                                                                                                                       conducted on devices with different compressive strains by
+                                                                                                                       extracting the body coefficient m from two independent
+                                                                                                                       methodologies (Fig. 8). The first approach consists of
+                                           0.35                                                                        measuring the Vth changes with Body-Bias value and
+                                                               25% Ge
+
+
+
+
+         Treshold voltage difference (V)
+                                                                                                                       classically extract the body coefficient m value (left graph in
+                                               0.3             30% Ge
+                                                               34% Ge
+                                                                                                                       Fig. 8). The second approach consists of measuring the Vth
+                                           0.25                Theory                                                  changes with compressive strain and extract the body
+                                                                                                                       coefficient m value by the use of the equation in Fig. 6 (right
+                                               0.2                                                                     graph in Fig. 8).
+                                           0.15                                                                                                                          0                               0
+                                               0.1                                                                                                          -0.05
+
+
+
+
+                                                                                                                           Threshold Voltage (V)
+                                                                                                                                                                       -0.1
+                                           0.05
+                                                                                                                                                            -0.15
+                                                0
+                                                                                                                                                                       -0.2
+                                                     0         0.5       1         1.5       2        2.5       3
+                                                                Uniaxial compressive strain (GPa)                                                           -0.25
+                                                                                                                                                                                     m coefficient
+Figure 6: Vth linear variation with strain with respect to model proposed                                                                                              -0.3
+(inset from [5]).
+                                                                                                                                                            -0.35
+                                                                                                                                                                                                                         m coefficient
+                                                                                                                                                                       -0.4                              4
+    From the deformation parameters, it can be extracted that
+                                                                                                                                                                              0     1        2       3        0      1        2      3
+the threshold voltage shift is modelled as:                                                                                                                                       Body Bias (V)              Compressive Strain (GPa)
+                                            ே ሺ଴ሻ
+        ‫ݍ‬οܸ௧௛ ൌ ሺ݉ െ ͳሻǤ ቂο‫ܧ‬௚ ሺߪሻ ൅ ݇ܶǤ ሺ ೇሺఙሻሻቃ (2)                                                                Figure 8: Body coefficient m is experimentally extracted during stress from
+                                                                                                 ேೇ
+                                                                                                                       body-bias and compressive strain dependences, two independent ways.
+                 ο‫ܧ‬௚ ሺߪሻ ൌ െ͸Ǥͳͻ߳          (3)                                                                             By doing so, we have observed that the degradation (e.g.
+   where m is the body coefficient, Eg is the energy bandgap                                                           increase) of the body coefficient m is similar though it is
+and Nv the valence band density of states. Such modeling                                                               extracted through two different and independent methodologies
+enables to reproduce accurately the experimental Vth shift as                                                          (Fig. 9).
+measured on various Ge content for various compressive strain                                                                                                          1.4
+(Fig. 6).                                                                                                                                                                         from body-bias measurements
+
+
+
+
+                                                                                                                                     Body coefficient m increase (%)
+                                                                                                                                                                       1.2        from strain measurements
+    In this model, the only way to reproduce the NBTI
+degradation dependence on the compressive strain (e.g. the                                                                                                               1
+smaller the compressive strain, the higher the degradation [7])
+is by considering that the body coefficient m is increased after                                                                                                       0.8
+NBTI degradation. In the particular NBTI stress conditions
+(voltage and time) of Fig. 7, body coefficient m value must be                                                                                                         0.6
+changed from 1.26 (fresh situation) up to 1.283 to reproduce
+observed Vth drifts on three Ge content splits. This is explained                                                                                                      0.4
+by the additional term in the definition of body coefficient m
+                                                                                                                                                                       0.2
+due to Cit increase related to interface traps during NBTI stress.
+                                 70                                                                                                                                      0
+
+
+
+
+   Treshold voltage drift (mV)
+                                                                                                                                                                              0         20               40              60          80
+                                 60                                                  m = 1.26
+                                                                                                                                                                                                 Stress time (s)
+                                                                                                        Cit increase   Figure 9: Body coefficient increase, as measured by two independent methods
+                                 50
+                                                                                     m = 1.283                         (Fig. 9), is showing identical degradation confirming its role in NBTI
+                                 40
+                                                         25% Ge
+                                                                                                                       degradation sensitivity to the uniaxial compressive strain.
+                                                         30% Ge
+                                 30                      34% Ge
+
+                                 20
+                                                         25% Ge cst m
+                                                         30% Ge cst m                                                      This result confirms that the strain sensitivity increase
+                                                         34% Ge cst m                                                  during NBTI degradation is linked to the increase of the body
+                                 10                      25% Ge aged m
+                                                         30% Ge aged m                                                 coefficient m. Such increase is directly and physically linked to
+                                           0             34% Ge aged m                                                 Cit increase. Such body coefficient value increase translates
+                                               0         0.5         1       1.5         2   2.5       3               into a higher sensitivity to the compressive strain, as described
+                    Uniaxial compressive strain (GPa)                                                                  by the equation in Fig. 6. This study clarifies out the link
+Figure 7: Vth NBTI drift for Ge content & strain values explained by body
+                                                                                                                       between uniaxial compressive mechanical strain and NBTI
+coefficient m increase related to interface traps creation (and related Cit)
+                                                                                                                       degradation.
+
+
+
+
+        Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                                                                                  P-TX.4-3
+   It is worth mentioning that body coefficient increase is                                                                                                                                             80
+shown to present Ge and N content dependences and do                                                                                                                                                                     30%Ge HighN
+recover after stress (Fig. 10).                                                                                                                                                                         70               30%Ge LowN
+                                                                                                                                                                                                                         34%Ge LowN
+
+
+
+
+                                                                                                                                                                         Threshold voltage drift (mV)
+                                                                                                                                                                                                        60
+                                            2.5                                                                                                                                                                          25%Ge HighN
+                                                              30%Ge HighN
+                                                                                                                                                                                                        50
+                                                              30%Ge LowN
+
+
+
+
+          Body coefficient m increase (%)
+                                              2               34%Ge LowN                                                                                                                                40
+                                                              25%Ge HighN
+                                                                                                                                                                                                        30
+                                            1.5
+                                                                                                                                                                                                        20
+
+                                              1                                                                                                                                                         10
+
+                                                                                                                                                                                                         0
+                                            0.5                                                                                                                                                         0.000001 0.00001 0.0001                                        0.001    0.01          0.1      1                                    10     100     1000
+                                                                                                                                                                                                                                                                               Stress time (s)
+                                                                                                                                 Figure 12: Threshold voltage drift extracted in absence of mechanical strain
+                                              0                                                                                  (Fig. 4) showing dependence to Ge and Nitrogen content.
+                                             0.000001 0.00001 0.0001    0.001     0.01        0.1        1     10   100   1000
+                                                                                 Stress time (s)
+Figure 10: Body coefficient increase as a function of various process splits on                                                       In the BAT model, the Vth drift is composed of three
+Ge content and gate stack nitrogen content.                                                                                      independent components: Interface traps generation (Vit), Hole
+    We have also observed that the correlation between body                                                                      trapping in pre-existing defects (Vht) and Oxide traps
+coefficient m degradation and Vth drifts is not a unique function                                                                generation (Vot). Such decomposition has been done
+but does show some process dependence (Fig. 11).                                                                                 successfully on the four process splits enabling accurate
+                                            2.5                                                                                  stress/recovery dynamics (Fig. 13-14) and voltage acceleration
+                                                          30%Ge HighN                                                            factors (Fig. 15-16).
+                                                                                                             Ge content
+                                                          30%Ge LowN
+                                             2
+
+
+
+
+    Body coefficient increase (%)
+                                                          34%Ge LowN                                                                                                                                         30% Ge / Low N / 125C                                                                 34% Ge / Low N / 125C
+                                                                                                                                                            100                                                        80                                                                                    80
+                                                          25%Ge HighN                                                                                                    Log                            1.7V DC stress    0V recovery                         Lin                      Log    1.7V DC stress    0V recovery                 Lin
+                                                                                                                                                                                                                       70          Vot                                                                       70          Vot
+                                            1.5                                                                                                                                                                                    Vht                                                                                   Vht
+
+
+
+
+                                                                                                                                 Threshold voltage drift (mV)                                                            Threshold voltage drift (mV)                                                       Threshold voltage drift (mV)
+                                                                                                                                                                                                                       60          Vit                                                                       60          Vit
+                                                                                                                                                                                                                                   Vt                                                                                    Vt
+                                                      N content                                                                                                                                                        50         silicon                                                                    50         silicon
+                                             1
+                                                                                                                                                                        10                                                                                40                                                                                40
+
+                                                                                                                                                                                                                                                          30                                                                                30
+
+                                            0.5                                                                                                                                                                                                           20                                                                                20
+
+                                                                                                                                                                                                                                                          10                                                                                10
+
+                                             0                                                                                                                           1                                                                                    0                                                                             0
+                                                                                                                                                                                                             Stress time Log                                        Recovery time Log           Stress time Log                                   Recovery time Log
+                                                  0      10       20        30           40         50        60    70     80
+                                                                       Threshold voltage drift (mV)
+Figure 11: Correlation between threshold voltage drift (x-axis) and body                                                         Figure 13: ΔVt drifts for stress and recovery with different Ge content
+coefficient degradation (y-axis) as function of Ge and N content.                                                                (channel dependence) and BAT simulations results.
+
+                   IV.                                NBTI DEGRADATION AND PROCESS DEPENDENCES
+                                                                                                                                                                                                             30% Ge / High N / 125C                                                                30% Ge / Low N / 125C
+    In this part, we want to study the channel Ge and gate N                                                                                                        100                                                80                                                                                    80
+                                                                                                                                     Log                                                                1.7V DC stress    0V recovery                         Lin                             1.7V DC stress    0V recovery
+content impact on NBTI degradation. The goal here is to enable                                                                                                                                                         70          Vot
+                                                                                                                                                                                                                                                                                        Log
+                                                                                                                                                                                                                                                                                                             70          Vot
+                                                                                                                                                                                                                                                                                                                                            Lin
+
+new measurements to allow selecting the most relevant                                                                                                                                                                              Vht                                                                                   Vht
+
+
+
+
+                                                                                                                                         Threshold voltage drift (mV)                                                          Threshold voltage drift (mV)                                                  Threshold voltage drift (mV)
+                                                                                                                                                                                                                       60          Vit                                                                       60          V  it
+theoretical models. In order to get rid of uniaxial compressive                                                                                                                                                                    Vt
+                                                                                                                                                                                                                                  silicon
+                                                                                                                                                                                                                                                                                                                         Vt
+                                                                                                                                                                                                                                                                                                                        silicon
+strain impact, the experimental Vth drift will be extrapolated to
+                                                                                                                                                                                                                       50                                                                                    50
+
+
+no compressive strain situation (Fig. 5). The experimental                                                                                                              10                                                                                    40                                                                            40
+
+results are summarized in Fig. 12 for the Vth drift. One of the                                                                                                                                                                                               30                                                                            30
+
+conclusions which can be quickly drawn from the results is that                                                                                                                                                                                               20                                                                            20
+
+both channel (Ge content) and gate (N content) are both                                                                                                                                                                                                       10                                                                            10
+influencing the NBTI degradation. Such results imply that                                                                                                                    1                                                                                 0                                                                             0
+models which are inferring only gate dependence, such as Gate                                                                                                                                                Stress time Log                                        Recovery time Log           Stress time Log                                   Recovery time Log
+
+Hydrogen Release [12] cannot explain such results, especially
+                                                                                                                                 Figure 14: ΔVt drifts for stress and recovery with different N content (gate
+the channel dependence. In this work, we will be modeling the                                                                    dependence) and BAT simulations results.
+Ge and N content impact on NBTI degradation through the
+usage to the BAT model [13-14]. The goal here is to see if the
+physical modeling behind this model can explain with rigorous
+assumptions the various process dependences explored here.
+
+
+
+
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                                                                                                                                                                                                         P-TX.4-4
+                                                                                                         decreasing with increase of Ge content. This behavior confirms
+                                                                                                         that Nit creation is not linked to what happens in the gate thus
+
+
+
+
+             Threshold Voltage drift (a.u.)
+                                                        DC Stress                                        discarding the GSHR model [12]. On another hand, this
+                                                                                                         behavior is explained by interface traps generation physics
+                                                                                                         [15]. kF10 is depending on out-of-plane effective hole mass and
+                                                                                                         on the tunneling barrier φB. For strained SiGe channel, the
+                                                                                                         valence band splitting due to loss of symmetry promotes the
+                                                                                     Experimental Data   light hole band upwards (Fig. 6, inset), reducing in-plane
+                                                                                     ΔVT
+                                                                                     ΔVOT
+                                                                                                         effective mass. Another hand, out-of-plane mass (that matters
+                                                                                     ΔVIT                for trapping and interference with interfacial layer) is increased
+                                                                                     ΔVHT                up to 0.27m0 for pure silicon (0.13m0 for pure Ge). Fig. 18
+                                                                                                         shows that the theoretical dependence of KF10 is in excellent
+                                                       1.4V         Stress Voltage            2.4V       agreement with the experimental results. This an additional
+Figure 15: Comparison between experimental results and simulation for                                    proof that the BAT model does have a predictive capability.
+30%Ge/LowN for different stress voltages under DC stress.
+                                                                                                                                                                                         Interface traps generation
+
+                                                                                                                           100                                                           Si-H + h+ Æ (kF1) Æ Si+ + H
+
+
+                                                                                                                                                        Silicon channel                                 Æ
+
+
+
+
+                      Threshold Voltage drift (a.u.)
+                                                                                                                                                                             SiGe channel with uniaxial Compressive strain
+
+
+
+
+                                                                                                           kF10 value (a.u.)
+                                                          AC Stress
+                                                                                                                                  10                                         Band splitting Æ Light Hole band dominates
+                                                                                                                                                                             Out-of-plane effective mass    independent of strain
+                                                                                                                                                                                             (Si) = 0.27     (Ge) = 0.27
+                                                                                                                                                                                increases with valence band offset: 0.584.%Ge (ev)
+
+
+                                                                                 Experimental                                             1
+                                                                                 ΔVT
+                                                                                 ΔVIT                                                                                    SiGe channels
+                                                                                 ΔVOT                                                                       Theory
+                                                                                                                               0.1
+                                                                                                                                                   0          10        20          30             40             50
+                                                       1.4V         Stress Voltage            2.4V
+                                                                                                                                                                        %Ge Content
+Figure 16: Comparison between experimental results and simulation for                                    Figure 18: Experimental evolution of the Nit prefactor (kF10) vs Ge content
+30%Ge/LowN for different stress voltages under AC stress.                                                and comparison with theory.
+
+
+    The process dependence is here captured only by two
+parameters: the interface traps generation prefactor (kF10) and                                                                                     V.      HCI DEGRADATION AND STRAIN IMPACT
+the oxide trap generation prefactor. The dependence of these                                                 In this part, we want to study the impact of the uniaxial
+parameters with the process splits is summarized in Fig. 17.                                             compressive strain on the HCI degradation. Mechanical strain
+Hole trapping has been found to be negligible.                                                           is added to provide more drive current and as such more HCI
+                                                                                                         degradation is expected. It is rather important to model such
+                                                                                                         behavior to model it properly. For that purpose, a large dataset
+                                                                                                         of pMOS transistors have been stressed under HCI conditions
+                                                                                                         with various Vg/Vd conditions at 125C for a given layout (Fig.
+                                                                                                         19).
+                                                                                                                                                  100
+
+
+
+
+                                                                                                                          Idlin degradation (%)
+                                                                                                                                                   10
+
+
+
+
+                                                                                                                                                    1
+
+                                                                                                                                                                                             W = 0.17um
+Figure 17: Fitting parameters, Nit (kF10) and Not generation rate dependence                                                                                                                 L = 0.02um
+with %Ge (channel) and N content (gate).
+                                                                                                                                                  0.1
+                                                                                                                                                        1          10           100                1000                10000
+                                                                                                                                                                             Time[s]
+    For Not generation, the value is linked to the amount of                                             Figure 19: Linear drain current degradation for different Vg/Vd HCI
+nitrogen. The greater the N content, the greater Not generation.                                         conditions at 125C on pMOS transistors
+For Nit generation, prefactor kF10 is found insensitive to the                                               Such dataset is used to extract the parameters of the energy-
+presence of nitrogen for a given Ge content. Otherwise, it is                                            driven model as introduced in [8] (Fig. 20).
+
+
+
+
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                                                                         P-TX.4-5
+                                                                                             Even NBTI-HCI coupling factors remained unchanged with
+                                                                                          Vg/Vd and SA conditions (Fig. 23).
+                                                                                                                       7
+                                                                                                                               SA=59nm    NBTI         HCI
+
+
+
+
+                                                                                               Idlin degradation (%)
+                                                                                                                       6       W=0.17um                                 No interaction
+                                                                                                                               L=0.02um
+                                                                                                                       5
+                                                                                                                                                                        Silicon Vg=Vd=V2
+                                                                                                                       4
+                                                                                                                                                                        Full interaction
+                                                                                                                       3
+                                                                                                                                                                   Silicon Vg=V2 > Vd=V1
+                                                                                                                                           οܾ‫ ݅ݐ‬ൌ ‫ ݅ݐܾܰ ݐ ݅ݐܾܣ‬
+                                                                                                                       2                                           Silicon Vg=V1 < Vd=V2
+                                                                                                                                           ο݄ܿ݅ ൌ ‫݅ܿ ݄ܰ ݐ ݄݅ܿܣ‬
+                                                                                                                       1
+                                                                                                                               οሶ݄ܿ݅ ൌ ‫ ݄݅ܿܣ‬ሺͳȀ݄ܰ ܿ݅ ሻ ൈ ݄ܰܿ݅ ሺο݄ܿ݅ ൅ ߙοܾ‫ ݅ݐ‬ሻሺͳെͳȀ݄ܰ ܿ݅ ሻ
+                                                                                                                       0
+                                                                                                                           0          50         100         150     200       250         300
+                                                                                                                                                   Stress time (s)
+                                                                                          Figure 23: BTI-HCI interaction partial (α=0.45) and similar for various
+                                                                                          Vg/Vd and SA layout configurations.
+Figure 20: Experiments vs Model show good agreement on all Vg/Vd
+conditions range.
+                                                                                                                                            VI.        CONCLUSIONS
+   After that, HCI degradation data is collected on various                                   This work for the first time explains quantitatively the
+pMOS with different SA layout configurations. The observed                                impact of compressive strain and Ge content on NBTI
+behavior shows an opposite trend than NBTI, e.g. with                                     degradation in advanced CMOS nodes. The modeling
+enhanced degradation for larger strain (Fig. 21).                                         framework initially proposed by IIT Bombay [13-14] reveals
+                                                                                          that it can accurately capture physics-related features of NBTI
+                               10
+                                                                                          degradation including Channel and Gate process dependencies.
+                                                           SA increase                    Though this work has been led on 14nm FDSOI nodes, the
+
+
+
+
+  Idlin degradation (%)
+                                                                                          results can be extended to any transistors, bulk of FinFET.
+                                                                                          These results pave the way to a better modeling of the layout
+                                                                                          effect on NBTI degradation, as started in the reference work
+                                1                                                         [7]. On another hand, same process dependencies have an
+                                                                                          impact on HCI degradation which is also fully explained by the
+                                                                                          physical energy-driven model introduced in [8]. Overall, this
+                                                                                          study brings strong elements to support the two driving models
+                                                                                          (BAT model for NBTI degradation and Energy-driven model
+                               0.1                                                        for HCI degradation) as well as large experimental dataset,
+                                     1                         10                   100   which can be used to demonstrate the robustness of newly
+                                                           Time[s]                        proposed modeling framework.
+Figure 21: HCI degradation on pMOS transistors is enhanced for SA increase.
+    This behavior is reproduced by energy-driven model using
+the set of parameters extracted previously on one single SA                                                                                      REFERENCES
+(Fig. 22).                                                                                [1] N. Collaert et al., IEEE ESSDERC, 2002
+                                                                                          [2] P. Mahji et al., IEEE EDL, 2008.
+                               14                                                         [3] N. Tamura et al., IEEE IWJT, 2008
+                                         SA increase                             Theory   [4] R. Berthelon et al., IEEE VLSI technology Symposium, 2016
+                               12
+                                                                                          [5] S.E. Thompson et al., IEEE IEDM, 2004
+
+
+
+
+       Idlin degradation (%)
+                                                                                          [6] J. Franco et al, IEEE International Reliability Physics Symposium, 2010
+                               10
+                                                                                          [7] C. Ndiaye et al., IEEE International Reliability Physics Symposium, 2010
+                                                                                          [8] W. Arfaoui et al., IEEE International Reliability Physics Symposium, 2014
+                                8
+                                                                                          [9] O. Weber at al., IEEE ICICDT, 2014
+                                                                                          [10] T. Poiroux et al., MOS-AK Workshop, Grenoble, 2015.
+                                6         n     B     p
+                                                                                          [11] R. Bertholon et al., IEEE EUROSOI-ULIS, 2016
+                                         0.35   2     3
+                                4                                                         [12] T. Grasser et al., IEEE IEDM, 2015
+                                                                                          [13] N. Parihar et al., Transactions on Electron Devices, Feb 2018
+                                2
+                                                                                          [14] N. Parihar et al., IEEE IEDM, 2017
+                                0                                                         [15] Islam, Transactions on Electron Devices, 2007
+                                                Time-zero Linear drain current
+Figure 22: HCI degradation is enhanced for SA increase. Behaviour explained
+by theoretical model.
+
+
+
+
+         Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:01 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                                      P-TX.4-6
+

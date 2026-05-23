@@ -1,0 +1,538 @@
+    BTI Reliability of high-mobility channel devices:
+                  SiGe, Ge and InGaAs
+ J. Franco*, B. Kaczer, Ph.J. Roussel, M. Cho, T. Grasser1, J. Mitard, H. Arimura, L. Witters, D. Cott, N. Waldron, D. Zhou,
+   A. Vais, D. Lin, A. Alian, M.A. Pourghaderi, K. Martens, S. Sioncke, N. Collaert, A. Thean, M. Heyns, G. Groeseneken2
+        imec, Leuven – Belgium, 1Technische Universität Wien – Austria, 2also KU Leuven – Belgium, *Jacopo.Franco@imec.be
+
+
+                                                                         (Invited Paper)
+
+
+
+     Abstract—We present a review of our recent studies of BTI in                     devices with Al2O3 gate dielectric (Fig. 1c), highlighting the
+ FET devices fabricated in different material systems, highlighting                   reliability opportunities and challenges of each device family.
+ the reliability opportunities and challenges of each device family.
+ We discuss first the intrinsic reliability improvement offered by                                                        II. SUPERIOR NBTI OF SIGE PMOS
+ SiGe and Ge pMOS technologies when a Si cap is used to
+ passivate the channel and to fabricate a standard SiO 2/HfO2 gate                        Already in 2009 [4-5], we have observed that SiGe pMOS
+ stack. We ascribe this superior reliability to a reduced interaction                 offer improved NBTI reliability. The device lifetime was
+ of channel holes with oxide defects, thanks to a favorable energy                    observed to be significantly improved by increasing the Ge
+ alignment of the (Si)Ge Fermi level to the dielectric stack. We                      fraction in the channel (Fig. 2a), by employing thicker (i.e.,
+ discuss gate stack optimization (Ge fraction, quantum well and Si                    wider) quantum wells (Fig. 2b), and by minimizing the Si cap
+ cap thicknesses, channel strain engineering) for maximum BTI                         thickness (Fig. 2c). By combining these three gate stack
+ reliability, and we propose a simple model able to reproduce all                     optimizations, ultra-thin EOT devices with sufficient NBTI
+ the experimental trends. We then invoke the model to understand                      reliability were demonstrated both in Gate First and Gate Last
+ the excessive BTI in other high-mobility channel gate stacks, as                     integration schemes (Fig. 3) [6]. While NBTI time- and
+ Ge/GeOx/high-k and InGaAs/high-k. Finally we discuss how to                          temperature-dependences were observed to be in line with Si
+ pursue a reduction of charge trapping in alternative material                        (not shown) [7], an enhanced voltage dependence was
+ systems in order to boost the device reliability.                                    identified as the key difference in the degradation kinetics of
+                                                                                      SiGe devices, yielding significantly reduced 'Vth at low
+     Keywords—BTI, High-Mobility, SiGe, Ge, InGaAs, Reliability
+                                                                                      operating voltages of relevance (Fig. 4).
+                                                                                          We have ascribed the reduced NBTI and the beneficially
+                           I. INTRODUCTION                                            strong voltage dependence to a favorable misalignment of the
+     Due to the ever increasing electric fields in scaled CMOS                        channel Fermi level (i.e., SiGe Ev) and defect levels in the
+ devices, reliability is becoming a showstopper for further
+ scaled nodes [1]. The traditional 10 year device operation
+                                                                                                              108                  10Y
+ cannot be generally guaranteed anymore, mainly due to Bias
+ Temperature Instability (BTI) inducing severe threshold                                                                     Si cap=1.3nm        Si cap=1.3nm                 QW=5nm
+
+
+
+
+                                                                                         Time to 30mV shift (s)
+                                                                                                                                 QW=7nm             Si0.45Ge0.55             Si0.45Ge0.55
+ voltage shift ('Vth) by oxide defect charging and interface state                                            106
+ generation [2]. Meanwhile, high-mobility channels are
+                                                                                                                                     (a)                    (b)                      (c)
+ emerging as frontrunners for maintaining the usual pace of                                                   104
+ performance enhancement in next technology nodes [3]. Here
+ we review our studies of BTI in SiGe and Ge devices with SiO2                                                102
+ interfacial layer (IL) obtained by oxidation of an epitaxially                                                                                                    Si cap
+                                                                                                                     Ge                     QW
+ grown Si cap (Fig.1a), Ge devices with GeOx IL (fabricated by                                                100      0%                     3nm
+                                                                                                                                                                    0.65nm
+                                                                                                                                                                    1nm
+ thermal or plasma enhanced oxidation, Fig. 1b) and InGaAs                                                             45%                    5nm                   1.3nm
+                                                                                                                       55%                    7nm                   2nm
+                                                                                                              10-2
+                      TiN                                                                                         0.4 0.8 1.2 1.6 2 0.8 1.2 1.6            2 0.8   1.2      1.6      2
+  (a)                 HfO2                       TiN        (c)         Al
+                                    (b)                                                                              |VGstress-Vth0| (V) |VGstress-Vth0| (V)     |VGstress-Vth0| (V)
+                      SiO2 IL                   High-k               Al2O3
+                            Si    Plasma Ox.
+                            cap
+           (Si)Ge                              thin Al2O3         In0.53Ga0.47As           Figure 2: NBTI times to failure of Si-passivated SiGe devices as a
+                                                 GeOx                                        function of gate overdrive for varying (a) Ge content, (b) QW
+            Si                                   Ge                    InP                 thickness, (c) Si cap thickness. The NBTI robustness is boosted by
+                                                                                         increasing the Ge fraction, increasing the quantum well thickness and
+    Figure 1: Gate stack schematics of (a) Si-passivated (Si)Ge devices,                reducing the Si cap thickness. Note that a reduced Si cap thickness also
+          (b) GeOx-based Ge devices, (c) InGaAs/Al2O3 devices.                                                      enables Tinv scaling.
+
+
+
+
+2014 IIRW FINAL REPORT                                            978-1-4799-7274-6/14/$31.00 ©2014 IEEE                                                                                    53
+     Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:05:29 UTC from IEEE Xplore. Restrictions apply.
+Franco et al.                                                                                                                                                                                         (Invited) BTI reliability of high-mobility channel devices
+
+                                              1
+                                                                                                                                                     device contains a Poisson-distributed number of oxide defects,
+
+
+
+
+                        Max. |VG-Vth| [V]
+                                            0.8                                                                                                      with mean value ‫ۦ‬NTۧ. Each charged oxide defect induces an
+                                                          Si0.45Ge0.55
+                                                                                                                                                     exponentially-distributed 'Vth, determined by the electrostatic
+                                            0.6                                                                                                      interaction of the trapped charge with the underlying
+                                                                                                                          Si
+                                                                                                                                                     percolative channel conduction induced by, e.g., random
+                                            0.4        HKF NBTI optimized                                                                            dopant distribution [10]. In line with large area NBTI results,
+                                                       MIPS NBTI optimized                                                                           nanoscale SiGe devices with optimized gate stack show a
+                                            0.2                                                                                                      reduced mean number of charging/discharging traps ‫ۦ‬NTۧ(Fig.
+                                                                                                                                                     5a), since a reduced number of oxide defect levels is
+                                              0                                                                                                      energetically favourable for carrier trapping. Moreover, a
+                                                   4      6         8                               10      12     14      16       18
+                                                                                                                                                     reduced average single-defect-induced 'Vth (K) is also
+                                                               Tinv (≈EOT+4Å) [Å]                                                                    observed (Fig. 5b) since oxide defects close to the channel (i.e.,
+       Figure 3: Maximum operating overdrive (Vop) for 10 year operation                                                                             the ones with the largest electrostatic impact) are the least
+      (T=125°C, failure criterion ΔVth=30mV) vs. Tinv (evaluated at VG=Vth-                                                                          energetically favourable for trapping holes from the SiGe
+      0.6V). A high Ge fraction (55%) in a 6.5nm thick channel, combined                                                                             channel (cf. Fig. 4a) [11]. Since the median NBTI Vth-shift in a
+        with a thin Si cap (0.8nm) boost Vop to meet the target VDD at ultra-                                                                        population of nominally identical nanoscale devices is given by
+       thin EOT. The results were reproduced for different process thermal                                                                           ‫∆ۦ‬Vth(t)ۧ=‫ۦ‬NT(t)ۧ*η, and its variance is σ2∆Vth=2η2‫ۦ‬NT(t)ۧ [10],
+            budgets, both in Gate First and Gate Last integration flows.
+                                                                                                                                                     the optimized SiGe channel technology promises a dramatic
+                                                                                                                                                     reliability improvement when considering a realistic population
+                                                                                                      0.1           J                                of billions of devices (Fig. 5c).
+          (a)                                                                                               'Vth v Eox  t stress
+                                                                                                                           n
+                                                                                                                                              (c)
+
+
+
+
+                                                                'Vth(tstress=1s) [V]
+                      EVS
+           EF
+                                                                                                                J d3                                                                        90x35nm2
+                                                                                                                                                                                            Si0.45Ge0.55, QW=5nm
+                                                                                                                                                                                                                                2
+
+
+                                                                                                                                                                                            T=25°C,
+                                                                                                                                                                                10          tcharging=100s
+                                                                                                     0.01                                                                                                                  1.5
+
+                                                                                                                J ~ 4.4
+                                                                                                                                                                             ‫ۦ‬NTۧ                                        η/η0
+
+
+
+
+                                                                      NBTI power law prefactor =
+          Si     SiGe           Si SiO2            HfO2   MG                                                                                                                                                                    1
+                                                                                                                                                                                                                                                 q     qTinv
+                                                                                                                                                                                    1                                                      K0
+                                                                                                                                                                                                                                                Cox H 0H rWLeff
+     (b)                                                                                            0.001                                J ~ 5.8                                            Undoped Si Ref.
+                                                                                                                                                                                                                           0.5                Undoped Si Ref.
+                      EVS                                                                                                                                                                   Si cap 2nm
+                                                                                                                                                                                                                                              SiGe 55%, IL1
+                                                                                                                                                                                            Si cap 1.3nm
+          EF                                                                                                     Si ref.            Sicap 2nm                                                                                                 SiGe 55%, IL2
+                                                                                                                                                                                            Si cap 1nm
+                                                                                                                 Sicap 1.3nm        Sicap 1nm                                                                      (a)
+                                                                                                                                                                                            Si cap 0.65nm                                                   (b)
+                                                                                                                 Sicap 0.65nm       IBM SiGe                                   0.1                                              0
+                                                                                                                 NUS GeSn                                                               3                            30             0.5   1      1.5        2
+                                                                                                   0.0001                                                                               Charging Eox [MV/cm]                              Si cap [nm]
+                                                                                                            4                  8         12     16
+                                                                                                      Equivalent Eox~Vov /CET [MV/cm]                                                                                                                             (c)
+     Si        SiGe   Si                    SiO2   HfO2   MG
+
+
+        Figure 4: (a) Fewer oxide defects are energetically favorable for
+
+
+                                                                                                                                                              Quantile [σ]
+      trapping channel holes, thanks to the higher Fermi level in SiGe. (b)
+       The additional voltage drop over a thicker Si cap lowers the Fermi
+       level in the channel (when benchmarking at constant electric field)
+       and in turn, more oxide defects become energetically favorable for
+      hole trapping. This model readily explains (c) the reduced NBTI and
+        the stronger voltage-dependence in SiGe pMOS with thin Si cap.
+      Note: the key voltage-dependence signature is observed also in SiGe
+      data by IBM [8] and GeSn data by NUS [9] with similar gate stacks.
+
+
+  SiO2/HfO2 dielectric stack (Fig. 4a)—at low voltages, the oxide                                                                                     Figure 5: (a) Optimized nanoscale SiGe devices show reduced average
+  defect levels are energetically unfavorable for trapping channel                                                                                        number of charging/discharging defects per device ‫ۦ‬NTۧ (note the
+  holes. However, the reliability advantage is partially lost if a                                                                                     stronger field acceleration consistent with large area NBTI), and (b) a
+  thick Si cap is used: this was ascribed to the ‘spill-over’ of                                                                                      reduced average single-defect-induced ∆Vth (η, here normalized by the
+  holes into the this Si cap and to the additional voltage drop on                                                                                      electrostatic of a single charge η0=q/Cox). (c) Calculated fractions of
+  the cap (note: BTI is benchmarked at constant electric field)                                                                                            working devices after 10 year continuous operation at varying
+  which ‘pushes down’ the channel Fermi level, and in turn                                                                                            operating voltages [11]. A dramatic improvement of the distributions is
+  reduces the energy decoupling between holes and oxide defect                                                                                          apparent for SiGe devices with reduced Si cap thickness. Note: large
+                                                                                                                                                       area device lifetime would appear in this plot as a vertical dashed line
+  levels (Fig. 4b) [7].                                                                                                                                 (whole population fails above maximum allowed operating voltage,
+      This favorable carrier/defect energy misalignment is                                                                                                 while it passes for lower voltages) with the same median value
+  expected to yield a dramatically reduced time-dependent                                                                                                  (Probit=0) of the respective nanoscale device distribution. The
+  variability in large populations of nanoscale SiGe devices.                                                                                                reliability improvement observed in large area SiGe devices
+  With ever-decreasing device size, the number of oxide defects                                                                                             (demarcated by the solid arrow at Probit=0) is expected to be
+  in each device reduces to numerable levels. Each nanoscale                                                                                               magnified at high percentiles (demarcated by the dotted arrow).
+
+
+
+54        Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:05:29 UTC from IEEE Xplore.2014 IIRW FINAL
+                                                                                                                                                   Restrictions apply.REPORT
+(Invited) BTI reliability of high-mobility channel devices                                                                                                                                                                                                                                                                     Franco et al.
+
+                                                          III.         BTI IN GE DEVICES                                                                              maximum operating voltage for 10 year reliability (Fig. 7, red
+                                                                                                                                                                      symbols). The pMOS hysteresis is observed to be almost
+       The simple defect band alignment model can readily                                                                                                             independent of the IL thickness, while a reduced (but still
+   explain both the further reduced charge trapping and the                                                                                                           excessive) hysteresis is observed by increasing the IL thickness
+   stronger NBTI voltage-dependence observed in Ge pMOS                                                                                                               in nMOS (Fig. 9). These observations suggest the presence of
+   (Fig. 6): larger energy decoupling of the channel holes with                                                                                                       excessive hole trapping centers within the GeOx IL, while the
+   respect to the oxide defect levels is obtained, thanks to                                                                                                          largest density of electron traps is located in the high-k.
+   additional valence band offset in Ge as compared to SiGe (Fig.
+   6a). Channel strain engineering results in an additional                                                                                                                                                                                                                        Si pMOS trend
+   reliability improvement by shifting further the Ge Ev toward                                                                                                                                                            2.6
+
+
+
+
+                                                                                                                                                                                          BTI max. |VG-Vth0| for 10Y [V]
+                                                                                                                                                                                                                                                                                   SiGe (Si cap)
+                                                                                                                                                                                                                           2.4
+   higher energies. As a consequence, Ge pMOS with Si                                                                                                                                                                      2.2
+                                                                                                                                                                                                                                                                                   finFET SiGe (Si cap)
+                                                                                                                                                                                                                                                                                   r-Ge (Si cap)
+                                                                                                                                                                                                                                                                                                                    pMOS
+                                                                                                                                                                                                                             2
+   passivation and SiO2/HfO2 dielectric stack have been observed                                                                                                                                                           1.8
+                                                                                                                                                                                                                                                                                   s-Ge SRB (Si cap)
+                                                                                                                                                                                                                                                                                   finFET s-Ge SRB (Si cap)
+   to consistently yield superior NBTI reliability as compared to                                                                                                                                                          1.6
+                                                                                                                                                                                                                                                                                   r-Ge (GeOx)
+                                                                                                                                                                                                                           1.4
+   their Si and SiGe counterparts, both in planar and finFET                                                                                                                                                               1.2
+                                                                                                                                                                                                                                                                                   finFET s-Ge SRB (GeOx)
+                                                                                                                                                                                                                                                                                   Si nMOS trend
+   architectures (Fig. 7, green open) [10]. We note that sufficient,                                                                                                                                                         1
+                                                                                                                                                                                                                                                                                                                    nMOS
+                                                                                                                                                                                                                                                                                   r-Ge (Si cap)
+                                                                                                                                                                                                                           0.8
+   Si-like PBTI reliability can be obtained in Ge nMOS by the                                                                                                                                                              0.6
+                                                                                                                                                                                                                                                                                   r-Ge (GeOx)
+                                                                                                                                                                                                                                                                                   InGaAs (Al2O3)
+   same Si cap approach (Fig. 7, green solid); however, the                                                                                                                                                                0.4
+                                                                                                                                                                                                                           0.2
+   performance of such nFETs is currently limited by large                                                                                                                                                                   0
+   interface state density (Dit) close to the Ge conduction band                                                                                                                                                                 0.8       1.2     1.6       2        2.4          2.8        3.2         3.6
+                                                                                                                                                                                                                                                            CET [nm]
+   energy (Ec) [13] and by spill-over of channel electrons into the
+   Si cap due to insufficient Ec offset between Ge and Si. While                                                                                                            Figure 7: Benchmark plot of maximum allowable overdrive for
+                                                                                                                                                                          advanced CMOS technologies. NBTI limits Si pMOS reliability at
+   the Si cap approach yields superior pMOS and sufficient
+                                                                                                                                                                          CET<1.4nm, while PBTI can be mitigated by high-k optimization
+   nMOS reliabilities, it involves additional process complexity                                                                                                           (error bars on the Si nMOS solid trendline represent optimization
+   (namely epitaxy) and induces a fin pitch scaling penalty.                                                                                                             range). Si-passivation of (Si)Ge channels with SiO2/HfO2 dielectric
+   Alternative Ge gate stack approaches based on GeOx IL are                                                                                                            stack yields superb pMOS reliability (SiGeÆrelaxed-GeÆstrained-
+   therefore also being investigated. Such approaches have been                                                                                                              Ge, both planar and finFETs) and sufficient nMOS reliability
+   shown to yield good interface quality and performance                                                                                                                 (relaxed-Ge). Alternative gate stacks based on GeOx IL obtained by
+   enhancement for both pMOS and nMOS [14]. However, severe                                                                                                             thermal or plasma oxidation through a thin Al2O3 capping layer [14]
+   hysteresis is observed in the I-V and C-V characteristics of such                                                                                                      yield poor CMOS reliability, similar to InGaAs n-channel devices
+   devices due to excessive oxide (border) traps charging and                                                                                                                                with Al2O3 gate dielectric [15].
+   discharging (Fig. 8), which also dramatically limit the                                                                                                                               Ge/GeOx/hk
+                                                                                                                                                                                         nMOS
+                                                                                                                                                                                                                                                                       Ge/GeOx/hk
+                                                                                                                                                                                                                                                                           pMOS
+                                                                                                                                                                                                                                                                                                     InGaAs/Al2O3
+                                                                                                                                                                                                                                                                                                     nMOS
+                                                                                                                                                                                         CET~1.5nm                                                                     CET~1.5nm                     CET~5nm
+
+
+
+
+                                                                                                                                                                         ID [a.u.]
+                                                                                              SiO2
+                                                                                                                                  Model
+                                                                    (a)                                                                                                                                                                                                                              up
+                                                                                                                                                                                                           up                                                                up                                     down
+                                                                                                                                   HfO2                                                                                                down
+                                                                          Si CB
+                                                        s-Ge                                                                                                                                                                                                down
+                                                        r-Ge
+                                                                                                                                                                                                                                            (a)          (b)                                                                    (c)
+                                                        SiGe
+                                                           Si             VB                                                                                                         0                                     0.5         1         1.5 -1.5        -1         -0.5          0     -1              0          1          2
+                                                                                                                                                                                                                            VG [V]                               VG [V]                                         VG [V]
+                                                                                                                                                                          Figure 8: ID-VG hysteresis typically observed in (a) GeOx-based
+                                                                                                                                                                        nMOS, (b) pMOS, and (c) InGaAs/Al2O3 devices. The magnitude of
+                                                    Calculations                                                                                Experiments
+                        1.E+00                                                                                                    1                                          the hysteresis depends on the maximum gate voltage, oxide
+
+
+
+
+                                                                                              measured ΔVth (tstress=1s) [V]
+                        1.E-01     (b)                                                                                                         Si
+                        1.E-02
+                                            γ~3
+                                                                                                                                               SiGe
+                                                                                                                                                                        thickness, measurement speed and temperature, i.e., the typical BTI
+
+
+
+
+   simulated ΔVth [V]
+                        1.E-03                γ~6       γ~12
+                                                                                                                                 0.1           Ge                                                acceleration factors.
+                        1.E-04
+                                   SiGe
+                        1.E-05
+                                   ΔE=0.3eV                                         Si
+                        1.E-06
+                                                                                    SiGe                                                                                                                                                                                                                            High-k
+                        1.E-07                                                                                                  0.01           γ~3
+                        1.E-08
+                                                                                    Ge                                                                                                                                                                                                               GeOx
+                        1.E-09
+                                   Ge                          Defect in SiO2 only (simpl.)
+                        1.E-10     =0.5eV                                       μd=-0.4eV                                                       γ~6
+                        1.E-11
+                                                                                                                               0.001                                                                                                                                                          Ge            e- traps
+                                                                               σd=0.12eV
+                        1.E-12                                     Dot max=8x1020cm-3ev-1
+                        1.E-13
+                                                                    Electrostatics (depth)
+                                                                         WKB (x0=0.2nm)                                                  (c)
+                                                                                                                                                           γ~12                                                                                                                                      h+ traps
+                        1.E-14                                                                                       0.0001
+                                 0.1                1                10                    100                                         0.5                        5
+                                                        Vov [V]                                                                                       Vov [V]
+                    Figure 6: (a) Sketch of a defect band in the dielectric bandgap:                                                                                                                                                                                                                (c)
+                  different channel materials yield different carrier energy injection
+                 levels (SiÆSiGeÆGeÆstrained Ge). (b) Calculated ΔVth(Vov) for a
+                 Normal distribution of defect energy levels [7,12]. The defect band
+                      parameters were fitted to yield a typically observed voltage                                                                                       Figure 9: Hysteresis of GeOx (a) nMOS and (b) pMOS plotted vs.
+                 acceleration exponent γ~3 for Si devices. Then the same parameters                                                                                    the IL thickness compare well to state-of-the-art device literature data
+                  were used to calculate the expected ΔVth for SiGe devices (valence                                                                                     (assumed measurement conditions: Vov≤0.7V, tmeas~10s) [14]. The
+                  band offset ΔEv ~0.3eV) and for r-Ge devices (ΔEv ~0.5eV). The                                                                                         stronger dependence of hysteresis on the IL thickness in nMOS as
+                simulated trends well describe (c) the experimental ΔVth(Vov) data for                                                                                  compared to pMOS suggests (c) electron traps are mainly located in
+                Si, SiGe, r-Ge devices with identical SiO2/HfO2 gate stacks (lines are                                                                                  the high-k layer, while an excessive amount of hole traps is present
+                                           guides to the eye).                                                                                                                                        in the IL.
+
+
+2014 IIRW FINAL licensed
+      Authorized REPORTuse limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:05:29 UTC from IEEE Xplore. Restrictions apply.                                                                                                                                                                           55
+Franco et al.                                                                                                                                                                                 (Invited) BTI reliability of high-mobility channel devices
+
+                                                                                                                                                                                    IV.   PBTI IN INGAAS/AL2O3 DEVICES
+                   Stress
+                     …
+                                                                    3.E-04                                          1.0E-04                                                Similar hysteresis is observed in InGaAs n-channel devices
+                 2.0E-04
+                                                                                                                                                                       with Al2O3 dielectric (Fig. 8c) [15]. With the high-k being
+                 1.5E-04
+                                                                                                                    1.0E-05                                            deposited directly on the channel, oxide traps are observed to
+                                                                    2.E-04
+                                                                                                                                                                       induce transconductance and subthreshold slope degradations
+    ID [A]                                               gm [A/V]                                     ID [A]
+                 1.0E-04                                                                                            1.0E-06                                            in addition to the Vth shift (Fig. 10). Degradation of all three
+                                                                    1.E-04
+                                                                                                                                                        Fresh          electrical parameters was observed to be almost completely
+                 5.0E-05                                                                                            1.0E-07                             Stressed       recoverable (cf. Fig. 10, dotted) within some ten seconds from
+                                                                                                                                                        (down)
+                                                                                                                                                        Stressed       the removal of the stress conditions [16]: nevertheless it is
+                                                   (a)                                          (b)                                       (c)
+                 0.0E+00                                        0.E+00                                              1.0E-08
+                                                                                                                                                        (up)
+                                                                                                                                                                       expected to dramatically affect the performance at short time
+                            -1        -0.5     0     0.5                     -1    -0.5    0         0.5                            -1          -0.8   -0.6     -0.4
+
+                                       VG [V]                                       VG [V]                                                       VG [V]                scales of relevance for logic operation, and to induce time-
+                                                                                                                                                                       dependent device-to-device variability in large populations of
+         Figure 10: PBTI experiments performed on InGaAs devices with the
+             ‘IV/stress/IV’ technique (inset) show (a) Vth increase (electron                                                                                          nanoscale devices [17]. Contrary to what we observed above
+             trapping), (b) transconductance (gm) degradation, and (c) sub-                                                                                            for the reliable Si-passivated (Si)Ge pMOS, the Ge/GeOx and
+           threshold swing (SS) degradation. The shifts of all three electrical                                                                                        InGaAs/Al2O3 devices show a very weak BTI voltage-
+          parameters (partially) recover after stress removal: the I-V up traces                                                                                       dependence (Fig. 11): already at low operating voltages a large
+         (dotted, cf. inset) show that a significant fraction of the shifts already                                                                                    density of oxide defects is energetically favorable for trapping
+             recovers during the I-V down measurement (dashed, cf. inset).                                                                                             channel carriers, inducing threshold voltage shifts ~100× larger
+                                                                                                                                                                       as compared to Si counterparts. Calibration of the defect band
+                                                                                               (a)                                                                     model to the PBTI data of InGaAs/Al2O3 suggests the
+                 1.E+12
+                                                                                                                                                                       existence of a wide distribution of defect levels in the oxide,
+                                                                                                     (b) 3
+                                                                                                                                                                       with mean energy almost aligned with the channel conduction
+                                                                                                                   2                                                   band (Fig. 11b), and therefore favorable for trapping already at
+
+
+  'Neff [cm-2]
+                 1.E+11                                                                                                                                                moderate gate voltages. Quantization effects in devices with
+
+                                                                                                     Energy [eV]
+                             InGaAs/Al2O3                                                                          1
+                             (10-7nm)
+                                                                                                                         μ
+                                                                                                                                                             σ
+                                                                                                                                                                       scaled channel thickness enhance charge trapping, since
+                                                                                                                        ~1eV
+                             γ≈1.5                                                                                 0                                   ~0.85eV         carriers in higher populated sub-bands of the channel have
+                 1.E+10
+                                                                                                                   -1
+                                                                                                                                                                       sufficient energy to charge shallow electron traps in the oxide,
+                                                                                                                                                                       yielding larger 'Vth and further reduced voltage dependence
+                                                                                                                         In0.53Ga0.47As
+                                             γ≈3         γ≈7.5   γ≈12
+                                             Si HKMG Si HKMG Ge/Si cap                                             -2
+                                                                                                                                              Al2O3
+                                                                                                                                                                       (Fig. 12) [16]. Due to this effect, further degraded reliability is
+                 1.E+09
+                                             pMOS       nMOS    pMOS
+                                                                                                                   -3
+                                                                                                                                           (amorphous)                 expected for nanowires, despite the superior electrostatics
+                      1.E+06                                                      1.E+07                                                                               control offered by thin, fully-depleted channels.
+                                     Equivalent Eox ~ Vov/CET [V/cm]
+                                                                                                                                                                            V.    STRATEGIES FOR BTI RELIABILITY IMPROVEMENT
+            Figure 11: (a) BTI shifts plotted in a CET-independent benchmark
+                ΔNeff(Eox). Similar shifts are observed for InGaAs/Al2O3 and                                                                                               In order to suppress charge trapping in GeOx and III-V
+              Ge/GeOx/Al2O3 devices. Note the very flat voltage dependence                                                                                             devices, and to enable the reliable operation of nanowires, two
+              (γ~1.5) as compared to reliable technologies (Si HK/MG p and                                                                                             possible approaches can be pursued: 1) oxide defect density
+            nMOS, and Ge/Si cap/HK/MG pMOS are also shown), ascribed to                                                                                                reduction, or 2) selection of a channel/dielectric system with
+             (b) a wide energy distribution of oxide defects (e.g., Al2O3, mean                                                                                        sufficient carrier/defect energy decoupling. Calculations show
+              electron trap energy ~1eV above the InGaAs conduction band,
+                                                                                                                                                                       that while the former approach is surely beneficial, the latter
+                                          V~0.85eV).
+                                                                                                                                                                       approach is clearly more effective for low voltage operation of
+                                                                                                                                                                       relevance for future CMOS nodes (Fig. 13a) [12]. The charge-
+                                                                                                                                                                       trapping (i.e., 'Vth) voltage-dependence is a powerful metric
+                                     1.E+12
+                                                                                                                                                                       for estimating carrier/defect energy decoupling while
+                                                    3nm                                                                                                                screening alternative channel/dielectric systems (Fig. 13b).
+
+
+                      'Neff [cm-2]
+                                                    5nm
+                                                                                                                                                                                              VI.    CONCLUSIONS
+                                     1.E+11
+                                                   10nm
+                                                                                  tch                                                                                      We have presented a review of our studies of BTI in high
+                                                            15nm                                                                                                       mobility channel technologies. SiGe and Ge devices with a
+                                                                                                                                                                       thin Si passivation layer and a SiO2/HfO2 dielectric stack offer
+                                                                                                                                                                       suppressed charge trapping, owing to an effective
+                                     1.E+10
+                                          5.E+05
+                                           0.5                         1          1.5      2    2.5                       5.E+06                                       carrier/defect energy decoupling. In contrast, Ge gate stacks
+                                               Equivalent Eox ~ Vov/CET [MV/cm]
+                                                                                                                                                                       based on GeOx interfacial layer show insufficient BTI
+                                                                                                                                                                       reliability induced by an excessive oxide defect density at
+            Figure 12: Larger PBTI shifts are measured for reduced InGaAs                                                                                              energy levels favorable for channel carrier trapping. InGaAs
+           channel thicknesses. Shallower electron trap levels in the oxide are                                                                                        devices suffer from the same issue, with excessive hysteresis
+          energetically accessible for channel electrons populating higher sub-                                                                                        and PBTI induced by significant charge trapping already at
+            bands in thin channels (inset), quantization therefore results in a                                                                                        low operating voltages. Quantum well architectures show
+                  stronger carrier/defect energy coupling (cf. Fig. 2b).
+                                                                                                                                                                       reduced reliability for scaled channel thicknesses, ascribed to
+
+
+
+
+56               Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:05:29 UTC from IEEE Xplore.2014  IIRW FINAL
+                                                                                                                                                          Restrictions apply.REPORT
+(Invited) BTI reliability of high-mobility channel devices                                                                                                        Franco et al.
+
+
+                                                                                         J                                   REFERENCES
+                                                   100
+                                                                                               [1]  G. Groeseneken et al., “Trends and perspectives for electrical
+                                                   10-1                                             characterization and reliability assessment in advanced CMOS
+
+
+
+
+             simulated 'Vth [V]
+                                                                                                    technologies”, in IEEE Proc. ESSDERC, pp.64-73, 2010;
+                                                   10-2
+                                                                                               [2] T. Grasser et al., “The Paradigm Shift in Understanding the Bias
+                                                   10-3
+                                                                                                    Temperature Instability: from Reaction-Diffusion to Switching
+                                                                                                    Oxide Traps”, in IEEE Transactions on Electron Devices, Vol. 58,
+                                                   10-4   10× Dot↓                                  No. 11, pp. 3652-3666, 2011;
+                                                                                               [3] K. J. Kuhn, “Considerations for Ultimate CMOS Scaling”, in IEEE
+                                                   10-5              μET↑, σET↓                     Transactions on Electron Devices, Vol. 59, No. 7, pp. 1813-1828,
+                                                                                                    2012;
+                                                   10-6
+                                                                                  (a)          [4] J. Franco et al., “Impact of Si-Passivation Thickness and Processing
+                                                   10-7                                             on NBTI Reliability of Ge and SiGe pMOSFETs”, as discussed at
+                                                         0.1            1               10
+                                                                                                    IEEE SISC, 2009;
+                                                                     Vov [V]
+           J                                                                      Energy       [5] J. Franco et al., “Improvements of NBTI reliability in SiGe p-
+                                                   12     (b)                     de-coupled        FETs”, in IEEE Proc. IRPS, pp. 1082-1085, 2010;
+
+
+
+
+             Typical BTI Overdrive Dep. Exponent
+                                                                       Reliable
+                                                   10
+                                                                                               [6] J. Franco et al., “6Å EOT Si0.45Ge0.55 pMOSFET with Optimized
+                                                                                                    Reliability (VDD=1V): Meeting the NBTI Lifetime Target at Ultra-
+                                                    8                                               Thin EOT , in IEEE Proc. IEDM, pp. 70-73, 2010;
+                                                                                               [7] J. Franco et al., “SiGe Channel Technology: Superior Reliability
+                                                    6                                               toward Ultra-Thin EOT devices. Part I: NBTI”, in IEEE
+                                                    4                                               Transactions on Electron Devices, Vol. 60, No. 1, pp. 396-404,
+                                                          Minimum                                   2013;
+                                                          target
+                                                    2                                          [8] S. Krishnan et al., “A manufacturable dual channel (Si and SiGe)
+                                                                                                    high-k metal gate CMOS technology with multiple oxides for high
+                                                    0
+                                                                                  Energy            performance and low power applications”, in IEEE Proc. IEDM, pp.
+                                                                                  coupled           634-637, 2011;
+                                                                                               [9] X. Gong et al., “Fabrication and Negative Bias Temperature
+                                                                                                    Instability (NBTI) Study on Ge0.97Sn0.03 p-MOSFETs with Si2H6
+                                                                                                    Passivation and HfO2 High-k and TaN Metal Gate”, in ECS
+                                                                                                    Transactions, Vol. 50, No. 9, pp. 949-956, 2012;
+     Figure 13: (a) Oxide defect density reduction is calculated to yield a                    [10] B. Kaczer et al., “Origin of NBTI Variability in Deeply Scaled
+         linearly proportional reduction of charge trapping, while the                              pFETs”, in IEEE Proc. IRPS, pp. 26-32, 2010;
+          selection of dielectric with narrow defect bands, at energies                        [11] J. Franco et al., “SiGe Channel Technology: Superior Reliability
+     unfavorable for channel carriers, is expected to yield an exponential                          toward Ultra-Thin EOT devices–Part II: Time-Dependent
+      reduction of trapping at low operating voltages. (b) More reliable                            Variability in Nanoscaled Devices and Other Reliability Issues”, in
+       technologies show stronger BTI voltage-dependence power-law                                  IEEE Transactions on Electron Devices, Vol. 60, No. 1, pp. 405-
+                                                                                                    412, 2013;
+         exponent (J): this parameter can be used to screen alternative
+       channel/dielectric systems for carrier/defect energy decoupling.                        [12] J. Franco et al., “Understanding the suppressed charge trapping in
+                                                                                                    relaxed- and strained-Ge/SiO2/HfO2 pMOSFETs and implications
+                                                                                                    for the screening of alternative high-mobility substrate/dielectric
+  detrimental energy alignment between oxide defect level and                                       CMOS gate stacks”, in IEEE Proc. IEDM, pp. 15.2.1-4, 2013;
+  carriers in higher populated sub-bands of the channel. This                                  [13] K. Martens et al., “Impact of Si-thickness on interface and device
+  effect is expected to jeopardize the reliable operation of future                                 properties for Si-passivated Ge pMOSFETs”, in IEEE Proc.
+                                                                                                    ESSDERC, pp. 138-141, 2008;
+  nanowire devices, if novel reliable dielectric stacks are not
+                                                                                               [14] R. Zhang et al., “1-nm-thick EOT high mobility Ge n- and p-
+  developed. The voltage dependence of hysteresis and BTI can                                       MOSFETs with ultrathin GeOx/Ge MOS interfaces fabricated by
+  be used as a metric to identify channel/dielectric material                                       plasma post oxidation”, in IEEE Proc. IEDM, pp. 642-645, 2011;
+  systems with sufficient carrier/defect energy decoupling,                                    [15] A. Alian et al., “Impact of the channel thickness on the performance
+  necessary for achieving reliable high-mobility advanced                                           of ultrathin InGaAs channel MOSFET devices”, in IEEE Proc.
+  devices.                                                                                          IEDM, pp. 16.6.1-4, 2013;
+                                                                                               [16] J. Franco et al., “Suitability of high-k gate oxides for III–V devices:
+                                                                                                    A PBTI study in In0.53Ga0.47As devices with Al2O3”, in IEEE Proc.
+                                                                                                    IRPS, pp. 1-6, 2014;
+                                                                ACKNOWLEDGMENT
+                                                                                               [17] J. Franco et al.,       “RTN and PBTI-induced Time-Dependent
+      This work was performed as part of imec’s Core Partner Program. It                            Variability of Replacement Metal-Gate High-k InGaAs FinFETs”,
+  has been in part supported by the European Commission under the 7th                               in IEEE Proc. IEDM, in press, 2014.
+  Framework Programme (Collaborative project MORDRED, contract No.
+  261868).
+
+
+
+
+2014 Authorized
+     IIRW FINALlicensed
+                 REPORTuse limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:05:29 UTC from IEEE Xplore. Restrictions apply.               57
+

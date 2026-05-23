@@ -1,0 +1,369 @@
+IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 11, NO. 1, MARCH 2011                                                                                 7
+
+
+
+
+  The Improvement of High-k /Metal Gate pMOSFET
+   Performance and Reliability Using Optimized Si
+            Cap/SiGe Channel Structure
+            Wen-Kuan Yeh, Yu-Ting Chen, Fon-Shan Huang, Chia-Wei Hsu, Chun-Yu Chen, Yean-Kuen Fang,
+                                        Kwang-Jow Gan, and Po-Ying Chen
+
+
+   Abstract—The impact of the Si cap/SiGe layer on the Hf-based                      can offer a good interface and prevent postthermal-induced Ge
+high-k/metal gate SiGe channel pMOSFET performance and re-                           diffusion resulting in device degradation [7], [10], [11]. For a
+liability has been investigated. We proposed an optimized strain                     pMOSFET with a Si cap on a SiGe substrate, the holes are
+SiGe channel with a Si cap layer to overcome the Ge diffusion and
+confine the channel carriers in the strained SiGe layer without                      primarily located in the SiGe channel due to the valence band
+the formation of a significant parasitic channel at the interface.                   offset. As the Si cap thickness was increased, this Si/SiGe
+With this optimized Si/SiGe stack channel, a high-performance                        stack channel will become a buried channel device which can
+Hf-based high-k/metal gate SiGe pMOSFET can be obtained with                         minimize the surface scattering, thus suppressing the negative
+an appropriate VTH (∼0.3 V), low C–V hysteresis (< 5 mV), and                        bias temperature instability (NBTI) and hot-carrier injection
+better ION − IOFF , VTH rolloff, and VTH stability. By the way,
+the related interface trap density in the high-k gate stack layer                    (HCI) effects [12]. However, the Si cap layer thickness should
+can also be reduced, thus improving the device’s NBTI and HCI                        be optimized for the carrier can be confined effectively in a
+stressing-induced reliability.                                                       strained SiGe channel with a higher channel mobility, without
+   Index Terms—High-k/ Metal Gate, pMOSFET, SiGe substrate.                          creating a significant surface parasitic Si channel where the
+                                                                                     holes have a lower mobility [13]. It is a tradeoff between
+                            I. I NTRODUCTION                                         the good surface interface quality and the well confinement
+                                                                                     of the channel carrier in the strained SiGe layer. It can be
+
+F     URTHER CMOS scaling relies on new materials such
+      as high-k dielectrics, metal electrodes, and high-mobility
+substrates [1]. Hf-based dielectrics are considered as the lead-
+                                                                                     optimized by adjusting the thickness ratio of the Si cap and
+                                                                                     the SiGe layer. There are few papers studying on the impact
+                                                                                     of the thickness ratio of the Si/SiGe stack on the performance
+ing high-k candidates with metal electrodes after a 45-nm                            of a high-k/metal MOSFET. In this paper,we investigate the
+node generation [2]. In order to enhance the device driving                          performance and reliability of a Si/SiGe high-k/metal gate
+capability, a strained SiGe layer is an attractive channel material                  pMOSFET with various Si caps/strained SiGe stack layers and
+due to its high carrier mobility and compatibility with the                          propose the optimized Si/SiGe stack channel for the Hf-based
+conventional CMOS process [3]–[7]. However, it is not easy                           high-k/metal gate pMOSFET.
+to obtain a high-quality gate oxide on a strained SiGe layer
+directly by conventional high-temperature thermal oxidation
+because it will cause unacceptably high interface states and thus                                             II. E XPERIMENT
+will strongly decrease the electrical performances of the devices
+[8], [9]. One alternative method is the spacing of the SiGe                             SiGe channel pMOSFETs were fabricated using an advanced
+channel away from the gate using a thin Si cap layer, which                          65-nm high-k/metal gate-first CMOSFET process flow. At first,
+                                                                                     thin strained Si0.75 Ge0.25 with a thickness of 5–8-nm epilayers
+                                                                                     were grown, followed by various Si capping layer (4 ∼ 7 nm)
+                                                                                     depositions using ultrahigh vacuum (10−9 torr) chemical va-
+   Manuscript received March 17, 2010; revised June 9, 2010 and July 20,             por deposition. A thin (∼10 A) SiO2 interfacial layer (IL)
+2010; accepted August 1, 2010. Date of publication August 16, 2010; date             was formed before the high-k dielectric layer deposition. The
+of current version March 9, 2011. This work was supported by the National            Hf-based oxide was deposited by an atomic layer deposition
+Science Council under Contract NSC 98-2221-E-390-039.
+   W.-K. Yeh is with the Department of Electrical Engineering, National Uni-         method. After the gate stack formation with a TiN metal elec-
+versity of Kaohsiung, Kaohsiung 811, Taiwan (e-mail: wkyeh@nuk.edu.tw).              trode, appropriate laser spiking annealing was used to activate
+   Y.-T. Chen and F.-S. Huang are with the Institute of Electronics Engineering,
+National Tsing Hua University, Hsinchu 300, Taiwan.
+                                                                                     the source/drain junction without degrading the property of the
+   C.-W. Hsu, C.-Y. Chen and Y.-K. Fang are with the Institute of Electronics        high-k/metal gate. Finally, an advanced metallization process
+Engineering, National Cheng Kung University, Tainan 70101, Taiwan.                   was performed to finish this 65-nm high-k/metal gate SiGe
+   K.-J. Gan is with the Department of Electrical Engineering, National Chiayi
+University, Chiayi 60004, Taiwan.                                                    channel CMOSFET. The dc measurements were carried out
+   P.-Y. Chen is with the Department of Information Engineering, I-Shou              on an HP4156 under various drain voltages (VD = 0 − 1.2 V)
+University, Kaohsiung 840, Taiwan.                                                   and gate voltages (VG = 0 − 1.2 V). The hot-carrier stress-
+   Color versions of one or more of the figures in this paper are available online
+at http://ieeexplore.ieee.org.                                                       ing and negative bias temperature instability was performed
+   Digital Object Identifier 10.1109/TDMR.2010.2065806                               with|VD | = |VG | = 0 − 1.5 V under room temperature (25 ◦ C)
+
+                                                                  1530-4388/$26.00 © 2011 IEEE
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+8                                                              IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 11, NO. 1, MARCH 2011
+
+
+
+
+Fig. 1. Schematic illustration of the Hf-based high-k/metal gate pMOSFET
+structure with various stack Si/SiGe channels.
+                                                                                    Fig. 3. Better VTH rolloff characteristic can be achieved with an optimized
+                                                                                    Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+
+
+
+
+Fig. 2. Device’s ION − IOFF plot shows that a better driving capability can
+be obtained with a Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+                                                                                    Fig. 4. Better VTH stability can be obtained with an optimized Si/SiGe
+                                                                                    thickness ratio = 0.9 (4.6/5 nm) because of the suppression of the Ge diffusion.
+for 100 min. An HP4145/HP35670A dynamic signal analyzer
+and a BTA9812 noise analyzer were used to measure the low-
+frequency noise from 100 kHz to 1 MHz. In addition, we
+employed the charge-pumping and flicker-noise measurements
+to examine the related reliability issue and identify the trap
+depth located in the high-k/IL stack layer. During the charge-
+pumping measurement, a square pulse wave with a 1.2-V fixed
+amplitude, 1-MHz frequency, 10-ns rise and fall time, and 50%
+duty cycle pulse width from a pulse generator (HP 81110 A)
+was applied to the gate of the p-channel MOSFET.
+
+
+                    III. R ESULTS AND D ISCUSSION
+   Fig. 1 shows the schematic illustration of the Hf-based high-
+k/metal gate Si cap/SiGe pMOSFET structure with various                             Fig. 5. Higher pMOSFET driving capability increase can be obtained with
+thicknesses of the Si cap (4–7 nm) and SiGe (5–8 nm) layers.                        optimized Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+These strained SiGe layers on the Si substrate provide a com-
+pressive strain to enhance the channel hole mobility efficiently.                   metal work function only can achieve an appropriate VTH and
+Fig. 2 shows the device’s ION − IOFF performance of various                         minimize the VTH rolloff effect. By the way, Fig. 4 shows that
+Si cap/SiGe stack channel pMOSFETs. In this paper, a better                         the device’s threshold voltage stability will be degraded when
+driving capability at a fixed off-leakage can be obtained with an                   the thickness ratio is not optimized, particularly Si cap/SiGe =
+Si cap/SiGe thickness ratio = 0.9(Si cap/SiGe = 4.6/5). With                        0.6, which is due presumably to the Ge out-diffusion from the
+this optimized Si cap/SiGe channel, we also found that an                           SiGe substrate.
+appropriate VTH and a better VTH rolloff characteristic can                            According to [11], the change of the percentage of Ge in
+be obtained, as shown in Fig. 3. We found that using the                            the SiGe layer will cause a depletion/inversion charge devia-
+modulation of the channel band gap rather than relying on the                       tion resulting in V t stability. We found that the SiGe-induced
+    Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+YEH et al.: IMPROVEMENT OF HIGH-k/METAL GATE pMOSFET PERFORMANCE                                                                                                  9
+
+
+
+
+Fig. 6. Higher channel hole mobility can be obtained with optimized Si/SiGe
+thickness ratio = 0.9 (4.6/5 nm).
+
+
+
+
+                                                                                  Fig. 8. (a) Lower charge-pumping current and (b) lower interface defects of
+                                                                                  Hf-based high-k/metal gate pMOSFET can be obtained during charge-pumping
+                                                                                  measurement with different frequencies.
+Fig. 7. ID –VD plot shows that a better driving capability increase can be
+obtained with optimized Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+
+
+compressive stress decreases as the Si capped layer increases;
+thus, the channel hole mobility will not be enhanced effectively
+even in the SiGe substrate because the compressive stress was
+not apparent, particularly at the thicker Si capped layer. On the
+other hand, the Si capped layer must be controlled at minimum
+thickness to suppress the Ge out-diffusion after the postthermal
+process to keep the device performance stable. In this paper,
+Fig. 5 shows that the pMOSFET driving capability increases
+as the Si cap/SiGe ratio increases at first and reaches to max-
+imum at a Si cap/SiGe ratio = 0.9; then, the device’s driving
+capability decreases apparently at a Si cap/SiGe thickness ratio
+of up to 1.3 because a parasitic channel at the interface was
+formed, thus decreasing the compressive stress apparently. Due
+to the strain-induced reduction of the holes and the effective
+mass and splitting of the heavy and light hole bands, the hole
+mobility was higher in the strained SiGe channel pMOSFET
+than that in the Si channel device. Fig. 6 shows that a higher
+hole mobility can be obtained by an optimized SiGe channel
+stack ratio = 0.9, and this optimized Si cap/SiGe can confine
+the carriers in the strained SiGe layer effectively without the                   Fig. 9. Hysteresis instability can be improved with optimized Si/SiGe
+formation of a significant parasitic channel at the interface and                 thickness ratio = 0.9 (4.6/5 nm).
+also suppress the Ge out-diffusion effectively. For the SiGe
+channel high-k/metal gate pMOSFET, optimized Si caps can                          and we found that a higher driving capability can be obtained
+also reduce the interface trap density [14]. Fig. 7 shows the                     with an optimized Si/SiGe channel stack with a ratio = 0.9. A
+ID –VD curves of the Hf-based high-k/metal gate pMOSFET,                          charge-pumping measurement technique [15] was performed
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+10                                                          IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 11, NO. 1, MARCH 2011
+
+
+
+
+Fig. 10. Similar Cox−VG curves of Hf-based high-k/metal gate pMOSFET
+with or without SiGe channel.
+
+
+
+
+                                                                                 Fig. 12. Lower hot-carrier-induced ID degradation can be obtained for Hf-
+                                                                                 based high-k/metal gate device with gate lengths of (a) 10 um and (b) 60 nm
+                                                                                 with an optimized Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+
+
+
+                                                                                 that the related hysteresis instability can be improved with
+                                                                                 this optimized Si cap/SiGe channel structure. Therefore, with
+                                                                                 an appropriate Si cap/SiGe layer thickness ratio, the channel
+                                                                                 carriers can be confined in the strained SiGe layer, and the in-
+                                                                                 terface defect can also be minimized. Moreover, these strained
+                                                                                 SiGe layers in the pMOSFET do not degrade the equivalent
+                                                                                 oxide thickness with an appropriate Si cap/SiGe layer thickness
+                                                                                 ratio, as shown in Fig. 10. For reliability inspection, the NBTI
+                                                                                 and HCI reliability of these SiGe Hf-based high-k/metal gate
+                                                                                 devices were investigated. The NBTI stressing ID degradation
+                                                                                 of the Hf-based high-k/metal gate device was shown in Fig. 11.
+                                                                                 It was found that less ID degradation was obtained with an opti-
+Fig. 11. Lower NBTI-induced ID degradation can be obtained for Hf-based          mized SiGe channel stack ratio = 0.9 for long channel devices
+high-k/metal gate device with gate lengths of (a) 10 um and (b) 60 nm with an    [see Fig. 11(a)] or short channel devices [see Fig. 11(b)]. By
+optimized Si/SiGe thickness ratio = 0.9 (4.6/5 nm).
+                                                                                 the introduction of the strained SiGe layer in the pMOSFET,
+                                                                                 the holes are primarily located in the SiGe channel due
+with different frequencies to characterize the channel interface,                to the valence band offset, and thus, the hole concentration
+as shown in Fig. 8(a) and (b). We found that the Nit or border                   in the Si surface channel is lower than that of the control Si
+defect can be suppressed with an optimized Si cap/SiGe stack                     pMOSFET. Since the NBTI is mainly caused by the hot holes,
+channel, particularly on a 0.9 thickness ratio. The C–V hystere-                 the concentration of the holes at the Si/SiO2 interface plays
+sis in the MOS capacitor is attributed to the electron charging                  an important role. Thus, the SiGe pMOSFETs with a lower
+and discharging between the high-k/IL (SiO2 ) and Si/SiGe                        carrier concentration can improve the NBTI effect. With an
+substrate. Fig. 9(a) shows the C–V characteristics measured                      optimized Si cap/SiGe layer thickness ratio, the channel carriers
+when the gate bias is sweeped from +1 to −1 V. Thus, a                           can be confined effectively in the strained SiGe layer. Thus, the
+hysteresis behavior can be observed with a Vfb shift after the                   Si/SiGe pMOSFETs with a lower surface carrier concentration
+gate voltage sweeping, as shown in Fig. 9(b). It was apparent                    improve the NBTI effect indirectly. Fig. 12(a) and (b) shows
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+YEH et al.: IMPROVEMENT OF HIGH-k/METAL GATE pMOSFET PERFORMANCE                                                                                                  11
+
+
+
+                                                                                                              IV. C ONCLUSION
+                                                                                     In this paper, the impact of the Si cap/SiGe layer on the
+                                                                                  Hf-based high-k/metal gate SiGe channel pMOSFET perfor-
+                                                                                  mance and reliability has been investigated. For this stack
+                                                                                  Si/SiGe channel, it is a tradeoff between the good surface
+                                                                                  interface quality and the well confinement of the channel
+                                                                                  carrier in the strained SiGe layer, and it can be optimized by
+                                                                                  adjusting the thickness ratio of the Si cap and the SiGe layer.
+                                                                                  With the proposed optimized stack Si/SiGe stack channel, a
+                                                                                  high-performance Hf-based high-k/metal gate SiGe pMOSFET
+                                                                                  with an appropriate VTH [−0.2 ∼ −0.3 V], low C–V hysteresis
+                                                                                  (<5 mV), better VTH rolloff, VTH stability, and ION − IOFF
+                                                                                  performance, and lower interface trap density can be achieved.
+                                                                                  By the way, the related NBTI and HCI stressing device degra-
+                                                                                  dation can also be improved. This optimized Si/SiGe stack
+                                                                                  channel can provide a possible solution for the design of a
+                                                                                  high-k/metal gate SiGe pMOSFET in the future technology
+                                                                                  node.
+
+
+                                                                                                            ACKNOWLEDGMENT
+                                                                                    The authors would like to thank the UMC staff for their
+                                                                                  helpful support.
+
+                                                                                                                 R EFERENCES
+                                                                                   [1] J. Huang, P. D. Kirsch, J. Oh, S. H. Lee, J. Price, P. Majhi, H. R. Harris,
+                                                                                       D. C. Gilmer, D. Q. Kelly, P. Sivasubramani, G. Bersuker, D. Heh,
+Fig. 13. (a) Channel hole density distribution and (b) total current den-
+                                                                                       C. Young, C. S. Park, Y. N. Tan, N. Goel, C. Park, P. Y. Hung, P. Lysaght,
+sity distribution of Hf-based high-k/metal gate PMOSFET by TCAD
+                                                                                       K. J. Choi, B. J. Cho, H.-H. Tseng, B. H. Lee, and R. Jammy, “Mecha-
+simulation.
+                                                                                       nisms limiting EOT scaling and gate leakage currents of high-k/metal gate
+                                                                                       stacks directly on SiGe and a method to enable sub-1 nm EOT,” in Proc.
+                                                                                       Symp. VLSI Technol., Jun. 17–19, 2008, pp. 82–83.
+that SiGe devices with an optimized SiGe channel stack ratio =                     [2] G. D. Wilk, R. M. Wallace, and J. M. Anthony, “High-k gate dielectrics:
+0.9(Si cap/SiGe = 4.6/5 nm) have less ID hot-carrier-induced                           Current status and materials properties considerations,” J. Appl. Phys.,
+device degradation than the control Si device for the long- or                         vol. 89, no. 10, pp. 5243–5275, May 2001.
+                                                                                   [3] H. R. Harris, P. Kalra, P. Majhi, M. Hussain, D. Kelly, J. Oh, D. Heh,
+short-channel devices. Compared to a surface Si channel, the                           C. Smith, J. Barnett, P. D. Kirsch, G. Gebara, J. Jur, D. Lichtenwalner,
+carrier in this Si/SiGe buried channel device has to travel a                          A. Lubow, T. P. Ma, G. Sung, S. Thompson, B. H. Lee, H.-H. Tseng, and
+longer distance to reach the Si/SiO2 interface. Therefore, the                         R. Jammyet, “Band-engineered low PMOS VT with high-k/metal gates
+                                                                                       featured in a dual channel CMOS integration scheme,” in Proc. Symp.
+carrier suffers more energy-robbing collisions before it reaches                       VLSI Technol., 2007, pp. 154–155.
+the Si/SiO2 interface, reducing the occurrence of the hot-carrier                  [4] J. M. Hinckley, V. Sankaran, and J. Singh, “Charged carrier transport
+effect [12]. With an optimized Si cap/SiGe layer thickness ratio,                      in Si1−x Gex pseudomorphic alloys matched to Si strain-related trans-
+                                                                                       port improvements,” Appl. Phys. Lett., vol. 55, no. 19, pp. 2008–2010,
+the channel carriers can be confined effectively in the strained                       Nov. 1989.
+SiGe layer, thus decreasing the number of carriers which have                      [5] J. M. Hinckley and J. Singh, “Hole transport theory in pseudomorphic
+enough energy to surmount the Si/SiO2 potential barrier and                            Si1−x Gex alloys grown on Si (001) substrates,” Phys. Rev. B, Condens.
+                                                                                       Matter, vol. 41, no. 5, pp. 2912–2926, Feb. 1990.
+suppressing the hot-carrier effect. In order to confirm that the                   [6] S. L. Wu, “SiGe δ-channel field-effect transistors on SIMOX substrates,”
+optimized thickness ratio 0.9 can confine the carriers effectively                     Semicond. Sci. Technol., vol. 20, no. 6, pp. 559–562, 2005.
+in the strained SiGe layer, we use a TCAD simulation to inspect                    [7] Z. Shi, D. Onsongo, and S. K. Banerjee, “Mobility and performance
+                                                                                       enhancement in compressively strained SiGe channel pMOSFETs,” Appl.
+the holes and the total current distribution in Fig. 13(a) and                         Surf. Sci., vol. 224, no. 1–4, p. 248, Mar. 2004.
+(b). We found that the carriers and the current were confined                      [8] G. K. Dalapati, S. Chattopadhyay, K. S. K. Kwa, S. H. Olsen, Y. L. Tsang,
+effectively in the strained Si/SiGe layer in the 0.9 thickness                         R. Agaiby, A. G. O’Neill, P. Dobrosz, and S. J. Bull, “Impact of strained-
+                                                                                       Si thickness and Ge out-diffusion on gate oxide quality for strained-Si
+ratio. Therefore, for the device with an appropriate Si cap/SiGe                       surface channel n-MOSFETs,” IEEE Trans. Electron Devices, vol. 53,
+layer ratio, the channel carriers can be confined effectively in                       no. 5, pp. 1142–1152, May 2006.
+the strained SiGe layer without the formation of a significant                     [9] F. K. LeGoues, R. Rosenberg, T. Nguyen, J. Himpsel, and B. S. Meyerson,
+                                                                                       “Oxidation studied of SiGe,” J. Appl. Phys., vol. 65, no. 4, pp. 1724–1728,
+parasitic channel at the interface. Then, the channel interface                        Feb. 1989.
+quality can be preserved, and the defect induced by the carrier                   [10] S. Suthram, P. Majhi, G. Sun, P. Kalra, H. R. Harris, K. J. Choi, D. Heh,
+injection can be suppressed. Therefore, it can be concluded that                       J. Oh, D. Kelly, R. Choi, B. J. Cho, M. M. Hussain, C. Smith, S. Banerjee,
+                                                                                       W. Tsai, S. E. Thompson, H. H. Tseng, and R. Jammy, “High performance
+the optimized Si cap/SiGe stack layer can enhance the Hf-based                         pMOSFETs using Si/Si1-xGex/Si quantum wells with high-k/metal gate
+high-k/metal gate pMOSFET performance and also improve                                 stacks and additive uniaxial strain for 22 nm technology node,” in IEDM
+the related NBTI and HCI reliability.                                                  Tech. Dig., 2007, pp. 727–730.
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+12                                                           IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 11, NO. 1, MARCH 2011
+
+
+
+[11] J. Oh, P. Majhi, R. Jammy, R. Joe, A. Dip, T. Sugawara,                                                 Chia-Wei Hsu received the B.S. degree from
+     Y. Akasaka, T. Kaitsuka, T. Arikado, and M. Tomoyasu, “Additive mo-                                     the National University of Kaohsiung, Kaohsiung,
+     bility enhancement and OFF-state current reduction in SiGe channel                                      Taiwan, in 2007. He is currently working toward the
+     pMOSFETs with optimized Si Cap and high-k metal gate stacks,” in Proc.                                  Ph.D. degree in the Institute of Microelectronics, De-
+     VLSI-TSA, Apr. 27–29, 2009, pp. 22–23.                                                                  partment of Electrical Engineering, National Cheng
+[12] S. Tam, P. K. Ko, and C. Hu, “Lucky-electron model of channel hot-                                      Kung University, Tainan, Taiwan.
+     electron injection in MOSFETs,” IEEE Trans. Electron Devices, vol. 31,                                     His current research interests include high-
+     no. 9, pp. 1116–1125, Sep. 1984.                                                                        performance high-k/metal gate CMOSFETs with
+[13] S. L. Wu and S. J. Chang, “Si field-effect transistor with doping di-                                   advanced structures by further nano-CMOS
+     pole in buffer layer,” Appl. Phys. Lett., vol. 75, no. 18, pp. 2848–2850,                               technologies.
+     Nov. 1999.
+[14] S.-H. Lee, J. Huang, P. Majhi, P. D. Kirsch, B.-G. Min, C.-S. Park,
+     J. Oh, W.-Y. Loh, C.-Y. Kang, B. Sassman, P. Y. Hung, S. McCoy,
+     J. Chen, B. Wu, G. Moori, D. Heh, and C. Young, “ Vth variation and
+     strain control of high Ge% thin SiGe channels by millisecond anneal                                     Chun-Yu Chen received the M.S. degree in micro-
+     realizing high performance pMOSFET beyond 16 nm node,” in Proc.                                         electronics from the National Cheng Kung Univer-
+     Symp. VLSI Technol., 2009, pp. 74–75.                                                                   sity, Tainan, Taiwan, in 2010.
+[15] G. Bersuker, H.-H. Tseng, S. K. Banerjeea, R. Jammy, H. D. Xiong,                                          He is currently with the Institute of Electronics
+     D. Heh, M. Gurfinkel, Q. Li, Y. Shapira, C. Richter, G. Bersuker,                                       Engineering, National Cheng Kung University. His
+     R. Choi, and J. S. Suehle, “Characterization of electrically active defects                             current research interests include the characteriza-
+     in high-k gate dielectrics by using low frequency noise and charge pump-                                tion and reliability of a MOSFET device, advance
+     ing measurements,” Microelectron. Eng., vol. 84, no. 9/10, pp. 2230–                                    process and device engineering, strain technology,
+     2234, Sep./Oct. 2007.                                                                                   high-k/metal gate structures, and their application in
+                                                                                                             a future technology node.
+
+
+
+                                                                                   Yean-Kuen Fang received the B.S. and M.S. degrees in electronics engineering
+                                                                                   from National Chiao Tung University, Hsinchu, Taiwan, in 1957 and 1959,
+                         Wen-Kuan Yeh was born in Hsinchu, Taiwan, in              respectively, and the Ph.D. degree in semiconductor engineering from National
+                         1964. He received the B.S degree in electronic en-        Cheng Kung University, Tainan, Taiwan, in 1981.
+                         gineering from Chung Yuan Christian University,              From 1960 to 1978, he was a Senior Designer and a Research Engineer in the
+                         Chung-Li, Taiwan, in 1988, the M.S. degree in             private sector. He was with the Department of Electrical Engineering, National
+                         electrical engineering from National Cheng Kung           Cheng Kung University, where he was an Associate Professor, a Professor, and
+                         University, Tainan, Taiwan, in 1990, and the Ph.D.        a Distinguished Professor in 1981, 1986, and 2003, respectively. He is currently
+                         degree in electronics engineering from National           with the Institute of Electronics Engineering, National Cheng Kung University.
+                         Chiao Tung University, Hsinchu, in 1996.                  He has published more than 100 research papers in reputable international
+                            In 1996–2000, he was with the Technology and           journals and conferences. He is also the holder of more than 25 U.S. patents.
+                         Process Development Division, United Microelec-              Dr. Fang was the recipient of the Gold Prize of the K.T. Lee Technology
+                         tronic Corporation, where he was a Member of the          Lecture in 2005. He is a member of Phi Tau Phi.
+Research Staff researching and developing logic, embedded DRAM, SOI, and
+90-nm transistor technology applications. He is currently a Full Professor with
+the Department of Electrical Engineering, National University of Kaohsiung,
+Kaohsiung, Taiwan. His recent work is in the field of low-power and high-
+performance MOSFETs.                                                                                          Kwang-Jow Gan was born in Tainan, Taiwan, on
+                                                                                                              March 9, 1966. He received the Ph.D. degree from
+                                                                                                              the Department of Electrical Engineering, National
+                                                                                                              Cheng Kung University, Tainan, in 1997.
+                                                                                                                In 1992, he was with the Department of Electronic
+                                                                                                              Engineering, Kun Shan University, Tainan. Since
+                                                                                                              August 2009, he has been with the Department of
+                          Yu-Ting Chen received the M.S. degree in physics                                    Electrical Engineering, National Chiayi University,
+                          from National Sun Yat-Sen University, Kaohsiung,                                    Chiayi, Taiwan, where he is currently a Professor.
+                          Taiwan, in 2005. He is currently working toward                                     His research interests include nanomaterial and de-
+                          the Ph.D. degree in the Institute of Electronics En-                                vice, semiconductor physics and device, ULSI tech-
+                          gineering, National Tsing Hua University, Hsinchu,       nique, ULSI design, computer-aided design software, nonlinear circuit design,
+                          Taiwan.                                                  novel negative differential resistance circuit and application, multiple-valued
+                             His current research mainly focuses on low-           logic design, signal processing, and cellular neural network.
+                          frequency noise in advanced MOS devices, including
+                          nanoscaled MOSFETs, strained Si, strained SiGe,
+                          SOI, high-k/metal gates, and FinFETs.
+                                                                                                              Po-Ying Chen was born in Taichung, Taiwan, in
+                                                                                                              1963. He received the B.S. degree in chemical en-
+                                                                                                              gineering from Soochow University, Taipei, Taiwan,
+                                                                                                              in 1985, the M.S. degree in material science en-
+                                                                                                              gineering from National Sun Yat-Sen University,
+                                                                                                              Kaohsiung, Taiwan, in 1989, and the Ph.D. degree
+                          Fon-Shan Huang received the Ph.D. degree in
+                                                                                                              in electrical engineering from National Chiao Tung
+                          physics from Wayne State University, Detroit, MI.                                   University, Hsinchu, Taiwan, in 1995.
+                            Since 1980, she has been with the Department
+                                                                                                                 In 1995, he was with the Taiwan Semiconductor
+                          of Electrical Engineering, Tsing Hua University,
+                                                                                                              Manufacturing Corporation Research and Develop-
+                          Hsinchu, Taiwan, where she has been working on
+                                                                                                              ment Center, Hsinchu. Since 2007, he has been a
+                          spin glass, amorphous Si devices, Si doping in GaAs,     Member of the faculty with the Department of Information Engineering, I-Shou
+                          GaAs MESFETs, and ultrathin oxynitride. Currently,
+                                                                                   University, Kaohsiung. His current research interests include communication
+                          she is a Professor and is engaged in the development
+                                                                                   technology, including RFID, antenna effect, and microwave communication,
+                          of silicide technology, barrier metal, and multilevel    and flat-plane-display technology, including the clean process for LCD display
+                          metallization.
+                                                                                   planes and field emission display development.
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:00:55 UTC from IEEE Xplore. Restrictions apply.
+

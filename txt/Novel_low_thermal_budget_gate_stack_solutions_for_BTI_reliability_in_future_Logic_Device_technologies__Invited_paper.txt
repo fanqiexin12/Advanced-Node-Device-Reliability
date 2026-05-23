@@ -1,0 +1,396 @@
+                                                                                                                                                           Novel low thermal budget gate stack solutions for
+                                                                                                                                                           BTI reliability in future Logic Device technologies
+                                                                                                                                                           J. Franco*, H. Arimura, J.-F. de Marneffe, A. Vandooren, L.-Å Ragnarsson, Z. Wu1, D. Claes1, E. Dentoni Litta,
+                                                                                                                                                                                       N. Horiguchi, K. Croes, D. Linten, T. Grasser2, B. Kaczer
+                                                                                                                                                                 imec, Kapeldreef 75, 3001 Leuven, Belgium;1also at KU Leuven, 2T.U. Wien, Austria; *Jacopo.Franco@imec.be
+
+
+
+
+2021 International Conference on IC Design and Technology (ICICDT) | 978-1-6654-4998-4/21/$31.00 ©2021 IEEE | DOI: 10.1109/ICICDT51558.2021.9626482
+                                                                                                                                                                                                                           (Invited paper)
+
+                                                                                                                                                             Abstract— We discuss low thermal budget gate stack
+                                                                                                                                                         solutions for BTI reliability, compatible with novel stacked
+                                                                                                                                                         device integration schemes (e.g., Sequential 3D) and
+                                                                                                                                                         architectures (e.g., nanosheets, CFETs). Dipole formation at the
+                                                                                                                                                         interface between the SiO2 IL and the high-k dielectric
+                                                                                                                                                         improves the nMOS PBTI reliability and enables effective
+                                                                                                                                                         Work Function tuning with a single gate metal, without any
+                                                                                                                                                         sizable impact on the EOT and physical thickness of the gate
+                                                                                                                                                         stack. For pMOS, low temperature exposure of the SiO2 IL to
+                                                                                                                                                                                                                                         Figure 1: (a) Sketch of a sequential 3D stacking of transistor tiers, and
+                                                                                                                                                         atomic hydrogen before HKMG deposition is shown to largely                      (b) of stacked nanosheets (Coventor® image). Novel gate stack
+                                                                                                                                                         improve NBTI reliability, outmatching conventional RMG                          solutions compatible with the limited thermal budget available for top
+                                                                                                                                                         solutions based on high temperature ‘reliability anneals’ or                    tier fabrication, and with a tight vertical nanosheet pitch (VShP) are
+                                                                                                                                                         high-k first integration.                                                       required.
+                                                                                                                                                                                                                                                                  nMOS                                               pMOS
+                                                                                                                                                         Keywords—Sequential 3D, RMG, NBTI, PBTI, Multi-Vth,                                                      PBTI                                               NBTI
+                                                                                                                                                                                                                                                          0.1
+                                                                                                                                                         Nanosheet, CFETs.
+
+
+                                                                                                                                                                                                                                              Vth [V]
+                                                                                                                                                                                I.   INTRODUCTION
+                                                                                                                                                             The stacking of multiple device tiers in a Sequential 3D                                    0.01
+                                                                                                                                                         integration [Fig. 1(a)] has been recently proposed [1,2] as a
+                                                                                                                                                         possible solution to continue boosting CMOS performance.                                                                                                                   "Top" (as dep.)
+                                                                                                                                                                                                                                                                                                    T=125C
+                                                                                                                                                         In this approach, a fresh Si wafer is bonded on top of a                                                                                      tst=1ks                      w/ Rel. anneal
+                                                                                                                                                         processed wafer and thinned down; a second tier of devices is                               0.001
+                                                                                                                                                                                                                                                                  (a)                             tdelay=1ms      (b)               Foundry 28nm
+                                                                                                                                                         subsequently fabricated within the same process flow,                                                  0.3                    0.6      0.9 1.2 1.5 0.3               0.6     0.9 1.2 1.5
+                                                                                                                                                         enabling nanometric alignment and dense interconnections                                                        stress Vov [V]
+                                                                                                                                                         between top and bottom tier devices. Such an approach can                       Figure 2: (a) nMOS PBTI and (b) pMOS NBTI Vth as a function of
+                                                                                                                                                         also simplify the fabrication of Complementary FETs, a novel                    stress Vov for a RMG HKMG stack, after a conventional ‘reliability
+                                                                                                                                                         device architecture consisting of stacked n- and p-channel                      anneal’ or as-deposited. Note the inferior reliability for the as-deposited
+                                                                                                                                                         nanosheets [3], as compared to a monolithic stacked device                      case. Data of a Foundry28 process are also shown as a reference.
+                                                                                                                                                         fabrication flow [4,5]. Due to thermal stability limitations of                      4 SiO2 Ec                                                          4
+                                                                                                                                                         the bottom tier devices and interconnects, the top tier                                                                                 (a)                                          HfO2 Ec
+                                                                                                                                                         fabrication needs to be enabled at reduced thermal budgets.                          2                                                                  2
+                                                                                                                                                                                                                                                                                                                          PBTI electron traps
+                                                                                                                                                             In state-of-the-art Replacement Gate (RMG) integration,
+                                                                                                                                                         a so-called ‘reliability anneal’ after high-k deposition is                                                                            Si Ec
+
+                                                                                                                                                         customary to reduce defectivity of the dielectric stack [6]                          0                                                 Si Ev            0
+                                                                                                                                                         which in this integration flow is not exposed to the high
+                                                                                                                                                         temperature Source/Drain activation anneal, in contrast to                           -2                                                                 -2
+                                                                                                                                                                                                                                                                                       2
+                                                                                                                                                         conventional Gate-First integration. This anneal typically
+
+                                                                                                                                                                                                                                                                        [x1020 /cm3]
+                                                                                                                                                                                                                                                                                                NT=Nt0*exp(-x/0.5nm)
+                                                                                                                                                                                                                                                     NBTI
+                                                                                                                                                         involves several process steps, comprising: i) deposition of a                              hole traps                        1
+                                                                                                                                                                                                                                                                                                                                              HfO2 Ev
+                                                                                                                                                         sacrificial gate (e.g., TiN/amorphous Si cap), ii) a high                            -4
+                                                                                                                                                                                                                                                                                       0
+                                                                                                                                                                                                                                                                                                                 -4
+                                                                                                                                                         temperature (~900°C) spike anneal, iii) removal of the                                                                             0    0.4    0.8      1.2    1.6
+                                                                                                                                                                                                                                                    SiO2 Ev                                      oxide depth x [nm]                                  (b)
+                                                                                                                                                         sacrificial gate and deposition of the final Work Function                           -6                                                                 -6
+                                                                                                                                                         (WF) metal stack. While this approach enables the use of                              1019                        10          20
+                                                                                                                                                                                                                                                                                                                  1020                  10   21
+
+                                                                                                                                                         complex metal stacks in the final gate, circumventing their                                       N T IL [/cm3/eV]                                               N T HK [/cm3/eV]
+                                                                                                                                                         thermal stability limitations, it is not applicable for a top tier
+                                                                                                                                                                                                                                         Figure 3: Dielectric defect bands in (a) the SiO2 IL, and in (b) HfO2 as
+                                                                                                                                                         fabrication, as the high temperature step would degrade the                     estimated with Comphy [7,8] in an as-deposited low thermal budget
+                                                                                                                                                         performance of the bottom tier devices and interconnects.                       RMG HKMG stack (solid blue), and in a similar stack exposed to a high
+                                                                                                                                                         Furthermore, it might not be readily applicable to stacked                      temperature ‘reliability anneal’ (dashed red). PBTI reliability is limited
+                                                                                                                                                         nanosheets, as scaled vertical pitches could impede the                         by the shallow defect band in HfO2 centered close to Si Ec, while NBTI
+                                                                                                                                                         deposition and removal of the rather thick, ~7nm sacrificial                    is limited by the deep defect band in SiO2 close to Si Ev and by interface
+                                                                                                                                                                                                                                         stability. A graded density of SiO2 hole traps (inset) is deduced
+                                                                                                                                                         gate [Fig. 1(b)]. If the ‘reliability anneal’ is omitted in the                 experimentally [9], related to strain decaying away from the Si/SiO2
+                                                                                                                                                         RMG flow, a large BTI reliability penalty is observed both in                   interface.
+
+
+
+
+                                                                                                                                                         978-1-6654-4998-4/21/$31.00 ©2021 IEEE
+                                                                                                                                                      Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:11:25 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                          4.8
+
+                                                                                                                          4.7                  ~200meV
+                                                                                                                                                / Å EOT
+
+
+                                                                                                               eWF [eV]
+                                                                                                                          4.6
+
+                                                                                                                          4.5
+
+                                                                                                                          4.4
+
+                                                                                                                          4.3
+                                                                                                                                0        0.2          0.4         0.6       0.8       1
+                                                                                                                                    LaSiOx physical thickness [nm]
+                                                                                    Figure 5: Effective work function tuning obtained by depositing
+                                                                                    LaSiOx layers of increasing thickness between the IL and HfO2. A TiN
+                                                                                    gate metal was used in all cases. Notice a sizable eWF tuning for multi-
+                                                                                    Vth solutions is achieved with marginal gate stack thickness increase and
+                                                                                    even smaller EOT impact (given the k-value ~7.8 of the inserted layer).
+     Figure 4: (a) Band diagram sketch of a HKMG stack with interface
+     dipole insertion. A dipole forming layer (e.g., La-based) is deposited on                                                  stress: T=125C
+     the SiO2 IL to control the high-k (defect) band line-up towards the Si                                                     tstress=1ks
+     band edges. (b) Comphy simulations suggest that such dipole-induced                                        0.1             tsense=1ms
+
+
+
+
+                                                                                            PBTI Vth [V]
+     shifts can suppress electron trapping in the high-k, resulting in a reduced                                                         Low-T
+     Vth instability despite the unfavorable HfO2 defect band in low thermal                                                              RMG
+     budget gate stacks (cf. Fig. 3). (Note: the dotted line represents electron
+     trapping in the SiO2 IL, unaffected by the dipole.)
+                                                                                                            0.01
+                                                                                                                                    w/ LaSiOx                                  w/ LaSiOx
+   nMOS and pMOS (Fig. 2). This is ascribed to an enhanced                                                                                                                     + 525C-2h
+                                                                                                                                                              Foundry28
+   dielectric defect density (Fig. 3), particularly in HfO2 in the                                                              solid: planar
+                                                                                                                                                              ref.
+                                                                                                                                open: finFET
+   vicinity of the Si conduction band (detrimental for PBTI                                                                     lines: Comphy prediction
+   reliability), and in the SiO2 IL in the vicinity of the Si valence                                 0.001
+                                                                                                                          0.3                   0.6           0.9       1.2 1.5 1.8 2.1 2.4
+   band (detrimental for NBTI reliability). Novel gate stack
+   solutions are therefore required to achieve sufficient BTI                                                                                    stress Vov [V]
+   reliability in low thermal budget flows.                                         Figure 6: PBTI-induced Vth vs. stress Vov for a low thermal budget
+       We discuss the insertion of thin dipole-forming layers                       RMG stack, w/o (blue) and w/ LaSiOx insertion (green). A substantial
+   between SiO2 and HfO2 to improve the PBTI reliability and                        Vth reduction is observed in the latter case (both in planar and finFET),
+                                                                                    quantitatively in line with the Comphy prediction (lines) based only on
+   reduce the effective WF (eWF) by modulating the band line-                       the defect band calibrated on the as-deposited stack (w/o LaSiOx, see
+   up of the high-k dielectric with respect to the Si band edges,                   Fig. 3), by accounting for the dipole shift as estimated from eWF
+   and a low temperature exposure of the SiO2 interfacial layer                     modulation. Further reliability improvement is observed when exposing
+   (IL) to atomic hydrogen to improve the NBTI reliability and                      the gate stack to long (2h) post metal anneal at reduced temperature
+   increase the eWF. Both these solutions are compatible with                       (525°C, in contrast to the 850-900°C spike anneals used in conventional
+   low thermal budget process flows and stacked nanosheet                           RMG flows). Data of a Foundry 28nm process are also shown as a
+                                                                                    reference.
+   architectures, and simplify the RMG integration as compared
+                                                                                                                     1.2
+   to the current flow with high temperature ‘reliability anneals’.                                                                                                      10Å
+                                                                                                                     1.1                                          8.5Å
+                                                                                                                                                 Low-T RMG
+                                                                                                                          1
+                   II.    INTERFACE DIPOLES FOR NMOS
+
+
+
+                                                                                                  PBTI max Vov [V]
+                                                                                                                                                  w/ dipole                    Foundry28
+                                                                                                                     0.9                  ~6.5Å                     7.5Å       Ref.
+                                                                                                                                    High-T
+      Interface dipoles can be formed on SiO2 [10] by depositing                                                     0.8             RMG                 6.5Å
+   suitable thin dielectric layers (before HfO2); La-based layers                                                    0.7
+                                                                                                                                                     5.5Å
+                                                                                                                                                5Å
+   induce negative dipoles which ‘shift up’ the HfO2 bandgap                                                         0.6
+                                                                                                                                                                           10Å
+   [Fig. 4(a)] and therefore reduce the eWF (Fig. 5), while Al-                                                                           4.5Å                       8.5Å Low-T
+                                                                                                                     0.5                                     7.5Å              RMG
+   based layers induce positive dipoles which ‘shift down’ the                                                       0.4                            6.5Å
+   HfO2 bandgap and increase the eWF. This eWF modulation,                                                           0.3
+                                                                                                                                    5Å       5.5Å
+   achieved with the insertion of ultra-thin layers, can enable                                                      0.2
+   simplified multi-Vth solutions with a single gate metal, as an                                                             0.7        0.9                1.1          1.3         1.5
+   alternative to the current offering based on complex and thick                                                                                    EOT [nm]
+   metals stacks (e.g., TiN/TaN/TiN/TiAl/TiN stacks with                            Figure 7: Benchmark plot of nMOS maximum operating Vov for 10 year
+   various layer thickness combinations used to modulate the                        reliable operation (defined as the Vov required to induce a V=4mV after
+   eWF from p-type to n-type).                                                      1ks stress at 25°C, which corresponds to ~50mV shift at 10 years, 125°C
+      A negative interface dipole can be exploited to minimize                      for a typical PBTI kinetics) vs. EOT, for different SiO2 IL thicknesses.
+   the interaction between electrons in the Si conduction band                      Dipole insertion (green diamonds) improves the PBTI reliability of the
+   and the HfO2 shallow defect levels (cf. Fig 3): Comphy                           low thermal budget gate stack (blue circles), matching a standard RMG
+                                                                                    solution based on a high temperature ‘reliability anneal’ (red triangle).
+   simulations [Fig. 4(b)] suggest the PBTI-induced Vth                             Notice the limited EOT penalty (~1Å, cf. datapoints w/o and w/ dipole
+   instability can be substantially reduced for increasing dipole                   with same IL thickness) induced by the thin dipole-forming layer can
+   shifts, and therefore the larger defect density in the non-                      be compensated by scaling the IL. Data of a Foundry 28nm process are
+   annealed high-k dielectric can become tolerable [8]. Note that                   also shown as a reference.
+   a high temperature anneal also results in an energy level shift
+   of the high-k defects [11], analogous to what can be achieved                   prediction (Fig. 6). A good thermal stability of the gate stack
+   with interface dipole engineering.                                              with LaSiOx insertion is also demonstrated: an even larger
+      Experimental results on planar transistors and finFET                        PBTI reliability improvement is observed when the gate stack
+   confirm that the PBTI Vth shift is reduced by dipole                            is exposed to long thermal steps post-metal (e.g., 525°C-2h),
+   engineering, quantitatively in line with the Comphy                             intended to mimic the impact on a bottom tier device of the
+                                                                                   thermal budget applied by the top tier fabrication. The
+
+
+
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:11:25 UTC from IEEE Xplore. Restrictions apply.
+   insertion of a La-based dipole-forming layer boosts the                         .
+   nMOS maximum operating Vov in a low thermal budget flow,
+   matching the PBTI reliability of a standard RMG solution
+   based on a high temperature reliability anneal, and
+   outmatching a ref. high-k first integration in terms of tolerable
+   oxide electric field (Fig. 7). These promising results were
+   reproduced with various SiO2 IL thicknesses: notice the small
+   EOT penalty induced by the La-based layer insertion (e.g.,
+   ~1Å for a ~2Å thick layer) can be compensated by a modest
+   IL scaling in order to match the EOT of a standard high
+   thermal budget RMG reference stack.
+          III. ATOMIC HYDROGEN TREATMENT FOR PMOS
+      In low thermal budget RMG stacks, excessive hole trapping
+   in the SiO2 IL [see Fig. 3(a)] limits the pMOS reliability [8].
+   In order to devise novel treatments for NBTI improvement in                     Figure 8: (a) Ab-initio calculations of the charge transition levels of
+   low thermal budget flows, it is crucial to understand the                       different defects in SiO2 [12]. While oxygen vacancy energy levels are
+                                                                                   too deep to contribute to NBTI in thin SiO2 layers, the hydroxyl-E’ and
+   microscopic defect structures of hole traps in SiO2. Ab-initio                  hydrogen bridge defects appear in a suitable energy range around the Si
+   calculations [12] suggest that oxygen vacancies have too deep                   valence band. (b) The electrically active hole trap density in SiO2 layers
+   charge transition levels to trap holes at the low gate voltages                 grown at (or exposed to) increasing temperatures [13] correlates
+   of relevance for Logic operation. In contrast, the defect levels                remarkably well with the stretched Si-O bond signal assessed by Fourier
+   associated with the hydroxyl-E’ and hydrogen bridge defect                      Transform Infra-Red spectroscopy [14]. This suggests (c) the
+                                                                                   Hydroxyl-E’ as the responsible of the excessive hole trapping which
+   structures [Fig. 8(a)] are in the vicinity of the Si valence band.              limits the NBTI reliability in low temperature SiO2 layers, as this defect
+   Hole trapping measurements in various IL’s suggest a                            structure is expected to form at stretched Si-O bonds.
+   dependence of the hole trap density on the growth (or anneal)
+                                                                                         o IL formation
+   temperature of the SiO2, with reducing defect densities in                                  ISSG 600°C 1.2/1.8nm or chemOx 0.6nm
+   layers grown at (or exposed to) temperatures in excess of                             o H* exposure (remote plasma) to              o 1.8nm HfO2 dep.
+   700°C [Fig. 8(b)]. This trend correlates remarkably well with                           passivate H-E’ oxide traps
+                                                                                              100/200/300°C, 10”-1800”
+                                                                                                                                         (300°C)
+                                                                                                                                       o 5nm TiN (450°C)
+   the density of stretched Si-O bonds as assessed by Fourier                            o [Sintering H2 400°C-20’ to re-passivate     o 60nm W dep. (430°C)
+   Transform Infra-Red Spectroscopy [14], suggesting                                       Pb interface defects before HKMG and
+                                                                                           avoid suboxide formation (EOT control)]
+                                                                                                                                       o Final sintering H2
+                                                                                                                                         400°C-20’
+   unrelaxed interface strain as the root cause of the excessive
+   hole trap formation in low temperature SiO2. In turn, this                      Table I: Schematic of the RMG process flow, with insertion of the low
+   insight points toward the hydroxyl-E’ (H-E’) defects as the
+   responsible hole trap structure, as these defects are expected                Fig. 9(b)]. For ultra-thin IL’s (e.g., 0.6nm chemical oxide),
+   to form at stretched Si-O sites. In the presence of hydrogen                  the treatment was found to induce a non-negligible EOT
+   (ubiquitous in the fabrication flow, and particularly in wet                  increase, ascribed to suboxide formation at interface Pb’s de-
+   oxidations), stretched Si-O-Si bonds tend to form Si-O-H                      passivated by atomic hydrogen. To circumvent this side
+   bonds to release strain, leaving behind Si dangling bonds                     effect, we perform a first sintering anneal in H2 right after the
+   across the oxide bulk [Fig. 8(c)], and particularly near the                  H* exposure (see Table I), in order to restore an optimal
+   interface (see Fig. 3 inset).                                                 passivation of the Pb defects before HKMG deposition. This
+      Si dangling bonds at the surface of the Si crystal (so-called              enables the use of a H* exposure at 300°C also on ultra-thin
+   Pb centers) are well known to be responsible for the                          IL’s of relevance for Core Logic [Fig. 9 (c)], with optimal
+   electrically active interface states in the Si/SiO2 MOS system.               NBTI reliability and good EOT control.
+   To ensure a low Dit density (<1010 /cm2), these interface                        A distinct correlation between NBTI improvement and
+   defects are passivated by hydrogen in standard fabrication                    eWF increase is consistently observed after various H*
+   flows by performing a sintering anneal in H2 or Forming Gas                   treatments [Fig. 10(a)]. This is ascribed to the beneficial
+   in the 400-450°C temperature range. Similarly, also the Si                    suppression of fixed positive charges in the IL, i.e., the
+   dangling bonds present at H-E’ sites across the oxide layer                   fraction of the hole trap defect band reaching inside the Si
+   can be passivated by hydrogen. However, standard anneals in                   bandgap [see Fig. 8(a)]. The low temperature atomic H*
+   molecular H2 have been found to be ineffective for this                       exposure can be therefore used also to tune the eWF for multi-
+   purpose at low temperatures [13]. In contrast, ab-initio                      Vth applications, without increasing the physical thickness of
+   calculations suggest that exposing a H-E’ defect to atomic                    the gate stack.
+   hydrogen (H*) might result in an almost spontaneous                              Finally, a benchmark plot of the maximum pMOS
+   passivation, with minimal thermal energy requirement; this                    operating Vov vs. EOT is shown in Fig. 10 (b). The low
+   passivation reaction can be therefore exploited in low                        temperature H* treatment, demonstrated on three different IL
+   temperature treatments.                                                       thicknesses (0.6/1.2/1.8nm) of relevance for Core Logic and
+      We have developed a remote plasma process to expose the                    I/O applications, clearly outmatches the NBTI reliability
+   SiO2 IL to hydrogen radicals right after growth, before                       achieved by standard RMG solutions based on high
+   HKMG deposition (Table I) [9,13]. This treatment has been                     temperature ‘reliability anneal’ or high-k first integration.
+   shown to dramatically improve NBTI reliability at
+   temperatures as low as 100°C [Fig. 9 (a)]. Higher                                                          IV.         CONCLUSIONS
+   temperatures (e.g., 300°C) can be used to reduce the exposure                   Novel gate stack solutions for BTI reliability and WF
+   time (e.g., from 600” to ~10”, for a similar NBTI                             tuning will be required in future CMOS technology nodes,
+   improvement) or to enhance the hole trap passivation in                       due to more stringent thermal budget constraints (e.g.,
+   thicker SiO2 IL of relevance for I/O application [e.g., 1.8nm,                Sequential 3D stacking), and aggressive pitches (e.g., stacked
+
+
+
+
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:11:25 UTC from IEEE Xplore. Restrictions apply.
+                                                                      1000
+
+
+
+
+                                                    NBTI Vth(tst=1ks,T=25C) [mV]
+                                                                               100
+
+
+
+
+                                                                                    10
+
+
+
+
+                                                                                                                            (a)                                     (b)                                            (c)
+                                                                                     1
+                                                                                      0.5             1         1.5     2 2.5 3 0.5          1     1.5         2 2.5 3 0.5                     1       1.5    2 2.5 3
+                                                                                                                                      stress Vov [V]
+     Figure 9: NBTI induced Vth as a function of the stress Vov in low temperature gate stacks with (a) 1.2nm, (b) 1.8nm, or (c) 0.6nm SiO2 IL, exposed to
+     H* at various temperature (100-300°C) and for increasing durations (10”-0.5h). The large Vth reduction observed at accelerated stress condition projects
+     to a dramatic (~1.5-2 orders of magnitude) improvement at low Vov=0.6V of relevance for Logic operation.
+                                                                                                                                                                                                   0.6nmILIL(chemOx)
+                                                                                                                                                                                                              (chemOx)
+                                                   1.6                              (a)                                         (b) w/ low-T                                                       0.6nm
+                                                                                                  300C-        300C-                                                                               1.2nm IL (ISSG 600C)
+                                                                                                  1800"         600"               atomic H*
+                                                                                                                                                                                                   1.8nmILIL(ISSG
+                                                                                                                                                                                                   1.2nm          600C)
+
+
+                                                                                                                                                                                1.8nm IL
+                                                   1.4                                                                                                                                                        (ISSG   600C)
+                                                                                                              100C-                   (green)
+
+
+
+
+                                NBTI max Vov [V]
+                                                                                                               600"                                                                                Foundry28
+                                                   1.2                                    300C-                                                                                                    1.8nm IL (ISSG 600C)
+                                                                                                      200C-                                                                                        chemOx + Rel. Ann. (high-T)
+                                                                                           10"
+                                                                                                       300"
+                                                        1                           300C-                                                                                                          chemOx    Al2O3
+                                                                                                                                                                                                   Foundry28+ Al2
+                                                                                                                                                                                                                   dipole (0.2
+                                                                                                                                                                                                                  (0.2-1nm)   8to 1nm) [IEDM18]
+                                                                                                                                                                                                                             [9]
+                                                                                                  100C-
+                                                                                     100"          100"                                                                                            chemOx + H* 300C-10" + Al2O3
+                                                                                                                                                                                                                       +Al2O    dipole (0.2nm)
+
+                                                                                                                                                   1.2nm IL
+                                                                                                                                                                                                                             3
+                                                   0.8                                            300C-                                                                                            chemOx  + Rel.[10]
+                                                                                                                                                                                                                  Ann. (high-T)
+                                                                                                                                                                                                   Si0.45Ge0.55
+                                                                                                                                                                                                     0.45Ge0.55 15  (Gate
+                                                                                                                                                                                                                      (Si   First,
+                                                                                                                                                                                                                          cap:      w/Sicap 2 to 0.65nm) [TED13]
+                                                                                                                                                                                                                               2-0.65nm)
+                                                                                            200C- 30"
+                                                   0.6                                       10"
+                                                                                                                                                                                                   Si0.45Ge0.55 (Gate First, w/Sicap
+                                                                                       100C-                                                                                                       2 to 0.65nm) [TED13]
+                                                   0.4                                    10"
+                                                                                     Ref.     H* exposures                            as-dep. (blue)
+                                                                                                    on 1.2nm IL
+                                                   0.2
+                                                                    4.8                     4.9           5           5.1 0.8     1    1.2       1.4          1.6         1.8              2
+                                                                                            eWF [eV]                                         EOT [nm]
+     Figure 10: (a) Correlation between the improvement of pMOS allowed operating Vov (defined as the Vov required to induce a V=2.5mV after 1ks stress
+     at 25°C, which corresponds to ~50mV shift at 10 years, 125°C for a typical NBTI kinetics) and eWF increase (estimated by modelling the measured C-V
+     curves with the CVC Hauser tool [16]), both resulting from the passivation of the IL traps by H*. (b) Benchmark of the maximum allowed Vov vs. EOT:
+     the low temperature H* exposure is consistently observed to boost the pMOS reliability (for three different IL thicknesses), outmatching standard RMG
+     solutions based on a high temperature ‘reliability anneal’ or high-k first integration, and bringing the Si pMOS NBTI reliability almost on par with best-
+     in-class Si-capped Si0.45Ge0.55 Gate-First pMOS [15].
+
+                                                                                                                                                       [7]  G. Rzepa et al., “Comphy—A compact-physics framework for unified
+   nanosheets). For nMOS, we have shown that dipole formation                                                                                               modeling of BTI”, in Microelectronics Reliability, Vol. 85, pp. 49-65,
+   at the interface between the SiO2 IL and the high-k dielectric                                                                                           2018, (http://www.comphy.eu);
+   improves the PBTI reliability while lowering the eWF,                                                                                               [8] J. Franco et al., "BTI reliability improvement strategies in low thermal
+                                                                                                                                                            budget gate stacks for 3D Sequential integration", in Proc.
+   without any sizable impact on the EOT and physical thickness                                                                                             International Electron Devices Meeting (IEDM), pp. 787-790, 2018;
+   of the gate stack. For pMOS, low temperature exposure of the
+                                                                                                                                                       [9] J. Franco et al., “Low temperature atomic hydrogen treatment for
+   IL to atomic hydrogen before HKMG considerably improves                                                                                                  superior NBTI reliability—Demonstration and modeling across SiO2
+   the NBTI reliability, outmatching conventional RMG                                                                                                       IL thicknesses from 1.8 to 0.6 nm for I/O and Core Logic”, in Proc.
+   solutions based on high temperature ‘reliability anneals’ or                                                                                             Symposium on VLSI Technology (VLSI), TFS2-1 pp. 1-2, 2021;
+   high-k first integration, and increases the eWF by reducing                                                                                         [10] K. Kita and A. Toriumi, “Origin of electric dipoles formed at high-
+   the hole trap and the fixed positive charge densities in SiO2.                                                                                           k/SiO2 interface”, in Applied Physiscs Letters 94, 132902, 2009;
+                                                                                                                                                       [11] G. Rzepa et al., “Efficient physical defect model applied to PBTI in
+                                  REFERENCES                                                                                                                high-κ stacks”, in Proc. International Reliability Physics Symposium
+   [1]   A. Vandooren et al., “3D sequential stacked planar devices on 300 mm                                                                               (IRPS), XT11 pp. 1-6, 2017;
+         wafers featuring replacement metal gate junction-less top devices                                                                             [12] T. Grasser et al., “On the microscopic structure of hole traps in
+         processed at 525°C with improved reliability”, in Proc. Symposium                                                                                  pMOSFETs”, in Proc. International Electron Devices Meeting
+         on VLSI Technology (VLSI), pp. 69-70, 2019;                                                                                                        (IEDM), pp. 530-533, 2014;
+   [2]   P. Batude et al., “Advances, challenges and opportunities in 3D                                                                               [13] J. Franco et al., “Atomic hydrogen exposure to enable high-quality
+         CMOS sequential integration”, in Proc. International Electron                                                                                      low-temperature SiO2 with excellent pMOS NBTI reliability
+         Devices Meeting (IEDM), pp. 151-154, 2011;                                                                                                         compatible with 3D Sequential tier stacking”, in Proc. International
+   [3]   J. Ryckaert et al., “The Complementary FET (CFET) for CMOS                                                                                         Electron Devices Meeting (IEDM), pp. 673-676, 2020;
+         scaling beyond N3”, in Proc. Symposium on VLSI Technology                                                                                     [14] E. San Andrés et al., “Rapid thermal annealing effects on the structural
+         (VLSI), pp. 141-142 , 2018;                                                                                                                        properties and density of defects in SiO2 and SiNx:H films deposited
+   [4]   S. Subramanian et al., “First monolithic integration of 3D                                                                                         by electron cyclotron resonance”, in Journal of Applied Physics 83(3),
+         Complementary FET (CFET) on 300mm wafers”, in Proc.                                                                                                1187, 2000;
+         Symposium on VLSI Technology (VLSI), 2020;                                                                                                    [15] J. Franco et al., “SiGe channel technology: superior reliability toward
+   [5]   C.-Y. Huang et al., “3-D Self-aligned Stacked NMOS-on-PMOS                                                                                         ultrathin EOT devices—Part I: NBTI”, in IEEE Transactions on
+         Nanoribbon Transistors for Continued Moore’s Law Scaling”, in Proc.                                                                                Electron Devices 60(1), pp. 396-404, 2013.
+         International Electron Devices Meeting (IEDM), pp. 425-428, 2020;                                                                             [16] J. R. Hauser and K. Ahmed, “Characterization of ultra-thin oxides
+   [6]   B. Linder et al., “Process Optimizations for NBTI/PBTI for Future                                                                                  using electrical C-V and I-V measurements”, AIP Conf. Proc. 449,
+         Replacement Metal Gate Technologies”, in Proc. International                                                                                       1998.
+         Reliability Physics Symposium (IRPS), pp. 4B1.1-5, 2016;
+
+
+
+
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:11:25 UTC from IEEE Xplore. Restrictions apply.
+

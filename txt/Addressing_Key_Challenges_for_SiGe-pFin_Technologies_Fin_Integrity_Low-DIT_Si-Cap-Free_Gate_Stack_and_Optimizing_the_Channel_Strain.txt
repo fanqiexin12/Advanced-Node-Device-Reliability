@@ -1,0 +1,250 @@
+             Addressing Key Challenges for SiGe-pFin Technologies: Fin Integrity,
+              Low-DIT Si-cap-free Gate Stack and Optimizing the Channel Strain
+    H. Arimura, E. Capogreco, K. Wostyn, G. Eneman, L.-Å. Ragnarsson, S. Brus, S. Baudot, A. Peter,
+                 T. Schram, P. Favia, O. Richard, H. Bender, J. Mitard, and N. Horiguchi
+                           imec, Kapeldreef 75, B-3001 Leuven, Belgium, email: Hiroaki.Arimura@imec.be
+Abstract: This paper shows the importance of oxygen control                      previous report showed that PVD TiN/W metal electrode
+at the SiGe fin surface and within the gate stack. Optimized                     dramatically reduces Dit compared to ALD-based TiN/W. The
+SiN liners are required to protect SiGe fins from oxidation                      higher Dit with ALD TiN/W can be mitigated by an NH 3 HK
+during a flowable CVD (FCVD) densification anneal.                               PDA [6]. We attribute Dit reduction to the PVD-TiN-induced
+Suppression of oxygen diffusion or scavenging from GeO via                       additional GeO scavenging, and the improvement with NH3
+metal electrode is essential to achieve a low-DIT SiGe gate                      PDA to reduced oxygen diffusion from the ALD-based TiN/W,
+stack. By replacing HfO2 with other dielectrics offering lower                   thus suppressing the GeO formation. Fig. 5 compares the effect
+oxygen diffusivity, impact of metal electrode deposition                         from a 700C NH3 PDA on HfO2/chem ox with Si and
+process as well as the HfO2 nitridation is corroborated to be                    Si0.7Ge0.3. A strong reduction in Dit is observed in the SiGe
+related to the oxygen diffusivity. Finally, when using an                        case, while for Si, the already low Dit is unaffected, suggesting
+embedded B-doped Si0.4Ge0.6 S/D, higher channel strain in                        that the reduced Dit on SiGe originates from Ge as previously
+Si0.7Ge0.3 than in Si p-fins is obtained as predicted by TCAD.                   reported [8]. The impact of metal deposition process was
+Introduction: High mobility channel materials are one of the                     investigated by using gate stacks with HfO2 replaced by HfON
+remaining knobs to improve the performance of aggressively                       (HfO2 + NH3 PDA) or 5 nm SiO2 (Fig. 6), offering low oxygen
+scaled CMOS [1]. While low-Ge-content SiGe is promising for                      diffusivity [9]. While a large Dit reduction (~3.5) is seen for
+pFET, one concern is the partial loss of substrate-induced                       HfO2, no clear difference is observed with SiO2 nor HfON,
+channel strain during fin recess for embedded S/D [2].                           indicating that the PVD-TiN/W-induced Dit reduction is due
+Furthermore, the lattice mismatch between the SiGe channel                       to oxygen scavenging from GeO. The smaller EOT reduction
+and SiGe S/D can be smaller than for Si channel and SiGe S/D,                    by PVD TiN/W for HfON than HfO2 is in line with the
+leaving a question about the advantage of SiGe fins in terms of                  suppressed O scavenging due to the reduced O diffusivity. By
+the channel strain. Precise control of the fin shape is imperative               capping the SiON after GeO scavenging with 5 nm SiO2, it is
+to achieve high channel strain. Furthermore, FCVD is needed                      also suggested that the unaffected Dit by TiN/W process is
+to improve the STI filling in scaled pitch devices. However,                     91011 cm-2eV-1, and ALD-based TiN/W causes ~2.3 Dit
+FCVD requires a densification anneal in an oxidizing ambient                     increase, while it is reduced from the initial Dit value by PVD
+with relatively high thermal budget [3]. Since SiGe is more                      TiN/W, in line with [6]. The role of NH3 PDA in reducing Dit
+easily oxidized compared to Si [4], this pose a considerable risk                of ALD-metal-gated stack was also studied by replacing 1.9
+to the SiGe fin integrity. Excessive oxidation of SiGe surface                   nm HfO2 with 2 nm Al2O3 or 5 nm SiO2, where lower oxygen
+during the gate formation also needs to be suppressed. We have                   diffusivity is expected (Fig. 7) [10]. Similar to Fig. 6, a
+previously reported a GeO scavenging process converting GeO                      significant Dit reduction is seen only for HfO2, strongly
+into SiO by H2 annealing, as a key process to reduce the high                    suggesting that the Dit reduction derives from the suppressed
+interface state density (Dit) of SiGe gate stack [5]. However,                   oxygen diffusion in HfO2. Negligible EOT reduction by NH3
+the Dit of the final gate stack was also shown to be highly                      PDA on Al2O3 is consistent with the model.
+sensitive to high-k nitridation and metal electrode deposition                   Channel strain in Si0.7Ge0.3 and Si FinFET: Nano-beam
+[6]. In this work, we show that a SiN liner can suppress the                     diffraction (NBD) was measured on Si and Si0.7Ge0.3 FinFETs
+oxidation of the SiGe fin during the STI module, and                             integrated with the same mask and device layout with
+controlling the oxygen diffusion through the high-k layer is the                 nominally the same embedded in-situ B-doped Si0.4Ge0.6 S/D
+key to a low Dit Si-cap-free SiGe gate stack. Finally, a benefit                 (Fig. 8). While about -1% of horizontal lattice mismatch
+of SiGe FinFET over Si in terms of strain is discussed.                          relative to Si substrate is found in Si FinFETs, that of Si0.7Ge0.3
+Suppression of SiGe fin oxidation: Fig. 1 shows the                              FinFETs is measured to be -1.2%. The resulting higher strain
+integration flow of the Si0.7Ge0.3 pFinFET device used in this                   in the Si0.7Ge0.3 FinFETs is further supported by stress
+work. A SiN liner is deposited after fin etching prior to FCVD                   simulations comparing the longitudinal channel stress of Si and
+SiO2 deposition, and later removed before dummy gate oxide                       SiGe fins with different S/D (Fig. 9). Due to the stress
+deposition. With an unoptimized SiN liner, severe fin                            relaxation after the fin recess, there is a strong recess depth
+narrowing was observed mainly in the middle of the SiGe fin                      dependence for SiGe fins as the Ge concentration increases.
+due to the oxidation of SiGe, followed by the removal of                         However, the stress generated by the embedded S/D more than
+SiGeO (Fig. 2(a)). With an improved SiN liner, fin oxidation                     compensates it, leading to a final higher stress for SiGe FinFET.
+was suppressed, preserving the fin (Fig. 2(b)). The impact of                    Conclusions: We have shown that the control of SiGe surface
+SiN deposition, FCVD densification anneal and SiN removal                        oxidation is key for SiGe FinFET integration. Fin oxidation
+was electrically evaluated by mimicking the FinFET processes                     during the FCVD-based STI module can be suppressed by a
+in a capacitor experiment (Fig. 3). Dit extracted at 100 kHz                     SiN liner, while the additional oxidation of SiGe channel
+shows negligible impact, confirming that the SiN liner and                       surface can cause Dit increase in gate stack module. When
+FCVD densification are harmless for the SiGe surface.                            SiGe fins are successfully integrated, higher channel strain
+Oxygen control in Si-cap-free SiGe gate stacks: Fig. 4(a)                        than in Si fins is expected, which can further strengthen the
+shows the Si-cap-free SiGe gate stack process flow. Our                          mobility improvement with the SiGe channel.
+
+
+978-1-7281-6460-1/20/$31.00
+  Authorized                    ©2020
+             licensed use limited to:    IEEE
+                                      Birla                                            2020
+                                            Institute of Technology & Science. Downloaded   Symposium
+                                                                                          on May 23,2026on
+                                                                                                         atVLSI Technology
+                                                                                                           14:07:02 UTC fromDigest
+                                                                                                                             IEEE of  Technical
+                                                                                                                                   Xplore.       Papers -
+                                                                                                                                           Restrictions   TC2.2
+                                                                                                                                                        apply.
+   Reference: [1] G. Yeap et • 300 mm Si wafer
+   al., IEDM 2019. [2] G.
+                                 •                                             FCVD SiN liner
+                                                                                                     (a)       Si0.7Ge0.3     (b)        Si0.7Ge0.3
+
+                                 •  Ground plane I/I + anneal SiN HM
+   Eneman et al., IEDM 2012. •• Si0.7Ge0.3 epi
+   [3] H. Kim et al., IITC 2012. • Fin patterning             SiGe
+   [4] F. K. LeGoues et al., • SiN liner
+   JAP 65, 1724 (1989). [5] K. •• FCVD STI + densification                                                                                SiN liner
+   Wostyn et al., ICSI/ISTDM • STI recess + SiN removal                                                        Si                        Si
+   2019. [6] H. Arimura et al., •• Dummy gate patterning               Si           Si         Si
+   IEDM 2019. [7] H. Mertens • Spacer + fin recess
+   et al., IEDM 2017. [8] C. H. • Si0.4Ge0.6:B S/D
+                                                                                                                       50 nm
+
+   Lee et al., VLSI 2016. [9] C. •• ILD0 fill                      Fig. 1. Si0.7Ge0.3 pFinFET Fig. 2. STEM of Si0.7Ge0.3 fins with (a) non-
+   S. Kang et al., VLSI 2002. • Dummy gate/oxide removal highlighted in this work. The optimized (thin) and (b) optimized SiN liner.
+                                                                   integration flow and key steps
+   [10] S. Ogawa et al., JAP • W fill / CMP
+                                  • Gate stack
+                                 •                                 schematics explains the use of The SiN liner is protecting the SiGe fin from
+   118, 235704 (2015).                                                                              oxidation, thus keeping it intact. STEM was
+                                 • Contact + M1 + HPA              SiN liner in the STI module.
+                                                                                                    measured after partial STI recess.
+               Densification RTA
+                  anneal                 TiN
+                                                  (a)     Si 0.7 Ge0.3                 (b)        (c)          • Chem ox.           1e13
+                                                                        a-Si
+                                                                                                               • NH anneal (700°C)                                        ALD-based
+                                                                                                                                                                                                                                          Si
+
+                                                                                                                                                                                                                                                          Dit (cm-2 eV -1 )
+                                               FCVD                                        HfON
+                                                                                                               • H anneal (775°C)
+                                                                       SiO2                                                                                                                                                                                                   1e12
+                    SiN                          SiN                                       SiON                             3                                      PVD     TiN/W                                                                                                       SiGe
+                                                                                                               • [GeO scavenging]
+                                                                                                                                                                                                         Cacc (fF/mm2 )
+                   SiGe                         SiGe                   SiGe                SiGe                                                                   TiN/W + NH3 HK PDA                                                                                          1e11
+                                                                                                                        2
+                                                                                                                                                                                                                                  SiGe                                                 Si
+                   (a)                             (b)                  (c)                    (d)                                                                                                                                                                            1e10
+                                                                                                                                                                    W                    W
+                                                                                                               • Rinse
+                                                                                                               • HfO
+                                                                                                                                                                                                                                                                               1e9
+                                                                                                                       (1.9nm)                                     TiN                   TiN                                      Open: w/o                                            w/o      NH3
+
+
+
+
+DIT (cm-2 eV-1 )
+                                                                                                                            2                                              O                   O
+
+                                                                                                               • NH                                                                                                               Solid:                                                        PDA
+                                                                                                                      PDA (650C)
+                                                                                                                            3                                      HfO2             HfON
+                                                                                                               • ALD-based
+                                                                                                                                                                                                                                  NH3 PDA
+                                                                                                                            TiN/W                                  SiON               SiON
+
+                                               8%                                                          •     PVD TiN/W                                          Ge
+                                                                                                                                                                   SiGe
+                                                                                                                                                                                         Ge
+                                                                                                                                                                                      SiGe
+                                                                                                                                                                                                                                  100 kHz
+
+                                                                                                               • H HPA (450°C)
+                                                                                                                        2                                           Si                   Si
+                                                                                                                                                                                                                                                    Vg (V)
+                                                                                                        Fig. 4. (a) Si-cap-free SiGe gate stack process                                                    Fig. 5. C-V curves of Si and Si0.7Ge0.3
+                                                                                                        reported previously [6]. Schematics of reported                                                    gate stacks showing the impact of NH3
+                                                                                                        methods for Dit reduction: (b) additional GeO                                                      HK PDA at 700C. A clearly lower Dit
+    Fig. 3. DIT of Si0.7Ge0.3 gate stack confirming                                                     scavenging by PVD TiN/W and (c) suppression                                                        with nitridation is only present for the
+    a small impact from SiN deposition, FCVD                                                            of Dit increase caused by released oxygen from                                                     SiGe gate stack (inset), implying that
+    densification anneal and SiN removal.                                                               ALD-based metal and its diffusion through HfO2.                                                    the high Dit is Ge related [8].
+                                                                                       O
+                                (a)                                O           5 nm                  (b) ALD-based →                                                     ALD-based TiN/W                                                            ALD-based TiN/W
+                                               O
+                                                                                                                                                                                                                          5 nm
+                                      HfO 2                 HfON               SiO 2                      PVD TiN/W                                                         HfO 2                NH3                      SiO 2
+                                      SiON                  SiON               SiON    O                                                                                                                                                                 HfO 2
+                                               O                   O                                                                   O                                                         PDA
+
+
+
+
+                                                                                                                                                DIT (cm-2eV-1)
+                                                                                                                                                                            SiON                                          SiON
+
+
+
+
+DIT (cm-2eV-1)
+                                      SiGe                  SiGe               SiGe                                                                                                                                                                       SiON                                    NH3
+                                                                                                                                HfON                                        SiGe                                          SiGe
+                                      Si                    Si                  Si                         –0.5 Å                                                                                                                                         SiGe
+                                                                                                                                SiON   O                                     Si                                            Si                                                                     PDA
+                                                                                                                                SiGe                                                                                                                       Si
+
+                                                           Unaffected Dit                                                       Si                                                         Al2 O 3                                                                                           Al2 O 3
+
+                              ~2.3
+                                           ~3.5                                                                                                                                              SiON                                                                                           SiON
+                                                           by TiN/W                                                                                                             NH3           SiGe                           NH3                                                             SiGe
+                                                                                                                O                    –0.3 Å
+                                                                                                       HfO 2
+                                                                                                                                                                                PDA            Si                            PDA                                              NH3             Si
+                                                   ~0.6
+                                                                                                       SiON    O
+                                                                                                       SiGe                                                                                                                                                                   PDA
+                                                                                                       Si
+                                                                                                                                                                         (a)          Unaffected Dit by TiN/W                                       (b)
+                                   ALD-based → PVD TiN/W
+
+    Fig. 6. (a) Dit and (b) EOT of SiGe gate stacks showing the dielectric-                                                                                       Fig. 7. (a) Dit and (b) EOT of SiGe gate stacks showing the
+    dependent impact from TiN/W deposition process. While a dramatic Dit                                                                                          oxide-dependent impact from NH3 PDA performed prior to
+    reduction is seen by changing from ALD-based to PVD TiN/W for                                                                                                 ALD-based TiN/W deposition. Unlike the case with HfO2,
+    HfO2, it is not observed when HfON or thick SiO2 is used. The 5 nm                                                                                            nitridation-induced reductions in Dit and EOT are limited when
+    SiO2 fully negates the impact from TiN/W, suggesting that ALD / PVD                                                                                           the 1.9 nm HfO2 is replaced with 2 nm Al2O3 or 5 nm SiO2.
+    metal increases / reduces the Dit. EOT reduction by the PVD TiN/W                                                                                                                                                      500
+    becomes smaller with HfON due to the suppressed oxygen scavenging.                                                                                                   Si3 N4 spacer                                                         Si fin                                   0% Ge S/D
+                                                                                                                                                                  Si3 N4                                                          0
+                           0.03
+                          0.03                                                         0.03
+                                                                                                                                                                                                                                               SiGe 25% fin                                                 Si Fin_
+                                                                         (a) Si fin                        (b) Si0.7Ge0.3 fin                                                                                             -500
+
+
+Lattice mismatch of fin
+                                                                                                                                                                                                      Stress (MPa)
+                           0.02
+                          0.02                                                         0.02                                                                                                                                                                                                                 0%Ge SD
+                                                                                                                                                                                                                     -1000                        SiGe 50% fin
+                                                                                                               Vertical          Relaxed                                                                                                                                                                    Si Fin_
+                           0.01
+                          0.01                             Vertical                    0.01                                                                                                                          -1500                                                                                  50%Ge S
+                                                                                                                ~1.2%                                                                                                                                                         Si fin
+                                                                                                                                                Si(Ge)                                                               -2000                                                                                  SiGe25 F
+
+
+
+  relative to Si sub.
+                                                                                  Relaxed                                                         Fin                                                                                            SiGe 25% fin                                               0%Ge SD
+                             00                                                            0                                                                        SiGe                        STI
+                                                                   ~1.0%                                   Horizontal                                               S/D                                              -2500                                                             50% Ge S/D           SiGe25 F
+                           -0.01
+                          -0.01                                                        -0.01                                                                                                                         -3000                SiGe 50% fin                                                      50%Ge S
+                                                                                                           Lg=30 nm
+                                                                                                                                                                                                                                                                                                   (b)
+                                           S               Horizontal               D       S                                        D                                                                               -3500
+                           -0.02
+                          -0.02                                                    -0.02                                                                                       Si sub.         (a)
+                                      00             20            40           60        0           20           40           60         80                                                                                         0    10       20                  30             40      50      60
+                                                     20            40           60      800           20           40           60         80
+                        Position (nm)                Position (nm)                                                                                                                                                                         Recess depth (nm)
+    Fig.8. Nano-Beam-Diffraction (NBD) of 30-nm Lg (a) Si and (b)                                                                                                Fig.9. Sentaurus-Process TCAD simulation. (a) An example of
+    Si0.7Ge0.3 FinFET with embedded Si0.4Ge0.6:B S/D. NBD was measured                                                                                           the simulated SiGe FinFET with 40 nm recess for SiGe S/D. (b)
+    in the center device after M1 for the Si and after post-RMG W CMP for                                                                                        Simulated longitudinal stress in SixGe1-x fin (x=0-0.5) averaged
+    the SiGe FinFET. CPP = 110 nm, Lfin = 660 nm, Wfin is ~7 nm (Si)                                                                                             over different fin height. Si and Si0.5Ge0.5 S/D were considered.
+    and ~14 nm (Si0.7Ge0.3).                                                                                                                                     Lg = 15 nm, CPP = 45 nm, Lfin = 450 nm and Wfin = 7 nm.
+
+
+978-1-7281-6460-1/20/$31.00
+  Authorized                    ©2020
+             licensed use limited to:    IEEE
+                                      Birla                                            2020
+                                            Institute of Technology & Science. Downloaded   Symposium
+                                                                                          on May 23,2026on
+                                                                                                         atVLSI Technology
+                                                                                                           14:07:02 UTC fromDigest
+                                                                                                                             IEEE of  Technical
+                                                                                                                                   Xplore.       Papers -
+                                                                                                                                           Restrictions   TC2.2
+                                                                                                                                                        apply.
+

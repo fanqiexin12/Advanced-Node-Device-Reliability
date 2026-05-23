@@ -1,0 +1,473 @@
+               IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 69, NO. 3, MARCH 2022                                                                                 915
+
+
+
+
+   LaSiOx - and Al2O3-Inserted Low-Temperature
+   Gate-Stacks for Improved BTI Reliability in 3-D
+               Sequential Integration
+ Zhicheng Wu , Graduate Student Member, IEEE, Jacopo Franco , Member, IEEE, Anne Vandooren ,
+Hiroaki Arimura, Lars-Åke Ragnarsson, Philippe Roussel , Ben Kaczer , Dimitri Linten, Nadine Collaert,
+                              and Guido Groeseneken , Fellow, IEEE
+
+   Abstract — Sequential 3-D stacking of multiple CMOS                            as functionality, e.g., by stacking the second tier of devices
+device tiers in a single fabrication flow requires the devel-                     on top of a fully processed bottom-tier device, by exploiting
+opment of reliable high-k/metal gate (HKMG) stacks at a                           the alignment accuracy of the lithography tool, the circuit
+reduced thermal budget (<525 ◦ C). The omission of the
+customary high-temperature gate-stack annealing results                           density can be further increased as compared to multidie
+in excessive dielectric defect densities. We have recently                        approaches [1]. Moreover, the 3-D sequential integration opens
+demonstrated on MOS capacitors the insertion of “defect                           versatile integration possibilities for the “More-than-Moore”
+decoupling” layers–LaSiOx for nMOS and Al2 O3 for pMOS–                           era, such as cointegration of different channel materials, e.g.,
+at the interface between SiO2 and HfO2 as a promising                             Ge-with-Si and GaN-with-Si [2], [3]. Given that any addi-
+approach to engineer the high-k band lineup and minimize
+charge trapping for improved bias-temperature-instability                         tional (high) thermal budget during top-tier device processing
+(BTI) reliability. In this article, we demonstrate this approach                  imposes a challenge on the thermal stability of the already-
+in planar transistors, which allows assessing the impact of                       processed bottom-tier device, reducing the thermal budget for
+defect decoupling on carrier mobility. First, a comparative                       top-tier device fabrication remains the main concern for 3-D
+study on the impact of LaSiOx and Al2 O3 insertion is per-                        sequential integration [1], [4]. Gate-stack bias-temperature-
+formed, highlighting the different strategies for improving
+positive BTI (PBTI) and negative BTI (NBTI) reliability. Sec-                     instability (BTI) reliability, which is sensitive to the applied
+ond, a comprehensive investigation on the effects of LaSiOx                       thermal budget, needs to be addressed with novel approaches
+and Al2 O3 insertion is conducted with a focus on BTI relia-                      for realizing reliable top-tier device operation in a 3-D sequen-
+bility and channel carrier mobility: a lack of penalty (Al2 O3 )                  tial circuit.
+or even improved carrier mobility (LaSiOx ) is reported for                          Multiple strategies have been considered for improving the
+the dipole-inserted gate stacks. Furthermore, we explore
+the simplified dual gate-stack integration for CMOS flow.                         gate-stack BTI reliability in low thermal budget processed
+A severe PBTI reliability penalty is observed if an Al2 O3 layer                  gate-stack [5]–[9]. Early studies with rare-earth incorporated
+(for hole trap decoupling) is deposited in the nMOS gate-                         oxide have shown to improve the BTI reliability [10], [11],
+stack, even if on top of the beneficial LaSiOx (for electron                      following the demonstration of La-induced dipole in Ge nFET
+trap decoupling). In contrast, the pMOS gate-stack is found                       with improved positive BTI (PBTI) reliability [12], [13].
+to be more tolerant to the presence of a residual LaSiOx
+layer on top of the beneficial Al2 O3 layer, suggesting a                         Recently, we have also shown LaSiOx - and Al2 O3 -inserted
+viable strategy for the simplified dual gate-stack integration.                   gate stacks on silicon MOS capacitors with improved BTI
+Finally, the reliability improvement is validated also on a                       reliability [14]–[16]. In this work, the LaSiOx - and Al2 O3 -
+FinFET test vehicle.                                                              inserted gate stacks are integrated into a planar transistor test
+  Index Terms — Bias-temperature-instability (BTI), carrier                       vehicle, which enables a more extensive evaluation including
+mobility, FinFET, low thermal budget gate-stack, sequential                       channel carrier mobility and validates the gate-stack integra-
+3-D integration, transistor.                                                      tion in a complete device fabrication flow (including Beck-
+                                                                                  End-Of-Line processing), and further into a FinFET test
+                    I. I NTRODUCTION
+                                                                                  vehicle to demonstrate the compatibility with 3-D device
+
+3   -D SEQUENTIAL integration is considered as an alter-
+    native approach to increase the circuit density as well
+                                                                                  architectures. We first perform a comparative study on the
+                                                                                  effects of LaSiOx and Al2 O3 insertion: facilitated by the
+  Manuscript received July 29, 2021; revised December 5, 2021;                    MOS capacitor test vehicle with slant-etched SiO2 interlayer
+accepted January 6, 2022. Date of publication January 25, 2022; date of           (IL), we investigate the different origins between PBTI and
+current version February 24, 2022. The review of this article was arranged        negative BTI (NBTI) reliability improvements, highlighting
+by Editor H. Wong. (Corresponding author: Zhicheng Wu.)
+  Zhicheng Wu and Guido Groeseneken are with IMEC, 3001 Leuven,                   the importance of scaling the SiO2 IL thickness to demonstrate
+Belgium, and also with ESAT-MICAS, KU Leuven, 3001 Leuven, Belgium                sufficient NBTI reliability by dipole insertion in low temper-
+(e-mail: zhicheng.wu@imec.be).                                                    ature processed gate-stack. Based on the result, both LaSiOx -
+  Jacopo       Franco,      Anne     Vandooren,       Hiroaki     Arimura,
+Lars-Åke Ragnarsson, Philippe Roussel, Ben Kaczer, Dimitri Linten,                and Al2 O3 -inserted gate stacks are integrated into planar
+and Nadine Collaert are with IMEC, 3001 Leuven, Belgium.                          transistors and the improved BTI reliability is confirmed:
+  Color versions of one or more figures in this article are available at          the observed improvement exceeds the typical effective oxide
+https://doi.org/10.1109/TED.2022.3141983.
+  Digital Object Identifier 10.1109/TED.2022.3141983                              thickness (EOT) (“constant E ox ”) scaling trend and is, there-
+
+                   0018-9383 © 2022 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                 See https://www.ieee.org/publications/rights/index.html for more information.
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+916                                                                              IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 69, NO. 3, MARCH 2022
+
+
+
+
+Fig. 1. Schematic representation of the stacked structure in a 3-D
+sequential integration and the cross-section TEM image of 3-D-stacked
+FinFET as an example [14].                                                        Fig. 2. Maximum over-drive (Vov ) for ten-year operation is extracted
+                                                                                  in MOS capacitor test vehicle with slant-etched SiO2 [21]. By inserting
+fore, attributed to the LaSiOx or Al2 O3 induced defect band                      0.4 nm LaSiOx , the reliability improvements exceed typical constant Eox
+decoupling (shifted away from channel carrier Fermi-level E f ).                  scaling trend when compared to the reference and demonstrate the
+                                                                                  benefits of the insertion layer, which improves the PBTI reliability by
+Second, we evaluate the channel carrier mobility: improved                        effectively decoupling the HK defect band from the available channel
+electron mobility is observed in the sample with LaSiOx ;                         electrons as depicted in the inset.
+despite the reported defectiveness of Al2 O3 (e.g., on III–V
+channel [17]–[19]), marginal or no hole mobility degradation
+is observed. Third, a complementary study of nMOSFET
+with Al2 O3 and pMOSFET with LaSiOx -inserted gate-stack is
+performed: the closer correlation between carrier mobility and
+BTI reliability is consolidated; furthermore, an opposite trend
+between PBTI and NBTI reliability in samples with identical
+insertion layer (LaSiOx or Al2 O3 ) is revealed. The latter may
+only be explained with the concept of defect band alignment,
+which shifts both the electron (“shallow”) and hole (“deep”)
+defect bands in the same direction (and therefore, improves                       Fig. 3. MOS capacitor test vehicle with a slant-etched SiO2 is used
+only PBTI or NBTI for a given dipole shift). Finally, simplified                  for evaluating the effect of Al2 O3 -insertion on NBTI reliability: despite
+LaSiOx and Al2 O3 integration schemes for CMOS fabrication                        the observed NBTI reliability improvement, saturation of the Max-Vov is
+                                                                                  observed in samples with thicker SiO2 , with the data converging toward
+are considered: combining the result from both MOS capacitor                      the trend of the reference stack (i.e., w/o the insertion). This indicates the
+and transistor test vehicles, “LaSiOx -on-Al2 O3 ” for pMOS and                   contribution of SiO2 IL defects to NBTI, as depicted in the inset, which is
+LaSiOx for nMOS shows better promise regarding both BTI                           fundamentally different from the PBTI reliability (Fig. 2).
+reliability and carrier mobility, with a simplified dual gate-
+                                                                                  thermal budget processed gate-stack (cf., w/ 0.4 nm LaSiOx )
+stack integration flow.
+                                                                                  shows clear improvement as compared to the reference: such
+              II. E XPERIMENT AND D ISCUSSION                                     improvement displays a steep slope at low EOT (where the
+                                                                                  SiO2 IL thickness is <5 Å for the LaSiOx gate-stack) and
+  The stacked structure of a 3-D sequential integration is
+                                                                                  then follows the typical E ox scaling trend [14].
+depicted schematically in Fig. 1: a bottom-tier device is fabri-
+                                                                                     Following the same concept, Al2 O3 is explored as an
+cated using standard CMOS process flow [4], after forming the
+                                                                                  insertion layer for pMOS: using the MOS capacitor test
+local interconnects with the back-end-of-line (BEOL) process,
+                                                                                  vehicle, considerable NBTI improvement is observed (Fig. 3),
+the top-tier is fabricated at a reduced thermal budget. As an
+                                                                                  which indicates that the high-k (HK) defect still impacts the
+example, the cross-section TEM of 3-D stacked FinFET can
+                                                                                  NBTI reliability in the studied low thermal budget gate-stack.
+be seen in Fig. 1 [20]. The process temperature limitation
+                                                                                  However, at the higher EOT range, the Max-Vov for ten-year
+(<525 ◦ C) for top-tier processing is dictated by the need to
+                                                                                  operation shows a saturating trend instead of the typical E ox
+preserve the functionality of the already-processed bottom-tier
+                                                                                  scaling trend as visualized through the dashed-line in Fig. 3:
+device as well as its BEOL interconnects.
+                                                                                  the maximum ten-year Vov does not increase with increasing
+                                                                                  SiO2 IL thickness (i.e., reduced E ox ). Such saturating trend is
+A. Demonstration of LaSiOx - and Al2 O3 -Inserted Gate                            explained by considering two opposite components partially
+Stacks on MOS Capacitor Test Vehicle                                              compensating each other: the increasing SiO2 IL thickness
+   The concept of defect band decoupling using LaSiOx is                          reduces the E ox under the same Vov , but at the same time
+deployed and demonstrated on an MOS capacitor test vehicle                        introduces more defects (i.e., larger oxide volume) that can
+with slant-etched SiO2 IL (Fig. 2) [15]. The slant-etching                        trap holes and degrade the NBTI reliability. As a result, to meet
+technique allows studying the impact of SiO2 IL scaling within                    the NBTI reliability target, it is necessary to combine Al2 O3
+the same wafer, further details of this technique can be found                    as HK defect band decoupling layer with a scaled SiO2 IL to
+in [21]. The C–V -extended measure-stress-measure (eMSM)                          ensure a reduced number of hole traps in the small IL volume.
+technique for BTI characterization [22], with a short sense-                         To further explore the gate-stack optimization space, SiO2
+delay of ∼15 ms is used to measure the BTI degradation in                         IL and HK defect bands are calibrated with the BTI simulation
+the MOS capacitor test vehicle. As visualized in Fig. 2, with                     framework “Comphy” based on the experimental data of the
+the insertion of 0.4 nm LaSiOx , the PBTI reliability in low                      reference stack without dipole-forming layers [14], [23]. The
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+WU et al.: LaSiOx - AND Al2 O3 -INSERTED LOW-TEMPERATURE GATE-STACKS FOR IMPROVED BTI                                                                        917
+
+
+
+
+Fig. 4. Comphy [23] NBTI simulation indicates that the Al2 O3 insertion           Fig. 5. Following the demonstration on MOS capacitor test vehicle
+could demonstrate advantages only when the SiO2 IL thickness is scaled
+                                                                                  (Figs. 2 and 3). (a) LaSiOx and (b) Al2 O3 insertion layers are further
+down: for 1.0 nm SiO2 IL sample (a) the NBTI is dominated by the
+                                                                                  implemented on transistor test vehicle. Both insertion layers effectively
+large defect density in SiO2 IL (dotted-line), therefore, HK defect band          improve the BTI reliability and meet the ten-year life-time requirement.
+decoupling using Al2 O3 shows marginal benefit. Instead, if 0.6 nm SiO2           Note: the BTI reliability target (Vov = 0.6 V, ΔVth = 6.6 mV) is determined
+is used (b) the NBTI reliability target could be achieved due to both
+                                                                                  from the empirical criteria of ten-year ΔVth,max = 50 mV with a time-
+decoupled HK defect band and reduced IL defect density. Detailed
+                                                                                  exponent of 0.16 [50 mV = A · (3.15 × 108 s)0.16 ], and projects back to
+calibration and defect band parameters can be found in [14]. Note: black
+                                                                                  the experimental stress condition of 1000 s [6.6 mV = A · (1000 s)0.16 ].
+solid line indicates the vertical “cut” at Vov = 0.6 V.
+
+impacts of SiO2 IL thickness and defect energy decoupling
+are studied: as shown in Fig. 4(a), defect energy decoupling
+affects NBTI marginally for a sample with 1-nm SiO2 IL at
+the Vov = 0.6 V, as the largest fraction of the hole traps resides
+in the IL itself in this case; in contrast, if the SiO2 IL is scaled
+down to 0.6 nm [Fig. 4(b)], the simulations suggest that the
+NBTI reliability target (Vov = 0.6 V, Vth = 6.6 mV) could
+be met with 0.2 eV decoupling between the HK defect levels
+and the Si valence band as induced by the insertion of Al2 O3 .
+Note that for the nMOS case (Fig. 2), a dipole shift is expected
+to improve the PBTI reliability irrespective of the SiO2 IL
+thickness, as electron traps are located primarily in the HK.                     Fig. 6. (a) eWF and (b) EOT as extracted by fitting the measured
+                                                                                  C –V curves with the CVC Hauser tool [23]. The degree of defect energy
+                                                                                  decoupling for both n- (orange) and p- (blue) MOSFETs can be estimated
+B. Evaluation of LaSiOx - and Al2 O3 -Inserted Gate                               from the relative eWF difference. As will be shown later, by properly
+Stacks on Transistor Test Vehicle                                                 choosing the insertion layer thickness, the BTI reliability targets can be
+                                                                                  met with minimal EOT penalty.
+   Based on the experimental and simulation study with
+the capacitor test vehicle, planar inversion-mode p- and                          insertion meet the BTI reliability targets and further support
+n-MOSFETs, featuring LaSiOx - and Al2 O3 -inserted HK/metal                       the effectiveness of the insertion layer in decoupling the HK
+gate (HKMG) stack with low process thermal budget                                 defect band from channel carriers E f , resulting in a benefi-
+(<525 ◦ C) are fabricated on 300 mm wafers. A replacement                         cially stronger field acceleration factor as we discussed in [25].
+metal gate (RMG, HK last) process is used, and no addi-                              Fig. 6 summaries the effective work function [eWF,
+tional thermal budget (except for the low-temperature back-                       Fig. 6(a)] and the EOT [Fig. 6(b)] as estimated by fitting the
+end process) is applied after gate-stack deposition. To emulate                   measured C–V curves with the CVC Hauser tool [26]: the
+the top-tier device processing condition, the entire process                      insertion of Al2 O3 effectively changes the band alignment
+flow is kept identical to the top-tier processing in our full                     between HK and SiO2 IL, which results in an “equivalent”
+3-D sequential integration [4], [20]. Furthermore, different                      eWF tuning up to 0.3 eV (“w/ 1-nm Al2 O3 ”). Up to ∼0.35 nm,
+Al2 O3 thicknesses are considered: since the Al2 O3 insertion                     EOT penalty (for sample “w/ 1-nm Al2 O3 ”) is obtained;
+could be effective only when the SiO2 is thin enough to                           however, by properly engineering the IL thickness, gate-stack
+minimize the NBTI contribution from SiO2 defects, all gate                        that meets the reliability target with the minimal EOT penalty
+stacks investigated in this work feature nominally identical                      can be expected for both p- and n-MOSFETs.
+SiO2 thickness of 0.7 nm, while the HfO2 thickness is 1.9 nm.                        We further extract the maximum over-drive Vov for ten-
+   The eMSM sequence [24] is used for characterizing the                          year operation (cf., Vth = 6.6 mV for 1000 s, based on
+BTI reliability of the fabricated transistors. Fig. 5 summarizes                  the power-law fitting in Fig. 5) and plot versus EOT in Fig. 7.
+the Vth versus Vov for LaSiOx - and Al2 O3 -inserted gate                        The Al2 O3 -inserted gate-stack demonstrates ∼0.3 V over-drive
+stacks: large improvement can be visualized in both gate                          improvement at the cost of ∼0.12 nm increase in EOT (cf.,
+stacks compared to samples without LaSiOx [Fig. 5(a)] and                         sample with 0.2 nm Al2 O3 , see arrow in Fig. 7); a similar
+Al2 O3 [Fig. 5(b)]. The improvements in all Al2 O3 -inserted gate                 conclusion can be drawn for LaSiOx . Such BTI improvement
+stacks are roughly aligned and even comparable to a reference                     exceeds the constant E ox scaling trend (dashed lines in Fig. 7)
+sample exposed to a high thermal budget (“w/ reliability                          and confirms that the observed BTI improvements are mostly
+anneal,” EOT ∼1.1 nm). Both samples with LaSiOx and Al2 O3                        due to the HK defect band decoupling with the insertion of
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+918                                                                              IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 69, NO. 3, MARCH 2022
+
+
+
+
+Fig. 7. Ten-year over-drive Vov (under the empirical criteria of ten-year
+ΔVth,max = 50 mV) is benchmarked against EOT on the transistor test
+vehicle. The estimated max-Vov is improved for both LaSiOx (triangle,             Fig. 8. (a) Electron mobility is extracted from long channel devices
+nMOSFET) and Al2 O3 (rectangle, pMOSFET) inserted gate stacks. The                (L × W = 10 μm × 10 μm) using the split-C –V technique [28]: the
+improvements exceed typical constant Eox scaling trend (represented by            electron mobility is plotted as a function of inversion carrier density ni .
+dashed lines), indicating an additional underlying mechanism for the BTI          Inset shows the schematic representation of the decoupled HK defect
+reduction (i.e., HK defect band decoupling).                                      band with the LaSiOx insertion. (b) Electron mobility is benchmarked at
+                                                                                  ni = 5 × 1012 /cm2 and electron mobility shows clear improvement with
+LaSiOx or Al2 O3 [14], [27], where the defect energy shift can                    the LaSiOx insertion.
+be estimated from the eWF modulation (∼0.2 eV for a sample
+with 0.2 nm Al2 O3 ) in Fig. 6(a).
+   To address another key concern for device performance,
+we extract the carrier mobility using the split-C–V tech-
+nique [28] on long channel devices (L × W = 10 μm ×
+10 μm). Fig. 8 summarizes the electron mobility in samples
+with LaSiOx , where a clear mobility improvement can be
+observed. For hole mobility in Al2 O3 -inserted gate-stack:
+despite the reported defectivity of Al2 O3 [17]–[19], which may
+induce additional remote Coulomb scattering (RCS [29]) and
+degrade the carrier mobility, only marginal (or no) mobility
+degradation is observed [Fig. 9(a)]. To further evaluate the
+potential impact from oxide defects, we plot the previously
+calibrated defect bands based on either Si or III–V channels
+in Fig. 9(b) [16], [18]: the defect band tails around −1.2 eV
+(around Si valence band edge E v ) and therefore, it could
+possibly degrade the hole mobility due to RCS. However,
+based on the extracted hole mobility (marginal or no mobility                     Fig. 9. (a) Hole mobility for sample with Al2 O3 -inserted gate-stack
+degradation), we consider the marginal impact of Al2 O3 defect                    is benchmarked at ni = 5 × 1012 /cm2 for all investigated samples.
+on hole mobility, may be due to either the ultrathin Al2 O3 layer                 (b) Calibrated HK defect bands [15], [17] are plotted to illustrate their
+                                                                                  potential impacts on channel hole mobility and on NBTI reliability. Note:
+deployed in this work or from the compensating roles between                      the “deep” defect band is responsible for NBTI degradation; the relatively
+the additional Al2 O3 defects and the reduced RCS impact                          low hole mobility here is mainly due to the low process thermal budget
+from the HK defects. Therefore, it can be concluded that by                       (<525 ◦ C) used in top-tier processing of 3-D sequential integration and
+                                                                                  can be potentially improved through, e.g., strain engineering [30].
+using LaSiOx for nMOS and Al2 O3 for pMOS, improved BTI
+reliability at improved (nMOS) or unaffected (pMOS) carrier
+                                                                                  We note that such orthogonal behavior may only be explained
+mobility can be achieved.
+                                                                                  by the defect band alignment.
+                                                                                     A schematic representation of the defect band alignment
+C. Complementary Study of nMOSFET With Al2 O3 and                                 with the presence of Al2 O3 is depicted in Fig. 10: the defect
+pMOSFET With LaSiOx -Inserted Gate-Stack                                          decoupling layer (Al2 O3 ) is designed for shifting the deep
+   Though the defect energy decoupling layer is designed for                      defect band (“hole trap,” responsible for NBTI), meanwhile,
+a fixed type of device, i.e., LaSiOx for nMOS and Al2 O3 for                      it also shifts the shallow defect band (“electron trap,” responsi-
+pMOS, it is important to note that the induced energy level                       ble for PBTI) and therefore, enhances the defects’ accessibility
+shift is expected to be the same for both defect bands in the                     for channel electrons under PBTI stress. Experimentally, the
+HK layer, i.e., hole (“deep”) and electron (“shallow”) traps.                     correlated defect band shifts result in completely opposite
+To validate this expectation, and to improve the understanding                    trends in p- and n-MOSFETs regarding both the maximum ten-
+of the impact of defect energy decoupling on both BTI reliabil-                   year over-drive [Vov , Fig. 10(a)] and the voltage acceleration
+ity and channel carrier mobility, we perform a complementary                      factor [γ , Fig. 10(b)] in all studied gate stacks, where the
+study by using the nMOSFET with Al2 O3 -inserted gate-stack                       latter parameter (γ ) is commonly considered as a sign of
+and pMOSFET with LaSiOx -inserted gate-stack (i.e., opposite                      the effectiveness of the defect energy level decoupling (the
+dipole polarities). As will be shown below, regarding both BTI                    larger the γ , the larger the energy level difference between
+reliability and carrier mobility, the inserted layers induce an                   channel carrier E f and defect energy level, the better the BTI
+opposite trend as compared to the respective target devices.                      reliability [14]–[19]). Furthermore, the electron mobility in
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+WU et al.: LaSiOx - AND Al2 O3 -INSERTED LOW-TEMPERATURE GATE-STACKS FOR IMPROVED BTI                                                                        919
+
+
+
+
+                                                                                  Fig. 12. (a) For the p-(NBTI) and n-(PBTI) MOSFET with identical gate-
+                                                                                  stack (LaSiOx ), the voltage acceleration factors (γ) show similar opposite
+                                                                                  trend as Fig. 10(b). (b) Hole mobility in LaSiOx -inserted gate-stack is also
+Fig. 10. For the n-(PBTI) and p-(NBTI) MOSFET with identical gate-                smaller than the reference (without insertion).
+stack (Al2 O3 ), the extracted maximum ten-year over-drive [Vov , in (a)]
+and the voltage acceleration factor [γ, in (b)] show completely opposite          D. Alternative Gate-Stack Choice for Simplified Dual
+trends. Note: the schematic band alignment shows the corresponding
+defect band “enhanced-coupling (PBTI in nMOSFET)” and “decoupling                 Gate-Stack Integration
+(NBTI in pMOSFET)” with the presence of Al2 O3 .
+                                                                                     As discussed in Section II-C, a dual gate-stack integration
+                                                                                  scheme, i.e., LaSiOx for nMOS and Al2 O3 for pMOS, is the
+                                                                                  only viable approach for improving both BTI reliability and
+                                                                                  carrier mobility in low temperature processed gate stacks
+                                                                                  with dipole insertion. However, such integration will require
+                                                                                  separate processing steps (e.g., deposition and patterning) for
+                                                                                  p- and n-MOSFETs, also at the cost of additional masks.
+                                                                                  Therefore, exploring a simplified dual gate-stack integration
+Fig. 11.    Extracted electron mobility for the same gate stacks as               solution is of primary interest.
+studied in Fig. 10, all samples with Al2 O3 -inserted gate stacks show
+clearly reduced electron mobility as compared to the reference (without
+                                                                                     For this purpose, we keep using the single insertion layer
+insertion).                                                                       to meet the BTI reliability target for one type of transistor
+                                                                                  as already discussed. The second type of insertion layer is
+samples with Al2 O3 shows significant reduction as compared                       directly deposited on top of the already deposited insertion
+to the reference (without insertion, Fig. 11): we attribute such                  layer without removing it; the BTI reliability is then evaluated
+reduction to the enhanced RCS due to the closer energy                            using the MOS capacitor test vehicle. Following the result of
+alignment between channel electron and HK defect, whereas                         Figs. 2 and 3, the BTI reliability for the “double” insertion
+the increased defect density in Al2 O3 at the conduction band                     layers are summarized in Fig. 13: significantly reduced PBTI
+edge may also play a role [Fig. 9(b)].                                            Max-Vov is observed in samples with “Al2 O3 -on-LaSiOx ,”
+   Also, an orthogonal trend between n- and p-MOSFETs is                          which results in an even lower PBTI Max-Vov than all ref-
+observed for LaSiOx (Fig. 12): the insertion of LaSiOx effec-                     erence samples [Fig. 13(a)]; in contrast, only small NBTI
+tively decouples the electron trap from channel carrier E f and                   Max-Vov degradation is found in “LaSiOx -on-Al2 O3 ” samples
+results in an increased PBTI voltage acceleration factor (γ ),                    [Fig. 13(b)]. These results indicate that using “LaSiOx -on-
+whereas the hole trap faces an opposite shift, which improves                     Al2 O3 ” for pMOS and LaSiOx for nMOS can be a potential
+the accessibility of the hole defect band for channel holes,                      solution for the simplified dual gate-stack integration: under
+consequently, a reduction of γ is obtained [Fig. 12(a)]. The                      this scenario, only the first deposited Al2 O3 needs to be
+hole mobility in LaSiOx -inserted gate-stack [Fig. 12(b)] shows                   removed from the nMOS channels, whereas the LaSiOx could
+a completely opposite trend [Fig. 8(b)] and further emphasizes                    be kept everywhere (i.e., on top of the Al2 O3 layer in the
+the importance of reducing accessible oxide defect energy                         pMOS). This approach would simplify the dual-gate-stack
+levels (e.g., by decoupling HK defect from channel carrier)                       integration, as only one additional masking/patterning step
+for improvements in both BTI reliability and carrier mobility.                    would be required.
+   The complementary study in this section provides insight                          The demonstrated solution, “LaSiOx -on-Al2 O3 ” for pMOS
+into the role of the defect energy decoupling layers. Combining                   (Fig. 14, B), is then implemented in the transistor test vehicle.
+the results from Sections II-A and II-B, the interaction between                  For minimizing the EOT penalty, a 0.2 nm Al2 O3 inser-
+the defect energy decoupling layers and the corresponding                         tion layer is used in transistor integration instead of the
+electron (“shallow”) or hole (“deep”) trap is revealed. As a                      0.5-nm Al2 O3 used in the MOS capacitor demonstration
+result, such a decoupling layer may be designed specifically                      (Fig. 13). For a better benchmarking of the BTI reliabil-
+for one transistor type, as implementation in the other tran-                     ity, other pMOS gate-stack choices (Fig. 14, A/C) are also
+sistor type (e.g., LaSiOx for pMOS) may result in poorer                          summarized: the “LaSiOx -on-Al2 O3 ” sample shows ∼0.1 V
+BTI reliability. A dual gate-stack integration scheme (LaSiOx                     NBTI Max-Vov improvement compared to the sample without
+for nMOS and Al2 O3 for pMOS) is, therefore, needed for                           insertion [Fig. 15(a)]. We attribute such limited improvement
+maximizing the benefits of the insertion of the defect energy                     to both the additional defect in Al2 O3 and the partial loss
+decoupling layers.                                                                of energy level decoupling as evidenced by the reduction of
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+920                                                                              IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 69, NO. 3, MARCH 2022
+
+
+
+
+                                                                                  Fig. 16. Limited hole mobility degradation is observed in sample with
+                                                                                  “LaSiOx -on-Al2 O3 .”
+
+
+
+
+Fig. 13. Simplified dual gate-stack integration scheme is explored using
+the MOS capacitor test vehicle. The “double” insertion layers [(a) “Al2 O3 -
+on-LaSiOx ” and (b) “LaSiOx -on-Al2 O3 ”] results are benchmarked based
+on the results of Figs. 2 and 3: small NBTI Max-Vov degradation is found
+in “LaSiOx -on-Al2 O3 ” samples (b) whereas significantly degraded NBTI
+Max-Vov is observed for “Al2 O3 -on-LaSiOx ” samples (a).                         Fig. 17. Dual dipole-based gate stacks (LaSiOx for nMOS and Al2 O3
+                                                                                  for pMOS) are successfully integrated into FinFET platform, further
+                                                                                  improvements of the BTI reliability are observed and mainly attributed
+                                                                                  to the modified electrostatics in fully depleted structures [32] (cf., FinFET
+                                                                                  with fin-width of ∼10 nm in this work), which results in a reduced oxide
+                                                                                  electric field at a given inversion charge density (∼Vov ) due to the
+                                                                                  negligible depletion charge.
+
+Fig. 14. Based on the results of Fig. 13, these potential gate-stack              E. FinFET Integration
+choices within the simplified dual gate-stack integration scheme are
+deployed on the transistor test vehicle. Note: 0.2 nm Al2 O3 is used in              After demonstrating the dual dipole integration and its
+sample B for transistor integration instead of the 0.5 nm Al2 O3 used in          impact on a planar transistor test vehicle, it is also impor-
+the MOS capacitor demonstration (Fig. 13).                                        tant to verify the suitability for a FinFET platform, where
+                                                                                  the enhanced electrostatic control due to its fully depleted
+                                                                                  body [32] may serve as additional BTI reliability “booster.” To
+                                                                                  confirm this trend, the dual dipole-based gate-stack (LaSiOx
+                                                                                  for nMOS and Al2 O3 for pMOS) is deployed in a FinFET test
+                                                                                  vehicle and its BTI reliability is shown in Fig. 17: as expected,
+                                                                                  improved BTI reliability compared to the planar transistors is
+                                                                                  observed. Such results pave the way toward the adoption of
+                                                                                  the dual dipole-based gate stacks in low-temperature processed
+                                                                                  devices, e.g., top-tier devices in 3-D sequential integration.
+
+                                                                                                  III. S UMMARY AND C ONCLUSION
+                                                                                     We have presented a comprehensive study on low thermal
+                                                                                  budget gate stacks with LaSiOx - and Al2 O3 -inserted layers for
+Fig. 15. (a) Maximum NBTI over-drive Vov for different gate stacks                interface dipole engineering, with a focus on BTI reliability
+(cf., Fig. 14) is extracted and benchmarked: despite the largely degraded
+NBTI reliability in gate-stack with LaSiOx only, NBTI Max-Vov improve-            and channel carrier mobility. Based on the experimental results
+ment is still observed for “LaSiOx -on-Al2 O3 ” sample. (b) Limited NBTI          in the MOS capacitor test vehicle, and their physical inter-
+improvement for “LaSiOx -on-Al2 O3 ” sample can be attributed to the              pretations as supported by a simulation study, both insertion
+reduced defect energy level decoupling as supported by the reduced
+eWF (compared to samples with Al2 O3 ).                                           layers (LaSiOx and Al2 O3 ) have been implemented in a planar
+                                                                                  transistor test vehicle. BTI reliability improvements exceeding
+eWF [Fig. 15(b)]; the latter is possibly caused by the ultrathin                  the typical constant E ox scaling trend have been demon-
+Al2 O3 layer, which allows the coexistence of dipoles with                        strated, thus, validating the beneficial impact of deploying
+opposite directions, i.e., AlO/SiO2 and LaSiO/SiO2 [31].                          such defect energy decoupling concept. Improved electron
+   Finally, the hole mobility is evaluated (Fig. 16): the reduced                 mobility has been obtained in LaSiOx -inserted gate-stack; for
+HK defect decoupling [as evidenced by the reduced eWF                             hole mobility, despite the reported defectiveness of Al2 O3 ,
+in Fig. 15(b)] in the sample with “LaSiOx -on-Al2 O3 ” brings                     marginal or no hole mobility degradation has been observed
+additional RCS as compared to the insertion of the single layer                   in all Al2 O3 -inserted gate stacks. The improved BTI reliability
+only (Al2 O3 , Fig. 9); consequently, ∼8% hole mobility degra-                    together with improved (or at least maintained) carrier mobil-
+dation is observed compared to both the reference (without                        ity, support the conclusion that LaSiOx and Al2 O3 insertion
+insertion) and Al2 O3 -only inserted gate stacks.                                 can serve as effective solutions for BTI reliability in low
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+WU et al.: LaSiOx - AND Al2 O3 -INSERTED LOW-TEMPERATURE GATE-STACKS FOR IMPROVED BTI                                                                          921
+
+
+
+
+thermal budget processed devices (e.g., top-tier device in 3-D                    [14] J. Franco et al., “BTI reliability improvement strategies in low thermal
+sequential integration). Furthermore, a complementary study                            budget gate stacks for 3D sequential integration,” in IEDM Tech.
+                                                                                       Dig., San Francisco, CA, USA, Dec. 2018, pp. 34.2.1–34.2.4, doi:
+using nMOSFET with Al2 O3 and pMOSFET with LaSiOx has                                  10.1109/IEDM.2018.8614559.
+been presented, revealing the closer correlation between BTI                      [15] J. Franco et al., “Low thermal budget dual-dipole gate stacks engineered
+reliability and channel carrier mobility, and therefore, consoli-                      for sufficient BTI reliability in novel integration schemes,” in Proc. Elec-
+                                                                                       tron Devices Technol. Manuf. Conf. (EDTM), Mar. 2019, pp. 215–217,
+dating the understanding of defect energy level decoupling and                         doi: 10.1109/EDTM.2019.8731237.
+its impact on the device electrical performance. To simplify the                  [16] J. Franco et al., “Gate stack thermal stability and PBTI reliability
+dual gate-stack integration, an alternative integration scheme                         challenges for 3D sequential integration: Demonstration of a suitable
+                                                                                       gate stack for top and bottom tier nMOS,” in Proc. IEEE Int. Rel. Phys.
+using “LaSiOx -on-Al2 O3 ” for pMOS and LaSiOx for nMOS                                Symp. (IRPS), Monterey, CA, USA, Apr. 2017, pp. 2B-3.1–2B-3.5, doi:
+has been proposed and verified on both MOS capacitor and                               10.1109/IRPS.2017.7936259.
+transistor test vehicles. Finally, the reliability benefit of dipole              [17] V. Putcha et al., “On the apparent non-Arrhenius temperature depen-
+                                                                                       dence of charge trapping in IIIV/high-k MOS Stack,” IEEE Trans.
+insertion has been demonstrated also in a FinFET platform.                             Electron Devices, vol. 65, no. 9, pp. 3689–3696, Sep. 2018, doi:
+                                                                                       10.1109/TED.2018.2851189.
+                                R EFERENCES                                       [18] J. Franco et al., “Demonstration of an InGaAs gate stack with
+                                                                                       sufficient PBTI reliability by thermal budget optimization, nitrida-
+ [1] A. Vandooren et al., “Key challenges and opportunities for 3D sequential          tion, high-k material choice, and interface dipole,” in Proc. IEEE
+     integration,” in Proc. IEEE SOI-3D-Subthreshold Microelectron. Tech-              Symp. VLSI Technol., Honolulu, HI, USA, Jun. 2016, pp. 1–2, doi:
+     nol. Unified Conf. (S3S), Burlingame, CA, USA, Oct. 2018, pp. 1–4,                10.1109/VLSIT.2016.7573371.
+     doi: 10.1109/S3S.2018.8640203.                                               [19] J. Franco et al., “Characterization of oxide defects in InGaAs MOS
+ [2] W. Rachmady et al., “300 mm heterogeneous 3D integration of record                gate stacks for high-mobility n-channel MOSFETs (invited),” in IEDM
+     performance layer transfer germanium PMOS with silicon NMOS                       Tech. Dig., San Francisco, CA, USA, Dec. 2017, pp. 7.5.1–7.5.4, doi:
+     for low power high performance logic applications,” in IEDM Tech.                 10.1109/IEDM.2017.8268347.
+     Dig., San Francisco, CA, USA, Dec. 2019, pp. 29.7.1–29.7.4, doi:             [20] A. Vandooren et al., “First demonstration of 3D stacked finfets at a
+     10.1109/IEDM19573.2019.8993626.                                                   45 nm fin pitch and 110 nm gate pitch technology on 300 mm wafers,” in
+ [3] H. W. Then et al., “3D heterogeneous integration of high performance              IEDM Tech. Dig., San Francisco, CA, USA, Dec. 2018, pp. 7.1.1–7.1.4,
+     high-K metal gate GaN NMOS and Si PMOS transistors on 300 mm                      doi: 10.1109/IEDM.2018.8614654.
+     high-resistivity Si substrate for energy-efficient and compact power         [21] H. Arimura et al., “Guidelines for reducing NBTI based on its cor-
+     delivery, RF (5G and beyond) and SoC applications,” in IEDM Tech.                 relation with effective work function studied by CV-BTI on high-k
+     Dig., San Francisco, CA, USA, Dec. 2019, pp. 17.3.1–17.3.4, doi:                  first MOS capacitors with slant-etched SiO2 ,” in Proc. IEEE Int. Rel.
+     10.1109/IEDM19573.2019.8993583.                                                   Phys. Symp., Waikoloa, HI, USA, Jun. 2014, pp. 3C.4.1–3C.4.6, doi:
+ [4] A. Vandooren et al., “3D sequential stacked planar devices on                     10.1109/IRPS.2014.6860624.
+     300 mm wafers featuring replacement metal gate junction-less top             [22] E. Bury et al., “Reliability in gate first and gate last ultra-thin-EOT
+     devices processed at 525◦ C with improved reliability,” in Proc. IEEE             gate stacks assessed with CV-eMSM BTI characterization,” in Proc.
+     Symp. VLSI Technol., Honolulu, HI, USA, Jun. 2018, pp. 69–70, doi:                IEEE Int. Rel. Phys. Symp. (IRPS), Apr. 2013, pp. GD.3.1–GD.3.5, doi:
+     10.1109/VLSIT.2018.8510705.                                                       10.1109/IRPS.2013.6532087.
+ [5] A. Tsiara et al., “Performance and reliability of a fully integrated 3D      [23] G. Rzepa et al., “Comphy—A compact-physics framework for unified
+     sequential technology,” in Proc. IEEE Symp. VLSI Technol., Jun. 2018,             modeling of BTI,” Microelectron. Rel., vol. 85, pp. 49–65, Jun. 2018,
+     pp. 75–76, doi: 10.1109/VLSIT.2018.8510625.                                       doi: 10.1016/j.microrel.2018.04.002.
+ [6] A. Tsiara et al., “Reliability analysis on low temperature gate stack        [24] B. Kaczer et al., “Ubiquitous relaxation in BTI stressing—New evalua-
+     process steps for 3D sequential integration,” in Proc. IEEE SOI-3D-               tion and insights,” in Proc. IEEE Int. Rel. Phys. Symp. (IRPS), Phoenix,
+     Subthreshold Microelectron. Technol. Unified Conf. (S3S), Oct. 2017,              AZ, USA, Apr. 2008, pp. 20–27, doi: 10.1109/RELPHY.2008.4558858.
+     pp. 1–3, doi: 10.1109/S3S.2017.8309219.                                      [25] J. Franco et al., “Understanding the suppressed charge trapping in
+ [7] C. Fenouillet-Beranger et al., “A review of low temperature process               relaxed- and strained-Ge/SiO2 /HfO2 pMOSFETs and implications for
+     modules leading up to the first (≤500◦ C) planar FDSOI CMOS devices               the screening of alternative high-mobility substrate/dielectric CMOS
+     for 3-D sequential integration,” IEEE Trans. Electron Devices, vol. 68,           gate stacks,” in IEDM Tech. Dig., Dec. 2013, pp. 15.2.1–15.2.4, doi:
+     no. 7, pp. 3142–3148, Jul. 2021, doi: 10.1109/TED.2021.3084916.                   10.1109/IEDM.2013.6724634.
+ [8] T. Mota Frutuoso et al., “RF performance of devices processed                [26] J. R. Hauser and K. Ahmed, “Characterization of ultra-thin oxides using
+     in low-temperature sequential integration,” IEEE Trans. Electron                  electrical C-V and I-V measurements,” in Proc. Int. Conf. Characteri-
+     Devices, vol. 68, no. 7, pp. 3157–3162, Jul. 2021, doi:                           zation Metrol. ULSI Technol., 1998, pp. 1–6, doi: 10.1063/1.56801.
+     10.1109/TED.2021.3080669.                                                    [27] J. Franco et al., “SiGe channel technology: Superior reliability toward
+ [9] S. M. Kim et al., “Drastic reliability improvement using H2 O2 /UV                ultrathin EOT devices—Part I: NBTI,” IEEE Trans. Electron Devices,
+     treatment of HfO2 for heterogeneous integration,” in Proc.                        vol. 60, no. 1, pp. 396–404, Jan. 2013, doi: 10.1109/TED.2012.2225625.
+     IEEE Int. Rel. Phys. Symp. (IRPS), Mar. 2021, pp. 1–6, doi:                  [28] J. Koomen, “Investigation of the MOST channel conductance in weak
+     10.1109/IRPS46558.2021.9405126.                                                   inversion,” Solid-State Electron., vol. 7, no. 16, pp. 801–810, 1973, doi:
+[10] B. Kaczer, A. Veloso, M. Aoulaiche, and G. Groeseneken, “Significant              10.1016/0038-1101(73)90177-9.
+     reduction of positive bias temperature instability in high-k/metal-          [29] M. S. Krishnan, Y. C. Yeo, Q. Lu, T.-J. King, J. Bokor, and
+     gate nFETs by incorporation of rare Earth metals,” Microelec-                     C. M. Hu, “Remote charge scattering in MOSFETs with ultra-thin
+     tron. Eng., vol. 86, nos. 7–9, pp. 1894–1896, Jul. 2009, doi:                     gate dielectrics,” in IEDM Tech. Dig., Dec. 1998, pp. 571–574, doi:
+     10.1016/j.mee.2009.03.082.                                                        10.1109/IEDM.1998.746423.
+[11] M. Aoulaiche et al., “Positive and negative bias temperature insta-          [30] G. Eneman, A. De Keersgieter, A. Mocuta, N. Collaert, and A. Thean,
+     bility in La2 O3 and Al2 O3 capped high-k MOSFETs,” in Proc.                      “FinFET stressor efficiency on alternative wafer and channel orientations
+     IEEE Int. Rel. Phys. Symp., Apr. 2009, pp. 1014–1018, doi:                        for the 14 nm node and below,” in Proc. Int. Conf. IC Design Technol.
+     10.1109/IRPS.2009.5173402.                                                        (ICICDT), Jun. 2015, pp. 1–4, doi: 10.1109/ICICDT.2015.7165898.
+[12] H. Arimura et al., “Ge nFET with high electron mobility and superior         [31] H. Arimura et al., “Temperature-dependent La- and Al-induced dipole
+     PBTI reliability enabled by monolayer-Si surface passivation and La-              behavior monitored by femtosecond pump/probe photoelectron spec-
+     induced interface dipole formation,” in IEDM Tech. Dig., Dec. 2015,               troscopy,” Appl. Phys. Lett., vol. 96, no. 13, Mar. 2010, Art. no. 132902,
+     pp. 21.6.1–21.6.4, doi: 10.1109/IEDM.2015.7409752.                                doi: 10.1063/1.3374883.
+[13] H. Arimura et al., “Si-passivated Ge nMOS gate stack with low                [32] A. Chasin et al., “BTI reliability and time-dependent variability
+     D I T and dipole-induced superior PBTI reliability using 3D-compatible            of stacked gate-all-around Si nanowire transistors,” in Proc. IEEE
+     ALD caps and high-pressure anneal,” in IEDM Tech. Dig., Dec. 2016,                Int. Rel. Phys. Symp. (IRPS), Apr. 2017, pp. 5C-4.1–5C-4.7, doi:
+     pp. 33.4.1–33.4.4, doi: 10.1109/IEDM.2016.7838534.                                10.1109/IRPS.2017.7936331.
+
+
+
+
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:08:25 UTC from IEEE Xplore. Restrictions apply.
+

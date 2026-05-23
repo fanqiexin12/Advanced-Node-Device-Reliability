@@ -1,0 +1,497 @@
+              DETRIMENTAL IMPACT OF TECHNOLOGICAL PROCESSES ON BTI RELIABILITY OF
+                             ADVANCED HIGH-K/METAL GATE STACKS
+
+  X. Garros(1), M. Casse(1), C. Fenouillet-Beranger(2), G. Reimbold(1), F. Martin(1), C. Gaumer(1), C. Wiemer(3), M. Perego(3) and F. Boulanger(1)
+                                      (1) CEA-Leti, 17 avenue des Martyrs, 38054 Grenoble Cedex, France
+                                     (2) STMicroelectronics, 850 rue J. Monnet, 38926 Crolles Cedex, France
+                       (3) Laboratorio Nazionale MDM, CNR-INFM, via C. Olivetti 2, 20041, Agrate Brianza (Mi), Italy
+                                  phone :+33-438-78-9244 ; fax : +33-438-78-5140; email : xavier.garros@cea.fr
+
+                                ABSTRACT
+                                                                                                                ~100nm
+ A systematic study of mobility performances and Bias Temperature
+                                                                                                                              PolySi
+ Instability (BTI) reliability was done on a large variety of advanced
+ dielectric stacks. We clearly demonstrate that mobility performances                                          ~10nm         Capping No capping, TiN PVD
+ and NBTI reliability are strongly correlated and that they are affected
+                                                                                                                                         TiN ALD&PVD, TaC,
+ by the diffusion of nitrogen species N at the Si interface. Reducing                                          ~3-10nm         Gate      TaN, WN
+ the metal gate thickness favors the reduction of mobility
+ degradations and NBTI, but, also strongly enhances PBTI, due to a                                             ~1.5-3nm      High-k HfO2,HfSiO(N),HfxZr1-xO
+ complex set of reactions in the gate oxide. An optimum gate                                                   ~0.7-1nm         IL       SiO2,SiON
+ thickness must be found to obtain an acceptable trade off between
+ device performance and reliability requirements.                                                                               Si
+                                                                                       FIGURE 1. SCHEMATIC VIEW OF THE VARIOUS HIGH-K/METAL GATE
+                             INTRODUCTION                                                                                      STACKS STUDIED HERE
+
+     Today advanced gate oxide stacks are evaluated for the future
+                                                                                       Carrier mobility is extracted using the CV split technique. To
+ 32nm and 22 nodes. BTI reliability of these devices integrating these
+                                                                                   evaluate PBTI and NBTI shift at T=125°C while limiting possible Vt
+ new materials is a crucial issue. If the main BTI mechanisms are well
+                                                                                   relaxations, we have implemented a similar method than the one
+ known in conventional SiON technologies, it is much more difficult
+                                                                                   proposed by [1]. It consists in monitoring drain currents IdHigh and
+ to identify them in High-k/Metal Gate (HK/MG) stacks since they
+                                                                                   IdLow respectively at Vgstress and at Vg~Vt and in evaluating the Vt
+ are actually strongly process dependent. Contrary to SiO2/PolySi
+                                                                                   shift from the IdLow variation. Typical Vt shifts vs time obtained with
+ nodes, many schemes are possible to integrate high-k dielectrics with
+                                                                                   this technique are shown in Fig. 2. Obviously this method is not able
+ metal electrodes, and each HK/MG combination leads to the
+                                                                                   to characterize very fast trapping in the oxide but it is the most
+ formation of a unique gate stack with its own reliability. This large
+                                                                                   adapted to evaluate the long term degradations of a very large
+ number of integration scenarios means that our general
+                                                                                   number of samples. Interface trap density Nit was evaluated by
+ understanding of the BTI reliability of these oxides remains very
+                                                                                   charge pumping measurements at 1MHz.
+ limited. Yet it is fundamental to clearly identify the main physical
+ mechanisms which degrade the device performance and drive its BTI
+ reliability.                                                                                                       Vgstress                 HfSiON/TaN 3nm
+     In this study we propose to revisit the BTI reliability of HK/MG                                                    +1.4V           +1.6V
+ stacks by studying a very large variety of advanced dielectrics.
+
+
+
+
+                                                                                        PBTI shift Δ Vt (mV)
+                                                                                                                         +1.8V           +2.0V
+ Particularly we address the impact of the technological processes on                                   100
+ BTI reliability. In a first part the detrimental impact of nitridation
+ processes on device performance and NBTI reliability is
+ demonstrated. In the second part, the strong influence of the metal
+ gate thickness on PBTI is investigated. Finally, guidelines are given                                         10
+ to improve both performance and BTI reliability of HK/MG stacks.                                                                                      Idhigh(n)
+                                                                                                                                             Vg=Vstress
+                                                                                                                                                                      nth
+                            EXPERIMENTAL                                                                                                       Vg~Vt
+                                                                                                                                                                      meas
+                                                                                                                1 T=125°C                                  Idlow(n)
+     Conventional CMOS transistors were made on 300mm bulk
+                                                                                                                         0           1         2              3                   4
+ wafers. For this study, several Hf-based oxides were combined with                                                 10           10      10       10                         10
+ many metal gates TaN, TiN, WN, TaC (see Fig. 1). Generally 1.5-                                                                  Stress time (s)
+ 3nm High-k layers were deposited either by ALD or by MOCVD on
+                                                                                       FIGURE 2. TYPICAL PBTI SHIFT VS. TIME AT VARIOUS VGSTRESS.
+ Si covered by 0.7-1nm thick SiO2. Then 3-15nm thick metal gates
+                                                                                            W=L=1µM. INSERT: VG SIGNAL TO ESTIMATE ID(T)
+ were deposited on the top of the oxide by PVD or ALD. A TiN layer
+ is sometimes used as a capping layer before the polySi deposition.
+ To reduce the gate leakage current, Hafnium silicate films can be                                               NBTI IN ADVANCED HK/MG STACKS
+ nitrided by plasma (PN). After the gate stack deposition, a spike
+ anneal at 1050°C is used to activate S/D dopants.                                    NBTI is very sensitive to degradations at the bottom interface
+                                                                                   Si/SiO2. Like in conventional SiON/PolySi devices, nitrogen in
+                                                                                   High-K/Metal gate stacks has a detrimental effect on NBTI [2]. To
+                                                                                   investigate the role played by N on NBTI, we have first compared
+                                                                                   several Hafnium silicate oxides where N was intentionally
+
+
+
+
+                                                                                                       IEEE
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026
+978-1-4244-2889-2/09/$25.00        ©2009 IEEE                                     362                        CFP09RPS-CDR
+                                                                                                          at 14:02:51 UTC from47th
+                                                                                                                              IEEEAnnual
+                                                                                                                                   Xplore.International Reliability
+                                                                                                                                           Restrictions apply.
+                                                                                                                                            Physics Symposium, Montreal, 2009
+incorporated by forming a SiON bottom oxide and/or by PN of a                                                                                                 160
+HfSiO layer. As shown in Fig. 3, NBTI clearly increases with N                                                                                                                                             16
+                                                                                                                                                              140                    HfSiO(N)/TiN ALD
+
+
+
+
+                                                                                                                                    NBTI shift@Eox=8MV/cm
+content. The higher is the N content in the bottom oxide, the higher is                                                                                                                                    14
+the NBTI shift. Furthermore, for the same pedestal SiO2, NBTI is                                                                                              120
+
+
+
+
+                                                                                                                                                                                                                Max Nit @f=1MHz
+higher for HfSiON than for HfSiO. This effect is related to N                                                                                                                                              12
+species incorporated during the PN step which has diffused into the
+                                                                                                                                                              100                                          10
+pedestal oxide and generate defects inside it.                                                                                                                80                                           8
+                                    200                                                                                                                       60                                           6
+
+
+
+
+            NBTI shift -Δ VT@t=1000s (mV)
+                                                                                                                                                              40           NBTI                            4
+                                                                                                                                                              20
+                                                                                                                                                                           Nit                             2
+                                    150                SiON/HfSiON
+                                                                                                                                                               0                                           0
+                                                       %N                       SiO2/HfSiON                                                                         160 170 180 190 200 210 220 230
+
+                                    100                                                                                                                               Electron mobility µeff@1MV/cm
+                                                                                                                                          FIGURE 5. EXCELLENT CORRELATION BETWEEN NIT, NBTI AND
+                                                                                                                                                                           MOBILITY DEGRADATIONS
+
+                                            50                              SiO2/HfSiO                                           This fundamental result obtained on a few samples is actually
+                                                                                                                             verified on many other HK/MG couples as shown in Fig. 6. In this
+                                                                            TiN ALD 5nm                                      figure three families are easily distinguishable. Excellent results (A)
+                                            0                                                                                are obtained with non nitrided oxides and TaN, TaC gates whereas
+                                             4     5     6    7    8   9 10 11 12                                            family C corresponds to SiO2/HfSiON, where N has reached the
+                                                       Oxide field Eox (MV/cm)                                               bottom interface. Once again these NBTI results are very well
+                                                                                                                             correlated to mobility results (see Fig. 7). This confirms that, in most
+FIGURE 3. NBTI SHIFT VS. EOX FOR SEVERAL HFSIO(N) OXIDES.
+                                                                                                                             cases, N drives mobility and NBTI.
+    Fig. 4 shows that N also strongly degrades electron and hole
+mobility by increasing coulomb scattering. Actually all the results                                                                                                  Colors: HfSiO HfSiON HfZrO HfO2
+
+
+
+
+                                                                                                                              NBTI shift -Δ VT@t=1000s (mV)
+(NBTI, µ) are very well correlated as proved in Fig. 5. Thus N is
+both a mobility and reliability killer when it reaches the bottom                                                                                                   Symbols:
+interface.                                                                                                                                                               TaN           µeff~150
+                                                                                                                                                      150
+                                                                                                                                                                         WN
+                             400                                                                                                                                         TiN ALD
+                                                                                                                                                                                                    µeff~200
+
+
+
+
+Electron mobility (cm²/Vs)
+                             350                       NMOS                     PMOS     80                                                                              TiN PVD
+
+
+
+
+                                                                                              Hole mobility (cm²/Vs)
+                                                                                                                                                      100                TaC PVD
+                             300 %N
+                                                                           %N            60
+                             250                             SiO2/HfSiO
+                                                                                                                                                                           C                       µeff>220
+                             200                                                                                                                              50
+                                                             SiO2/HfSiON                 40                                                                                    B
+                             150                                                                                                                                                                   Intel
+                                                            SiON/HfSiON                                                                                                            A                       65nm
+                             100                                                         20                                                                    0
+                                       50                                                                                                                            4   5 6 7 8 9 10 11 12
+                                            0                                            0                                                                               Oxide Field Eox (MV/cm)
+                                                 0.5   1.0 1.5 0.0       0.5  1.0      1.5                                               FIGURE 6. NBTI VS EOX FOR MANY HK/MG STACKS. SYMBOLS:
+                                                        Effective Field (MV/cm)                                                          GATE MATERIAL COLORS: HIGH-K OXIDE. INTEL DATA FROM [11]
+FIGURE 4. ELECTRON AND HOLE MOBILITY FOR THE SAME HFSIO(N)
+OXIDES
+
+
+
+
+                 Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:02:51 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                       363
+                                                                                                                                                    TaN         TaN+TiN cap.
+                             200
+
+
+
+
+                                                                                                NBTI shift -Δ VT@t=1000s (mV)
+                                                    Colors: Nitrided Non nitrided                                           TaN 3nm
+                                                                                                                        200
+                                                          HfSiON HfSiO                                                           SiON
+
+
+
+
+     NBTI @Eox=8MV/cm
+                             150                                 HfZrO                                                           HfSiO
+                                       TaN 13nm                  HfO2                                                   150      HfSiON                                                 +TiN cap.
+                                                                                                                            TaN 13nm
+                             100 Symbols:                                                                                        SiON
+                                     TaN 3nm                                                                            100      HfSiO
+                                                                           100%
+                                     WN                                    universal µ                                           HfSiON                                     +TiN cap.
+                              50     TiN ALD
+                                     TiN PVD                                                                                    50
+                                     TaC PVD
+                               0                                                                                                                                    T=125°C
+                                    100     150                    200          250                                              0
+                                                                                                                                           4     5     6     7    8   9    10
+                                           Electron mobility µ@1MV/cm                                                                           Oxide Field Eox (MV/cm)
+  FIGURE 7. MOBILITY DEGRADATIONS ARE PERFECTLY CORRELATED                                                           FIGURE 9. IMPACT OF METAL GATE ON NBTI. NBTI INCREASES
+   TO NBTI. BOTH ARE STRONGLY ENHANCED IN NITRIDED OXIDES                                       WHEN A TIN CAP IS USED OR/AND WHEN THE MG THICKNESS IS
+                                                                                                INCREASED
+   N can be introduced in the gate oxide during the PN step but also
+
+
+
+
+                                                                                                                                                                                                       e mobility @1MV/cm (cm /Vs)
+unintentionally by the metal gate deposition process as shown                                                         200                                                                      400
+                                                                                                                          Nitrided gate                               Hf1-xZrxO 2.5nm
+previously by [3]. In Fig. 8 interface state density Nit is strongly                                                                                                                                   2
+                                                                                                                                TaN MOCVD
+
+
+
+
+                                                                                                NBTI@Eox=8MV/cm
+increased when a TiN capping is deposited on the top of the
+HfO2/TaN gate. This effect is related to the diffusion of N from the                                                  150       TiN ALD                                                        300
+TiN layer to the bottom SiO2 interface. This N diffusion occurs                                                                 TiN PVD
+during the dopant activation anneal since no Nit degradation is                                                                 TiN CVD
+observed if the TiN layer is removed before this RTP anneal.                                                          100                                                                      200
+                                                                                                                                                                                    TiN ALD
+                                             TiN Cap        TiN Cap removed before RTP
+                                                                         +TiN PVD
+                                                                                                                                50                                    Non nitrided gate        100
+
+
+
+
+  Pumped charge Ncp (/cm )
+ 2
+                                           PolySi
+                                                                                                                                                                       TaC PVD
+                                          TiN Cap
+                             10
+                                  11
+                                            TaN                               +TiN CVD                                           0                                                             0
+                                                                                                                                     0     2 4 6 8 10 12 14 16
+                                                                                                                                                                                                       -
+                                           High-k
+                                             IL
+                                             Si
+                                                               TiN is deposited first                                                      Metal Gate thickness tMG (nm)
+                                                               and removed
+                                                                                                 FIGURE 10. NBTI VS METAL GATE THICKNESS TMG. NBTI INCREASES
+                                       TaN 2nm                 before RTP anneal
+                                                                                                    WHEN THE TMG IS INCREASED DUE TO N DIFFUSION AT THE SI
+                                       w/o cap                                                                                                             INTERFACE
+                                  10
+                             10
+                                                                                                  Fig. 11 illustrates these mechanisms of both mobility and NBTI
+                                                                                               degradation induced by N diffusion from the gate.
+
+                                              -1.0          -0.5              0.0                                                         NBTI induced by metal gate
+                                                         Vbase (V)
+                                                                                                                                          Thin MG         Thick MG Thin MG
+                                                                                                                                           ~2-5nm          >5nm    +TiN Cap.
+    FIGURE 8. INTERFACE STATES BY CP ON A 2.5NM HFO2/2NMTAN                                                                                                                                   Spike
+ STACKS WITH OR WITHOUT TIN CAP. NIT IS INCREASED IN TIN
+                                                                                                                                                                                              anneal
+                                                                                                                                                                N       N           N
+                                                                                                                                                                                N
+ CAPPED STACKS
+                                                                                                                         Metal                 N            N               N
+    As shown in Fig. 9, this diffusion from the metal gate also affects                                                                                                 N
+NBTI which is strongly enhanced in non nitrided HfSiO oxides with                                                                                               N N     N
+a TiN capping layer. N diffusion from a nitrided metal gate is visible                                                               IL             N            N          N
+on SIMS profiles of HfO2/TaN stacks not shown here [7]. Moreover
+Fig. 10 shows that increasing the gate thickness also favors N                                                                                 Si            Si             Si       NN
+diffusion, regardless of the gate material. Indeed NBTI and mobility
+are degraded on HK oxides with thick nitrided gates and only the use
+of a non nitrided gate like TaC allows to obtain excellent mobility
+                                                                                                                                          N diffusionÆ Nit , NBTI , µ
+performance and NBTI reliability. Fig. 11 illustrates these
+mechanisms of both mobility and NBTI degradation induced by N                                                FIGURE 11. SUMMARY OF NBTI MECHANISM IN HK/MG STACKS
+diffusion from the gate.                                                                                                   INDUCED BY THE METAL GATE.
+
+
+
+
+    Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:02:51 UTC from IEEE Xplore. Restrictions apply.
+                                                                                         364
+                                     PBTI IN ADVANCED HK/MG STACKS                        the 8nm TaN gate, two distinct peaks of O can be observed at the
+                                                                                          PolySi/TaN and at the HfO2/TaN interface whereas O is found in the
+    PBTI was also investigated on these advanced dielectric stacks.                       entire TaN gate for the 2nm TaN sample. Moreover the SiO3 peak is
+PBTI is generally very low in thin HK oxides tHK<3nm when                                 very close to the HfO2 interface only for the thin gate.
+integrating with a thick gate like a 10nm TiN PVD gate (see Fig. 12)
+[2,4].                                                                                      Si      O                           Si            O
+                                         T=125°C                TiN PVD 10nm                              TaN 2nm                                   TaN 8nm
+
+
+
+
+ PBTI shift Δ VT@t=1000s (mV)
+                        140 HfO2                                    HfSiON
+                                 2.0nm MOCVD                              2.0nm                                 30Si                                    30Si
+                        120                                               2.5nm                                  TaO                                    TaO
+                                 2.5nm MOCVD
+                                                                                                                 TaN                                    TaN
+                        100      2.5nm ALD                          Intel data
+                                                                                                                 HfO                                     HfO
+                            HfZrO                                         65nm                                       2                                       2
+                         80      2                                                                               SiO                                     SiO
+                                 2.5nm ALD                                45nm                                       3                                      3
+                                60
+                                     Threshold
+                                40 detection
+                                20
+                                 0
+                                     5        6        7     8     9    10     11             FIGURE 14. SIMS PROFILES OBTAINED ON A 3NM HFO2 OXIDE
+                                                                                           WITH (B) TAN 2NM AND (D)TAN 8NM GATES. OXYGEN IS FOUND IN
+                                                    Oxide Field (MV/cm)                    THE WHOLE TAN FILM FOR THE 2NM SAMPLE AND SI MAYBE
+   FIGURE 12. PBTI OF MANY THIN HK OXIDES WITH A 10NM TIN                                  DIFFUSES FROM POLYSI TOWARDS THE HK/TAN INTERFACE
+ PVD GATE. PBTI IS VERY LOW REGARDLESS OF THE HIGH-K OXIDE
+ AND COMPARABLE TO INTEL DATA [11]                                                            These results allow us to propose a model to explain PBTI
+                                                                                          dependence on metal gate thickness (see Fig. 15). For thin gates,
+    However, contrary to NBTI, PBTI strongly increases when the                           oxygen diffuses from the HK layer into the gate creating O vacancies
+gate thickness is reduced as shown in Fig. 13 [5]. For TaN and TiN                        in the HK layer (1) responsible for enhanced PBTI. In addition,
+ALD gates with tMG<5nm, it can become more critical than NBTI.                            possible Si diffusion from the PolySi capping layer (2) can occur and
+This strong PBTI degradation for thin metal gates is different from                       also degrades the TaN/HfO2 interface as previously shown by [8].
+the classical effect associated to the crystallinity of the HK oxide                      For the thick TaN gate, diffusion of Si is not possible anymore (gate
+[4,6] since, for a fixed 5nm TiN ALD gate, PBTI increases when the                        too thick) and nitrogen, also responsible for NBTI degradation (see
+HK thickness is reduced.                                                                  above) can diffuse and passivate “O defects” in the bulk HK oxide
+                                                                                          (3) as foreseen by ab initio simulations [9].
+                      120
+                                                    T=125°C     HfO2 2.5nm                              High PBTI               Low PBTI
+                      100
+
+
+
+
+ PBTI@Eox=9MV/cm
+                                                                     TaN
+                                80                                   TiN PVD                  (1)+(2)       PolySi               PolySi           (1)+(3)
+                                                       THfZrO
+                                                                HfZrO 2.5nm                            Si
+                                60                                                            Thin MG                                    NN Thick MG
+                                                                     TiN ALD
+                                                       1.5nm                                   <5nm (2)? O                      O
+                                                                     TiN PVD                                                 (1)         (3) >5nm
+                                40                      2.0nm                                                          (1)
+                                                                                                       HK Si O                 O
+                                                                                                                                     N              Oxidized
+                                20       +TiN cap                                                       IL                                N
+                                                                                                                                                     layer
+                                 0                                                                             Si                        Si
+                                     0      2   4    6    8 10 12 14           16
+                                             Metal gate thickness (nm)                           (1)     O diffusion and oxidation of MG
+
+    FIGURE 13. IMPACT OF METAL GATE THICKNESS ON PBTI. PBTI                                      (2)     Possible Si diffusion from PolySi
+ INCREASES WHEN THE TMG IS REDUCED FOR TAN AND TIN ALD                                           (3)     Passivation of bulk oxide defects by N
+ GATE.
+                                                                                              FIGURE 15. POSSIBLE MECHANISM TO EXPLAIN THE                     PBTI
+   To explain the PBTI dependence with the metal gate thickness,                           INCREASE WHEN THE METAL GATE THICKNESS IS REDUCED
+SIMS analysis has been performed on HfO2/TaN stacks with two
+TaN thicknesses of 2nm and 8nm [7] (see Fig. 14). Differences
+appear in the Oxygen and the SiO3 profile for the two samples. For
+
+
+
+
+       Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:02:51 UTC from IEEE Xplore. Restrictions apply.
+                                                                                    365
+                    TRADE OFF BETWEEN PBTI, NBTI AND DEVICE                                                                                                                                       CONCLUSION
+                                                                   PERFORMANCE                                                                                               A systematic study of mobility performances and BTI reliability
+   Reducing the metal gate thickness favors the reduction of                                                                                                             was done on a large variety of advanced dielectric stacks. We clearly
+mobility degradation and NBTI, but, on the other hand, also strongly                                                                                                     demonstrate that mobility performances and NBTI reliability are
+enhances PBTI. This trade off is illustrated in Fig. 16, 17, 18 for the                                                                                                  strongly correlated and that they are affected by the diffusion of
+TaN and the TiN ALD gates where Vt, EOT, µ and BTI are reported.                                                                                                         nitrogen species N at the Si interface. Reducing the metal gate
+                                                                                                                                                                         thickness favors the reduction of mobility degradations and NBTI,
+                                                                      Vt-EOT                                                                                             but, also strongly enhances PBTI, due to a complex set of reactions
+                                       0.8                                                                2.0                                                            in the gate oxide. An optimum gate thickness must be found to obtain
+                                                            TiN PVD         TiN CVD
+                                                                                                                                                                         an acceptable trade off between device performance and reliability
+
+
+
+
+   Threshold Voltage VT (V)
+                                       0.7
+                                                                                                          1.8                                                            requirements.
+                                       0.6             TaN
+                                                                                                                                                                                             ACKNOWLEDGMENTS
+
+                                                                                                                            EOT (nm)
+                                       0.5                                                                1.6
+                                                                      TiN                                                                                                   This work was supported by the CEA-Leti and STMicrolectronics
+                                       0.4                                                                                                                               and the PULLNANO and FOREMOST projects for samples supply.
+                                                                                                          1.4
+                                       0.3                                                                                                                                                         REFERENCES
+                                       0.2                                                                                                                               [1]    B. Kaczer, V. Arkbipov, R. Degraeve, N. Collaert, G.
+                                                                      TiN             HfO2 2.5nm 1.2
+                                                                                                                                                                                Goodwin, Proc. of the IRPS 2005, pp. 381.
+                                       0.1                                                                                                                               [2]    X. Garros, M. Cassé, G. Reimbold, F. Martin, C. Leroux, A.
+                                          0             2      4      6      8    10     12         14                                                                          Fanton, O. Renault, V. Cosnier and F. Boulanger,
+                                                              TaN thickness (nm)                                                                                                “Guidelines to improve mobility performances and BTI
+                                                                                                                                                                                reliability of advanced High-K/Metal gate stacks” Proc of the
+    FIGURE 16. VARIATION OF VT AND EOT WITH TAN THICKNESS.
+                                                                                                                                                                                Symp. On VLSI Technology, 2008, pp. 68.
+ VT STRONGLY VARIES WITH TTAN. THIS CAN BE INTERESTING TO
+                                                                                                                                                                         [3]    M. Rafik, X. Garros, G. Ribes, G. Ghibaudo, C. Hobbs, A.
+ ADJUST VT IN CMOS PROCESS.
+                                                                                                                                                                                Zauner, M. Muller, V. Huard, C. Ouvrard, ”Impact of TiN
+                                                               Mobility/Reliability                                                                                             Metal gate on NBTI assessed by interface states and fast
+                                   120                                                                   300                                                                    transient effect characterization”, IEDM Tech. Dig., pp.825,
+
+
+
+
+            BTI shift@Eox=8-9MV (mV)
+                                                             µeff
+
+
+
+
+                                                                                                                e mobility@1MV/cm (cm /vs)
+                                                                      HfO2 2.5nm          TaN                                                                                   2007
+                                   100                                                                   250   2
+                                                                                                                                                                         [4]    X. Garros, P. Besson, G. Reimbold, V. Loup, T. Salvetat, N.
+                                                                                                                                                                                Rochat, S. Lhostis and F. Boulanger, “Impact of crystallinity
+                                            80                                                           200                                                                    of High-k oxides on Vt instabilities of NMOS devices
+                                                                                         TiN
+                                            60                                                 PVD       150                                                                    assessed by physical and electrical measurements”, Proc. Of
+                                                                                               CVD                                                                              the IRPS 2008, pp. 330.
+                                            40                                                           100                                                             [5]    H.J. Cho, H.L. Lee, S.G. Park, H.B. Park, T.S. Jeon, B.J. Jin
+                                                                                      PBTI                                                                                      et al., “The effects of TaN thickness and strained substrate on
+                                            20          NBTI                                             50                                                                     the performance and PBTI characteristics of poly-
+                                                                                                                                                                                Si/TaN/HfSiON MOSFETs”, IEDM Technical Digest 2004,
+                                              0   0                                                                                                                             pp. 503.
+                   4    6    8 10 12 14            0    2                                                      -
+                                                                                                                                                                         [6]    J. H. Sim, S.C. Song, P.D. Kirsch, C.D. Young, R. Choi, D.L.
+                  TaN thickness (nm)                                                                                                                                            Kwong, B.H. Lee and G. Bersuker, “Effects of ALD HfO2
+    FIGURE 17. NBTI, PBTI AND MOBILITY VS TAN THICKNESS.                                                                                                                        thickness on charge trapping and mobility”, Microelectronics
+ WHEN THE TAN THICKNESS IS REDUCED, BOTH NBTI AND µ                                                                                                                             Engineering, vol 80, pp. 218, 2005
+ DECREASE BUT PBTI STRONGLY INCREASES                                                                                                                                    [7]    C. Gaumer, E. Martinez, S. Lhostis, C. Wiemer, M. Perego,
+                                                                                                                                                                                V. Loup, D. Lafond, and J-M Fabbri, “Interface Study in a
+                                                                   Mobility/Reliability                                                                                         “Metal / High-k” Gate Stack: Tantalum Nitride on Hafnium
+
+
+
+
+                                                                                                                                  e mobility µ@0.6MV/cm (cm2/Vs)
+                                                                                                          250                                                                   oxide”, ECS fall meeting 2008
+                                                  80 HfZrO2 2.5nm
+
+
+
+
+                         BTI shift@Eox=8-9MV/cm
+                                                                                                                                                                         [8]    D.C. Gilmer, R. Hegde, R. Cotton, R. Garcia, V.
+                                                                                                          200                                                                   Dhandapani, D. Triyoso, D. Roan, A. Franke, R. Rai, L.
+                                                                                  NBTI
+                                                  60                                                                                                                            Prabhu, “Compatibility of polycrystalline silicon gate
+                                                                                                                                                                                deposition with HfO2 and Al2O3/HfO2 gate dielectrics”,
+                                                                                                          150                                                                   Appl. Phys. Lett., Vol. 81,pp.1288, 2002.
+                                                  40                                                                                                                     [9]    N. Umezawa, K. Shiraishi and T. Ohno, “First-principles
+                                                                                             µeff                                                                               studies of the intrinsic effect of nitrogen atoms on reduction
+                                                  20                                                      100                                                                   in gate leakage current through Hf-based high-k dielectrics”,
+                                                                   PBTI                                                                                                         Appl. Phys. Lett., Vol.86, pp. 143507, 2005.
+                                                                                       TiN ALD                                                                           [10]   K. Xiong, J. Robertson and S. J. Clark, “Passivation of
+                                                   0                                                       50                                                                   oxygen vacancy states in HfO2 by nitrogen” J. Appl. Phys,
+                                                       2      4   6   8 10 12 14                         16
+                                                                                                                                                                                Vol. 99, pp.044105, 2006.
+                                                             TiN ALD thickness (nm)                                           -
+                                                                                                                                                                         [11]   K. Mistry et al. “A 45nm Logic Technology with High-
+                                                                                                                                                                                k+Metal Gate Transistors, Strained Silicon, 9 Cu
+    FIGURE 18. SAME TREND THAN IN FIGURE 18 FOR TIN ALD                                                                                                                         Interconnect Layers, 193nm Dry Patterning, and 100% Pb-
+ GATE                                                                                                                                                                           free Packaging”, IEDM Technical Digest 2007, pp. 247.
+
+
+
+
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 14:02:51 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                                                                   366
+

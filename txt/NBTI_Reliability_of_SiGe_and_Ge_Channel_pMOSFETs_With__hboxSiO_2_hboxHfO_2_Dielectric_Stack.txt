@@ -1,0 +1,680 @@
+IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013                                                                          497
+
+
+
+
+            NBTI Reliability of SiGe and Ge Channel
+           pMOSFETs With SiO2/HfO2 Dielectric Stack
+         Jacopo Franco, Member, IEEE, Ben Kaczer, Jérôme Mitard, María Toledano-Luque, Philippe J. Roussel,
+             Liesbeth Witters, Tibor Grasser, Senior Member, IEEE, and Guido Groeseneken, Fellow, IEEE
+
+
+                                                                          (Invited Paper)
+
+
+
+   Abstract—Due to a significantly reduced negative-bias temper-
+ature instability (NBTI), (Si)Ge channel pMOSFETs are shown to
+offer sufficient reliability at ultrathin equivalent oxide thickness.
+The intrinsically superior NBTI robustness of the MOS system
+consisting of a Ge-based channel and a SiO2 /HfO2 dielectric
+stack is ascribed to a reduced availability of interface precursor
+defects and to a significantly reduced interaction of channel car-
+riers with gate dielectric defects due to a favorable energy decou-
+pling. Owing to this effect, a significantly reduced time-dependent
+variability of nanoscale devices is also observed. The superior
+reliability is shown to be process and architecture independent
+                                                                                     Fig. 1. (a) Gate stack of (Si)Ge devices used in this work. (b) Band diagram
+by comparing both our results on a variety of Ge-based device
+                                                                                     sketch in inversion. Channel holes are confined into the (Si)Ge QW due to the
+families and published data of other groups.                                         valence band offset (ΔEv ) between the (Si)Ge channel and the Si cap. The Si
+   Index Terms—Ge, NBTI, pMOSFET, reliability, SiGe.                                 cap thickness (tSicap ) therefore contributes to the Tinv of the gate stack.
+
+                            I. I NTRODUCTION
+                                                                                     a pMOS (Si)Ge channel [5], [9]. This approach allows also
+                                                                                     for the use of a standard high-k/metal gate stack consisting
+D      UE to the ever increasing electric fields in scaled CMOS
+       devices, reliability is becoming a showstopper for upcom-
+ing technology nodes. Although several groups have already
+                                                                                     of a SiO2 interfacial layer grown by oxidation of the Si cap
+                                                                                     and a HfO2 layer. However, open questions existed about the
+demonstrated functional Si devices with aggressively scaled                          reliability of such complex gate stacks.
+EOT down to ∼ 5 Å [1], [2], the stability of their parameters                           In this paper, we review our recent studies [10]–[16] regard-
+at operating conditions cannot be guaranteed [3], [4]. Mean-                         ing the NBTI reliability [17], [18] of Ge-based pMOSFETs
+while, the use of high-mobility channels is being considered                         with SiO2 /HfO2 dielectric stack. We show that this technology
+for further device performance enhancement in future CMOS                            offers a significant intrinsic reliability improvement which we
+technology nodes [5], [6]. The SiGe or Ge channel quantum-                           ascribe chiefly to a reduced interaction between channel carriers
+well (QW) technology (Fig. 1) in particular is considered for                        and oxide defects. The superior NBTI reliability is shown to be
+yielding enhanced mobility and pMOS threshold voltage tuning                         process- and architecture-independent, by comparing our data
+[7], [8].                                                                            on a variety of Ge-based device families with published data of
+   While the interface passivation of non-Si channel materials is                    other institutions. Furthermore, we show that the (Si)Ge-based
+typically considered a challenging and critical issue, extremely                     technology also significantly alleviates the time-dependent vari-
+promising device performance was recently obtained by grow-                          ability [19], [20], which arises as devices scale toward atomistic
+ing epitaxially a thin Si passivation layer (Si cap) on top of                       dimensions [21]. The extensive experimental results summa-
+                                                                                     rized here strongly support (Si)Ge pMOS technology as a clear
+   Manuscript received June 12, 2013; revised September 9, 2013; accepted            frontrunner for future CMOS technology nodes.
+September 10, 2013. Date of publication September 16, 2013; date of current
+version December 12, 2013. This work was performed as part of IMEC’s Core
+                                                                                        The paper is organized as follows: in Section II, the de-
+Partner Program. It was supported in part by the European Commission under           vices and the experimental methodology used in this work
+the 7th Framework Programme (Collaborative project MORDRED) under                    are described. In Section III, the impact of the main (Si)Ge
+Contract 261868.
+   J. Franco, B. Kaczer, J. Mitard, P. J. Roussel, and L. Witters are with IMEC,
+                                                                                     device process parameters on NBTI is assessed, and a gate stack
+3001 Leuven, Belgium.                                                                optimization for sufficient device reliability at ultra-thin EOTs
+   M. Toledano-Luque is with the Universidad Complutense de Madrid, 28040            is proposed. The NBTI kinetics in SiGe devices is discussed
+Madrid, Spain, and also with IMEC, 3001 Leuven, Belgium.
+   T. Grasser is with Technische Universität Wien, 1040 Vienna, Austria.             in detail and compared with standard Si devices in Section IV,
+   G. Groeseneken is with IMEC, 3001 Leuven, Belgium, and also with                  while in Section V a model for the superior NBTI robustness
+Katholieke Universiteit Leuven, 3000 Leuven, Belgium.                                is proposed. In Section VI we compare NBTI data of a variety
+   Color versions of one or more of the figures in this paper are available online
+at http://ieeexplore.ieee.org.                                                       of Ge-based device families with SiO2 /HfO2 dielectric stacks
+   Digital Object Identifier 10.1109/TDMR.2013.2281731                               with published data of other groups, showing the superior
+
+                                                                      1530-4388 © 2013 IEEE
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+498                                                     IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013
+
+
+
+reliability to be process- and architecture-independent. In
+Section VII we discuss how the reduced NBTI projects to a
+dramatically reduced time-dependent variability of nanoscale
+(Si)Ge devices. Finally, in Section VIII we discuss the impact of
+the proposed reliability-oriented (Si)Ge gate stack optimization
+on the device performance. The main conclusions are summa-
+rized in Section IX.
+
+                     II. D EVICE D ESCRIPTION
+   A sketch of SiGe device gate stack and its band diagram
+in inversion are depicted in Fig. 1. The channel layer consists
+of an epitaxially grown compressively strained thin Si1−x Gex
+layer, with thickness varying between 3 nm and 7 nm. Ge
+fractions up to x = 0.55 were used. Devices with relaxed-
+and strained-Ge channel (i.e., x = 1) were also considered. On                   Fig. 2. Extrapolated lifetimes as a function of gate voltage overdrive for
+top of the Si1−x Gex layer, a thin undoped Si cap was grown                      varying (a) Ge content, (b) QW thickness, (c) Si cap thickness. The NBTI ro-
+                                                                                 bustness is boosted by increasing the Ge fraction, increasing the QW thickness
+epitaxially, in order to passivate the surface and allow the use                 and reducing the Si cap thickness. Note that a reduced Si cap thickness also
+of a conventional SiO2 /HfO2 dielectric stack. The physical                      enables Tinv reduction. The extrapolated Vop values are plotted in Fig. 3 for
+thicknesses of this thin Si cap varied between 0.65 nm and                       fair benchmarking vs. Tinv .
+2 nm (as estimated from C–V curves and TEM pictures of the
+final device). A detailed description of the epi-process can be
+found elsewhere [22]. Gate stack fabrication started with a wet
+chemical oxidation (IMEC clean [23]) of the Si cap. On top of
+the obtained SiO2 interfacial layer (IL), a ∼1.8 nm thick HfO2
+layer was deposited by ALD. Finally, a PVD TiN metal gate
+was deposited. The metal gate thickness controlled the final
+IL thickness by means of the oxygen scavenging technique,
+as discussed in [1]. The mobility enhancement factor of SiGe
+devices w.r.t. Si ranged between 1.5x and 2.4x, depending on
+the gate-stack parameters [6], [9]. For comparison, a second set
+of standard Si channel devices with an identical gate stack was                  Fig. 3. Maximum operating overdrive for 10 years lifetime (T = 125 ◦ C,
+also used.                                                                       failure criterion ΔVth = 30 mV) vs. Tinv (evaluated at VG = Vth −0.6 V).
+   Due to the valence band offset between the (Si)Ge and the                     SiGe devices with a thin Si cap offer improved NBTI reliability, i.e., higher
+                                                                                 Vop . The observation is consistently reproduced for three different SiO2 IL
+Si cap [see Fig. 1(b)] inversion holes are confined in the high-                 thicknesses, obtained with the O-scavenging technique [1]. Note: the open-
+mobility channel layer, which therefore acts as a quantum                        diamond and the circles represent the Si ref. gate stack of Fig. 2(a) and the
+well (QW). The Si cap results in lower inversion capacitance                     SiGe gate stacks of Fig. 2(c), respectively; the solid diamonds represent Si
+                                                                                 benchmark data from [4].
+as compared to the accumulation capacitance [10]. For a fair
+benchmarking of these devices it is therefore necessary to                       the channel significantly improved the NBTI reliability, with
+consider the capacitance-equivalent thickness (CET) in inver-                    higher Ge fraction boosting the Vop . Increasing the thickness
+sion (Tinv , evaluated at VG = Vth − 0.6 V) which includes the                   of the SiGe QW from 3 nm to 7 nm gave an additional
+contribution of the Si caps of varying thicknesses.                              improvement of the NBTI reliability [Fig. 2(b)]. The most
+   NBTI stress experiments were performed using the ex-                          significant impact on the NBTI reliability was observed when
+tended measure-stress-measure technique [24]. The devices                        varying the Si cap thickness [Fig. 2(c)]. Interestingly, a reduced
+were stressed at T = 125 ◦ C with several gate overdrives, while                 thickness of this layer clearly improved the NBTI robustness.
+the sensing bias was VG = Vth0 . To minimize NBTI relaxation                     Naively one would expect the thinner Si cap to act as a reduced
+effects for the device lifetime predictions, ΔVth was evaluated                  tunneling barrier for holes, but conversely Vop increased as the
+at trelax = 1 ms. For each gate voltage the stress time needed to                Si cap thickness was decreased from 2 nm to 0.65 nm. This
+reach a failure criterion, assumed as 30 mV threshold voltage                    counter-intuitive observation is crucial for understanding the
+shift, was extracted. The 10 years lifetime operating overdrive                  superior NBTI reliability of the MOS consisting of a Ge-based
+(Vop ) was then extrapolated by fitting a power law to the                       channel and a SiO2 /HfO2 dielectric stack, as we will discuss
+lifetime vs. gate overdrive data sets (see Fig. 2).                              in Section V. Moreover, the observation is particularly relevant
+                                                                                 since a reduced Si cap thickness, while improving the NBTI
+                  III. E XPERIMENTAL R ESULTS                                    reliability, also reduces the device Tinv [thanks to reduced hole
+   Fig. 2 reports the individual impact of three major process                   spatial displacement, see Fig. 1(b)] and therefore enhances the
+parameters of the (Si)Ge pMOSFETs, i.e., the Ge fraction, the                    current drive performance.
+SiGe layer thickness, and the Si cap thickness, on the NBTI                         The Vop extracted for different Si cap thicknesses are shown
+reliability. As shown in Fig. 2(a), the introduction of Ge in                    in a benchmark plot vs. the Tinv values (Fig. 3) and compared
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+FRANCO et al.: NBTI RELIABILITY OF SiGe AND Ge pMOSFETs WITH SiO2 /HfO2 STACK                                                                                 499
+
+
+
+
+Fig. 4. A high Ge fraction (55%) in a 6.5 nm thick QW, combined with
+a thin Si cap (0.8 nm) boost Vop to meet the target VDD at ultra-thin
+EOT in a gate-first Metal Inserted Poly-Silicon (MIPS) flow (open circles, as
+compared to solid circle). The optimization was also implemented in a gate-
+last Replacement Metal Gate (RMG) flow: high-k last (HKL) SiGe sample             Fig. 5. (a) Measured ΔVth during NBTI stress at fixed stress conditions on
+with thick Si cap (square) shows poor NBTI robustness; an IL reduction by         a Si Ref. and on SiGe devices with different Si cap thicknesses. The SiGe
+means of O-scavenging in a high-k first (HKF) process flow (solid triangle),      device with the thinnest Si cap shows most reduced Vth instability. (b) ΔVth
+further reduces NBTI robustness; however, the SiGe gate-stack optimization        measured at different temperatures on the Si ref. devices, and on SiGe devices
+(open triangles) boosts the Vop above the ITRS target [25]. The results were      with two different Si cap thicknesses (2 nm and 0.65 nm). No clear difference
+reproduced for several process thermal budgets.                                   in the apparent ΔVth -activation energy is observed (extracted EA ≈ 60 meV).
+                                                                                  (c) Extracted NBTI ΔVth power-law pre-factors A: a significant reduction for
+with benchmark data measured on Si channel pMOSFETs. As                           the SiGe devices is observed, especially with a reduced Si cap thickness. A
+                                                                                  stronger Eox -acceleration for SiGe w.r.t. the Si ref. device is also noted.
+one can see, it is clear that reducing the Si cap thickness yields a
+significant Vop boost together with a Tinv reduction. Such a Vop
+boost for reduced Si cap thickness was observed consistently                         A significant difference is observed instead in the field-
+for several IL thicknesses. This trend is clearly opposite to the                 dependence. Fig. 5(c) shows the NBTI power law prefactors
+data collected on Si channel devices where a Tinv reduction                       A [i.e., ΔVth (tstress = 1 s)]. The prefactors clearly show a dra-
+(normally achieved by IL scaling) is always associated with a                     matic reduction for the SiGe devices, with a further reduction
+reliability reduction, as also shown in Fig. 3.                                   for a decreasing Si cap thickness. Moreover, a significantly
+   This remarkable property can be used to optimize the SiGe                      stronger Eox -acceleration for SiGe w.r.t. the Si ref. is clearly
+gate-stack and salvage the NBTI reliability of devices with ag-                   observed, resulting in further benefit at the lower operating
+gressively scaled IL. Fig. 4 reports that combining the beneficial                fields. This higher field-dependence is another crucial aspect
+effects of a high Ge fraction, a thicker QW and a thinner Si                      to understand the superior reliability of (Si)Ge technology, as
+cap, the NBTI lifetime was boosted above the ITRS [25] target                     discussed in Section V.
+VDD condition at ultra-thin EOT (10 years continuous operation                       NBTI is often ascribed to two components [26], [27]: a
+at |VG − Vth | ≈ 0.6 V at Tinv ≈ 1 nm, EOT ≈ 0.6 nm). We                          recoverable (R) one related to hole trapping in pre-existing
+note that other device degradation mechanisms as Channel                          bulk oxide defects (ΔNot ), and a so-called permanent one
+Hot Carrier and Time-Dependent Dielectric Breakdown do not                        (P ) typically associated with creation of new interfaces states
+represent a concern for this NBTI-optimized SiGe gate stack,                      (ΔNit ). To get insights into the measured NBTI trends, the
+as we observed in [16].                                                           charge pumping (CP) technique [28] was used to monitor the
+                                                                                  interface state creation during the NBTI stress. While ΔNit
+                                                                                  was monitored by CP, ΔNot was calculated by subtracting the
+                   IV. NBTI K INETICS IN (Si)Ge                                   ΔNit contribution from the total ΔVth measured. Fig. 6 reports
+   In this Section the NBTI kinetics on (Si)Ge devices is                         ΔNit and ΔNot evolutions measured on SiGe devices with
+discussed and compared to Si reference devices, highlighting                      two different Si cap thicknesses and on the Si ref. device for
+similarities and differences. Fig. 5(a) shows the typical NBTI                    fixed stress conditions (Eox = 10 MV/cm, T = 125 ◦ C). The
+ΔVth evolution vs. the stress time for the Si ref. and the SiGe                   SiGe device with a thin Si cap shows reduced both R and P ,
+devices with different Si caps. The NBTI ΔVth evolution is                        with the reduction in R being of higher relevance, since R
+often described as a power law of the stress time (ΔVth =                         contributes most to the total ΔVth measured at short tstress [cf.
+Atnstress ), with a pre-factor A dependent on the stress Eox ,                    y-axis of Fig. 6(a) and (b)]. Interestingly, ΔNit follows a power
+and an apparent exponent n typically reported in the range                        law with stress time with the same exponent of ∼0.25 for the
+of 0.15 to 0.25 [17] depending on the relaxation allowed by                       Si and for SiGe devices with different Si caps, suggesting the
+the measurement delay [24]. While no significant difference is                    same interface bond breaking process. This conclusion is also
+observable in the NBTI kinetics (similar time exponents [15]),                    supported by the P component showing the same dependence
+the SiGe devices show a significantly reduced ΔVth , especially                   on the stress electric field for the SiGe and Si reference devices,
+for the samples with reduced Si cap thickness. No significant                     as illustrated in Fig. 7.
+difference between Si and SiGe devices is also observed in the                       The above discussed experimental observations on SiGe
+temperature dependence of NBTI [Fig. 5(b)], with a typical                        devices with reduced Si cap thickness can be summarized as:
+apparent activation energy EA ∼ 60 meV [27].                                            1) Similar ΔVth kinetics;
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+500                                                        IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013
+
+
+
+
+Fig. 6. Total ΔVth split into (a) the so-called recoverable component of NBTI
+(R), assumed to be caused by filling of pre-existing oxide traps (Not ), and
+(b) the so-called permanent component (P ), assumed to be caused by ΔNit .
+ΔNit measured with charge pumping during NBTI stress were converted to
+ΔVth_Permanent (= ΔNit .q/Cox ) in order to decouple their contribution              Fig. 8. A model including defect bands in the SiO2 IL and in the HfO2 .
+from the total measured ΔVth . ΔNit follows a power law on the stress time           (a) Fewer defects are energetically favorable for trapping channel holes thanks
+with the same exponent (∼0.25) on all three samples. However SiGe devices            to the higher Fermi level in SiGe as compared to Si. (b) The additional
+with thinner Si cap show both reduced P and R, with the reduction of R having        voltage drop on a thicker Si cap ’pushes’ down the Fermi level in the channel
+a higher impact on the total ΔVth since R contributes most of the measured           (when benchmarking at constant electric field or constant gate overdrive) and
+ΔVth [cf. the y-axis ranges of (a) and (b)].                                         therefore more oxide defects become energetically favorable for hole trapping.
+                                                                                     (c) Calculated ΔVth vs. experimental data of the recoverable component.
+                                                                                     The model was first calibrated on the Si reference data, then the same defect
+                                                                                     band parameters were used to calculate the expected ΔVth for SiGe devices
+                                                                                     (including the valence band offset between the SiGe and the Si cap, and the
+                                                                                     voltage drop on Si caps of varying thickness). The simple model matches the
+                                                                                     experimental data remarkably well.
+
+                                                                                     (∼1 × 1012 cm−2 ), while these defects could not be detected
+                                                                                     (< 1011 cm−2 ) on a very thin Si cap. This observation suggests
+                                                                                     that the Ge segregation at the Si/SiO2 interface reported for
+                                                                                     Ge-based channels and enhanced by the use of a Si cap with
+                                                                                     reduced Si cap thickness [30] can reduce the Nit precursor
+                                                                                     defect density (Si-H bonds) and therefore the ΔNit during
+                                                                                     NBTI stress. We note, however, that the enhanced presence of
+Fig. 7. The P component (∼ ΔNit ) extracted with the universal relaxation            Ge atoms at the Si/SiO2 interface is likely to induce additional
+methodology [24], [26] and plotted vs. the stress electric field (Eox ) for the Si   electrically active interface states, thereby reducing the degree
+reference device and SiGe devices with two different Si cap thicknesses (2 nm
+and 1.3 nm). A reduced P component is observed for the SiGe device with a            of interface passivation of the unstressed device. This might
+thinner Si cap, while the similar Eox -dependence suggests the same interface        result in a trade-off between initial device performance and
+bond breaking process taking place as in the Si device.                              reliability, as discussed later on in Section VIII [cf. Fig. 16(a)].
+                                                                                        However, while this reduced creation of interface states
+   2) Similar apparent temperature activation (EA ≈ 60 meV)                          certainly plays a role in the improved NBTI reliability observed
+      as Si ref.;                                                                    for (Si)Ge channel devices, it cannot completely explain the
+   3) Reduced NBTI, i.e., lower power-law pre-factor;                                strongly reduced overall NBTI degradation which is mainly
+   4) Stronger Eox -acceleration;                                                    caused by a significant reduction of the hole trapping compo-
+   5) Similar ΔNit time exponent and field-dependence as Si;                         nent (ΔNot , cf. Fig. 6). We suggest that the ΔNot reduction
+   6) Significantly reduced ΔNit and ΔNot , with the latter                          is related to a favorable alignment shift of the Fermi level in
+      reduction being of greater relevance.                                          the SiGe channel with respect to the pre-existing bulk oxide
+                                                                                     defect energy levels [Fig. 8(a)]. Larger misalignment can cause
+                                                                                     carriers to interact with a smaller fraction of accessible oxide
+                                 V. M ODEL
+                                                                                     traps. We note that the carrier energy alignment to a defect level
+   The observations related to the generation of interface states                    has been often invoked to explain Positive BTI mechanisms
+[i.e., same time dependence, cf. Fig. 6(b); same voltage depen-                      in high-k/Metal Gate nMOS devices [31]–[33]. To model this
+dence, cf. Fig. 7; same apparent activation energy of total ΔVth ,                   effect, we assume the existence of defect bands both in the
+cf. Fig. 5(b)] suggest that the same bond breaking process at                        SiO2 IL and in the high-k layer. We note that the interacting
+the Si/SiO2 interface, i.e., the de-passivation of H-passivated                      defects might be located in both dielectric layers since the same
+Si dangling bonds (Pb0 ), is likely to be taking place also in                       NBTI trends on SiGe with different Si caps were consistently
+(Si)Ge devices. We have previously reported [12] Electron Spin                       observed when scaling the IL thickness (cf. Fig. 3). As depicted
+Resonance Spectroscopy (ESR) [29] measurements on a Ge                               in Fig. 8(a), the Fermi level in the channel determines which
+substrate with a thick Si cap which revealed a high Pb0 density                      part of the defect band is accessible to channel holes. Thanks
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+FRANCO et al.: NBTI RELIABILITY OF SiGe AND Ge pMOSFETs WITH SiO2 /HfO2 STACK                                                                                501
+
+
+
+to the band alignment of the (Si)Ge channel toward the gate
+stack, fewer defects are energetically favorable for channel
+holes. However, the additional voltage drop over a thicker Si
+cap (when benchmarking at fixed gate overdrive voltage or at
+fixed equivalent oxide electric field, as customary for NBTI
+studies), ’pushes’ the channel hole energy level down and there-
+fore more defects become energetically favorable for charging
+[Fig. 8(b)].
+   We implemented this model concept by representing the
+defect bands as Gaussian distributions over energy in order
+to calculate the induced ΔVth caused by accessible defects
+for different gate stacks and as a function of the applied gate
+overdrive voltage. The mean values of the distributions were
+pinned at 0.95 eV below the Si valence band for the IL (corre-
+sponding to the Eγ [E0/+ ] center in SiO2 [34]) and at 1.4 eV
+below the Si valence band for the high-k (corresponding to the
+neutral oxygen vacancy [Oo ] level in HfO2 [35]). All the defects
+                                                                                 Fig. 9. A clear correlation between the initial Vth0 and NBTI-induced ΔVth
+located above the channel Fermi level are considered occupied                    is consistently observed on SiGe devices with different process parameters:
+by trapped holes, while all the defects below are neutral. (Note:                devices with lower initial Vth0 always showed reduced Vth -instability, at any
+no trapping/de-trapping kinetics are included in this calculation,               given stress condition (|VGstress − Vth0 |). This is typically not observed for
+                                                                                 Si devices when benchmarking NBTI as a function of the overdrive voltage.
+i.e., the thermodynamic equilibrium is represented.) The model                   (b) A lower device Vth0 corresponds to a higher channel Fermi level energy
+was first calibrated using the NBTI data on the Si reference                     (EF ) with respect to the Si valence band (EVS ), as shown with MEDICI
+devices: the standard deviations of the Gaussian distributions                   simulations. The higher Fermi level in the channel is beneficial for reducing
+                                                                                 the carrier-trap interaction, according to the model proposed here (cf. Fig. 8).
+were used as a fitting parameter (in the range of 0.3 ∼ 0.5 eV)
+in order to capture the correct electric field dependence, while
+the defect densities were fitted in order to match the observed                  beneficial effect by shifting up the Fermi level energy in the
+ΔVth magnitude. The scaled ΔVth contribution of defects                          channel would hold for a very general class of defect level
+located at varying depths due to their electrostatic effect was                  distributions [e.g., even for a uniform energy distribution of
+also included. Then, with the same defect band parameters,                       defect levels, a fraction of defects would become unfavorable
+the expected ΔVth was calculated for SiGe channel devices,                       for holes at the (Si)Ge channel Fermi level]. We also note
+including the valence band offset of +0.35 eV in the channel                     that an additional contribution to the enhanced NBTI for gate
+and including the varying voltage drop on Si cap with varying                    stack with thicker Si caps could be related to a spill-over of
+thicknesses.                                                                     inversion holes into the cap at high oxide fields. According
+   As shown in Fig. 8(c) the simple model matches excellently                    to the proposed model, holes at the valence band of the Si
+the experimental recoverable component (ΔNot ) of NBTI.                          cap would be favorably trapped in the dielectric defects and
+Both the reduced degradation and the stronger field dependence                   therefore the benefit of using a Ge-based channel would be
+observed for SiGe devices with reduced Si cap thicknesses are                    partially lost.
+readily captured.                                                                   Finally we highlight that the experimental observations and
+   The model explains also the other experimental observations                   the proposed model would suggest maximized reliability for
+previously made concerning the Ge fraction and the quantum                       SiGe devices without a Si cap (i.e., maximum energy shift).
+well thickness. In order to minimize the fraction of accessible                  Indeed we have shown in [15] very good reliability for SiGe
+defects, i.e., in order to ’push up’ the Fermi level in the channel              devices with low Ge fraction (25% and 45%) and without a Si
+with respect to the defect band, the valence band offset between                 cap (i.e., direct oxidation of the SiGe surface). However the use
+SiGe and Si has to be maximized—higher Ge fraction (reduced                      of a thin Si cap is an integration scheme necessary to obtain
+bandgap and higher ΔEv ) and thick quantum well (to re-                          sufficient interface quality and mobility in SiGe devices with
+duce quantization [36]) are therefore beneficial. Moreover, this                 Ge fraction > 45% [9], as discussed in Section VIII.
+model explains the distinct relation between the fresh device
+Vth0 and the NBTI observed in SiGe devices with varying
+                                                                                      VI. P ROCESS - AND A RCHITECTURE -I NDEPENDENT
+process parameters [Fig. 9(a)]: as calculated with MEDICI for,
+                                                                                                          R ESULTS
+e.g., a Si cap thickness split, gate-stacks with lower |Vth0 | have
+higher channel Fermi level energy [Fig. 9(b)] and therefore                         As shown in Fig. 4, the proposed (Si)Ge gate stack opti-
+benefit from the reduced interaction between holes and oxide                     mization with a high Ge fraction, a thick QW and a reduced
+defects.                                                                         Si cap thickness was demonstrated to boost NBTI reliability
+   We note that the proposed representation of the defect lev-                   both in a Metal-Inserted Poly-Si (MIPS) and a Replacement
+els as Gaussian distributions is a mere assumption serving                       Metal Gate (RMG) process flow, with reproducible results for
+the sole purpose of simplifying the mathematical treatment of                    different thermal budgets. These process-independent results
+the model. Different energy distributions of the defects in the                  already suggest the reliability improvement to be an intrinsic
+dielectric layer might exist in reality. Nevertheless, a similar                 property of this device family.
+  Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+502                                                     IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013
+
+
+
+
+                                                                                 Fig. 12. Benchmark plot of the maximum operating overdrive for several
+                                                                                 Ge-based channel device families with SiO2 /HfO2 dielectric stack, including
+Fig. 10. A decreased thickness of the Si passivation layer improves the NBTI     SiGe devices with varying Si cap and IL thicknesses already shown in Fig. 3.
+robustness of relaxed-Ge pMOSFETs, independently of the Si cap epi-process       The IBM SiGe channel 32 nm technology [7] well compares with the IMEC
+used, (a) silane 500 ◦ C, or (b) trisilane 350 ◦ C.                              planar SiGe channel with reduced Si cap thickness (Note: IBM data were
+                                                                                 rescaled from a failure criterion of ΔVth = 50 mV to our failure criterion
+                                                                                 of ΔVth = 30 mV to allow cross-comparison). NUS GeSn devices [37]
+                                                                                 also show similar Vop , which well compares with IMEC relaxed-Ge. Further
+                                                                                 reliability improvement is obtained in strained-Ge channel devices [39], thanks
+                                                                                 to additional valence band offset [40]. Wrapped SiGe channel pFinFETs also
+                                                                                 show improved reliability when a thick Si cap is not used [13].
+
+
+
+                                                                                 Vop , which favorably compares with relaxed-Ge IMEC data.
+                                                                                 While the epitaxial growth of a pure Ge channel on a Si wafer
+                                                                                 typically yields a relaxed layer due to the excessive lattice
+                                                                                 mismatch, strained-Ge devices can be fabricated by growing a
+                                                                                 pure Ge channel layer on a SiGe strain-relaxed buffer. We have
+                                                                                 recently shown [39] that further reliability improvement can be
+Fig. 11. Re-plotted NBTI data published by IBM [7] for SiGe pMOSFETs             obtained with this structure (see solid circle in Fig. 12) since a
+and by NUS [37] for GeSn pMOSFETs with SiO2 /HfO2 dielectric stack
+compare well with the data shown already in Fig. 5(c) for SiGe devices with
+                                                                                 larger valence band offset is obtained for increasing strain [40].
+reduced Si cap thickness. Note the confirmed key signature of the higher field      Finally the improved reliability is observed to be also
+acceleration as compared to Si ref. devices. (In order to estimate Eox from      architecture-independent: preliminary results on novel SiGe
+published data plotted vs. Vov . the Tinv value for the IBM 32 nm was taken
+from [38]).
+                                                                                 wrapped-channel bulk pFinFETs [41] show improved NBTI
+                                                                                 lifetime w.r.t. Si planar ref. when removing the Si cap (see green
+   Moreover, the experiment with varying Si cap thickness was                    triangles in Fig. 12).
+repeated on pure Ge channel pMOSFETs with 4, 6, and 8 Si                            All these process- and architecture-independent results sug-
+mono-layers (ML) epi-grown from silane precursor at 500 ◦ C.                     gest that the reduced NBTI is an intrinsic property of the MOS
+A reduced thickness of the Si-layer again resulted in a reduced                  system consisting of a Ge-based channel and a SiO2 /HfO2
+NBTI at fixed stress conditions (electric field, stress time, stress             dielectric stack, further emphasizing its potential use in future
+temperature, sensing delay): 4 MLs devices degrade ∼ 4× less                     CMOS technology nodes.
+than 8 MLs devices [Fig. 10(a)]. The same trend was also
+observed for Si-caps grown using a 350 ◦ C epi-growth from
+trisilane precursor: a ∼ 8× NBTI reduction is observed when                                     VII. T IME -D EPENDENT VARIABILITY
+reducing the Si from 9 to 3MLs [Fig. 10(b)], suggesting the                         With ever decreasing device size, the number of dopant
+result to be independent also of the precursor used for the Si                   atoms, but also the number of defects, in each device reduces to
+passivation.                                                                     numerable levels [21]. This results in increased time-zero (i.e.,
+   Other groups have recently confirmed improved NBTI relia-                     as-fabricated) variability, but also considerable time-dependent
+bility of similar MOS systems consisting of a Ge-based channel                   variability (i.e., reduced reliability) [19], [20]. We and others
+and SiO2 /HfO2 gate stack: interestingly the key signature of                    have recently shown that the properties of individual charged
+the stronger field-acceleration w.r.t. Si devices can be found in the            gate oxide defects can be observed in the NBTI ΔVth relaxation
+data recently published by IBM for SiGe channel pMOSFET                          transients [20]. A representative set of typical NBTI relaxation
+[7] and by the National University of Singapore (NUS) for                        transients recorded on nanoscale SiGe devices is shown in
+GeSn channel pMOSFETs [37] (Fig. 11). The maximum                                Fig. 13(a). Several observations can be made:
+operating overdrive voltages for these devices extrapolated
+from published data are plotted in Fig. 12 together with several                     1) the total ΔVth observed after the same NBTI stress
+Ge-based IMEC devices. As can be seen, the IBM SiGe data                                strongly varies from device to device;
+compare very well with our data for SiGe devices with a                              2) single carrier discharge events are visible [19], [20], each
+reduced Si cap thicknesses. The NUS GeSn also show a similar                            causing a discrete ΔVth step;
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+FRANCO et al.: NBTI RELIABILITY OF SiGe AND Ge pMOSFETs WITH SiO2 /HfO2 STACK                                                                                    503
+
+
+
+
+                                                                                   Fig. 14. (a) Consistently with large area device data [cf. Fig. 5(c)], nanoscaled
+                                                                                   SiGe channel pMOSFETs with a reduced Si cap thickness show reduced aver-
+                                                                                   age number of charging/discharging defects per device NT , and a stronger
+                                                                                   field acceleration. (b) Extracted average ΔVth step heights η for SiGe devices
+Fig. 13. (a) NBTI relaxation transients recorded on individual nanoscaled          with different Si cap and for undoped Si channel devices, after a charging
+SiGe devices. For each device, multiple single defect discharge events are         phase at Eox ≈ 12 MV/cm. The extracted values of η are normalized for
+visible. (b) Weighted complementary Cumulative Distribution Function plot of       the charge sheet approximation for the electrostatic of a single charge (η0 =
+the individual ΔVth step heights observed on multiple (41) devices. Despite the    q/Cox ). SiGe devices with the thinnest Si cap show a significantly lower
+intentionally undoped epitaxially grown SiGe channel, the ΔVth step heights        η(∼ 2×). The observation is confirmed on SiGe devices with two different
+appear to be exponentially distributed [20], with an average value η ≈ 3.9 mV.     SiO2 interfacial layer thicknesses. The red dashed line demarcates the bench-
+The average number of defects per device, NT , can be easily read in this plot   mark value experimentally estimated on undoped Si channel ref. devices. The
+as the intersection of the distribution with the y-axis [42].                      error bars on the estimated η values are related to the lower NT  observed for
+                                                                                   SiGe.
+
+
+   3) each device shows a different number of charging/
+      discharging events (i.e., a different number of active oxide
+      traps, NT );
+   4) the ΔVth step heights appear to be approximately expo-
+      nentially distributed [Fig. 13(b)], with average value η
+      (i.e., the slope of the exponential distribution) but with
+      some single charged oxide defects easily causing gigantic
+      ΔVth [20].
+
+   Such anomalous large ΔVth are commonly ascribed to the
+percolative nature of the current in nanoscale devices associated
+with channel potential nonuniformity induced by variability
+sources (e.g., random Dopant Distribution, Line Edge Rough-
+ness, Metal Gate Granularity, etc.) [21].
+   SiGe pFETs with a reduced Si cap thickness showed a
+                                                                                   Fig. 15. Calculated fractions of working devices after 10 years continuous
+∼10× reduced average number of charge/discharge events per                         operation at varying operating voltages [42] for the different gate stacks studied
+device, i.e., a reduced average number of active defects NT                      here. A dramatic improvement of the distributions is apparent for SiGe devices
+[Fig. 14(a)] and a ∼ 2× reduced average ΔVth step height η                         with reduced Si cap thickness. Note: large area device lifetime would appear
+                                                                                   in this plot as a vertical dashed line (whole population fails above maximum
+[Fig. 14(b)] with respect to their Si counterparts. These two                      allowed operating voltage, while it passes for lower voltages) with same
+experimental observations are readily explained with the model                     median value (Probit = 0) of the respective nanoscaled device distribution.
+already discussed in Section V (cf. Fig. 8): fewer oxide defects                   The reliability improvement observed in large area SiGe devices (demarcated
+                                                                                   by the solid arrow at Probit = 0) is expected to be magnified at high percentiles
+are energetically favorable for SiGe channel holes (reduced                        (demarcated by the dotted arrow, at ∼1 ppb).
+average number of accessible defects → reduced NT ), with
+the accessible defects located preferentially toward the gate side                 when considering a realistic population of billions of devices,
+of the dielectric, resulting in a reduced electrostatic impact on                  as illustrated in Fig. 15 [42].
+the channel (i.e., reduced average ΔVth impact per charged
+defect).
+                                                                                                VIII. P ERFORMANCE VS . R ELIABILITY
+   We have previously shown [20] that the median NBTI-
+induced Vth -shift in a population of nominally identical                             We have shown above that a reduced Si cap thickness is the
+nanoscale devices can be estimated as ΔVth (t) = NT                             key for improved reliability. However, previous work reported
+(T )∗ η, with the ΔVth variance being σ 2 ΔVth = 2η 2 NT (t).                   reduced hole mobility for SiGe devices with a reduced Si
+Thanks to the reduced NT  and η, the optimized (Si)Ge chan-                      cap thickness [9]. This mobility loss was ascribed to poorer
+nel technology promises a significant reliability improvement                      interface passivation: with a thinner Si cap more Ge from
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+504                                                       IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013
+
+
+
+                                                                                   family of high-mobility channel devices. A reliability-oriented
+                                                                                   gate-stack optimization, with a high Ge fraction, a sufficiently
+                                                                                   thick quantum well and reduced Si cap thickness was developed
+                                                                                   to demonstrate ultra-thin EOT SiGe devices with 10 years NBTI
+                                                                                   reliability at operating VDD . The NBTI reduction was ascribed
+                                                                                   to a reduced availability of interface precursor defects, and to
+                                                                                   a favorable alignment shift of the Fermi level in the (Si)Ge
+                                                                                   channel with respect to pre-existing defect energy levels in the
+                                                                                   dielectric layers.
+                                                                                      Owing to this beneficial effect, a reduced time-dependent
+                                                                                   variability of nanoscaled (Si)Ge pFETs is also expected. In
+                                                                                   particular, we reported a significant reduction of the average
+                                                                                   number of active oxide defects NT  causing charge/discharge
+Fig. 16. (a) A reduced Si cap thickness yields a higher interface state density    events, and of the average impact on the device characteristic
+on the fresh device (Nit0 , inset). However, the larger NBTI-induced ΔNit          per each trapped charge (η). Finally, it was shown that the
+on a 2 nm thick Si cap sample [see Fig. 6(b)], causes the total Nit to soon
+overtake the values measured on a medium-thick Si cap sample. (b) Thinner          reliability improvement is obtained not to the detriment of the
+Si cap samples show reduced mobility due to poorer interface passivation, but      device performance.
+also increased Cox thanks to reduced hole displacement [see Fig. 1(b)]. (c) This      The superior NBTI reliability was noted to be process- and
+trade-off (mobility vs. Cox ) yields an optimum ION for a medium Si cap. The
+sub-threshold swing is almost independent of the Si cap, thanks to the higher      architecture-independent by comparing different families of
+Cox reducing the effect of a poorer interface passivation for thin Si caps.        devices, and by comparing with data published by other groups.
+                                                                                   The reduced NBTI can be therefore considered an intrinsic
+the channel segregates to the interface [30], causing a higher                     property of the MOS structure consisting of a Ge-based channel
+density of pre-existing interface states. This can be seen in                      and a SiO2 /HfO2 dielectric stack, further emphasizing this
+the inset of Fig. 16(a), where Nit0 values extracted from CP                       system as a leading candidate for future CMOS technology
+measurements are reported for three different Si cap thickness.                    nodes.
+   However, it is worth emphasizing that the higher ΔNit
+observed during NBTI stress for devices with thicker Si caps                                                ACKNOWLEDGMENT
+[see Fig. 6(b)] is projected to quickly cause the interface quality
+of these samples to become worse than the one of the devices                          Discussions with Prof. M. Heyns (IMEC and KU Leuven)
+with reduced Si cap thickness [Fig. 16(a)].                                        are gratefully acknowledged. Prof. V. Afanas’ev and
+   Furthermore, it is worth noting that a thinner Si cap,                          Prof. A. Stesmans (Physics and Astronomy Dept., KU Leuven)
+while causing a mobility reduction, increases the gate stack                       are gratefully acknowledged for providing the Electron Spin
+Cox thanks to reduced hole displacement [reduced Tinv , see                        Resonance spectroscopy data discussed in this paper and for
+Fig. 1(b)], as shown in Fig. 16(b). When looking at the ION                        relevant discussion.
+performance of SiGe devices with different Si cap thickness, the
+best performance is typically obtained for a medium thickness                                                    R EFERENCES
+Si cap of around 1.2 nm, where a trade-off between lower Tinv                       [1] L.-Å. Ragnarsson, Z. Li, J. Tseng, T. Schram, E. Rohr, M. J. Cho,
+and reduced mobility is obtained [Fig. 16(c)]. However, the ION                         T. Kauerauf, T. Conard, Y. Okuno, B. Parvais, P. Absil, S. Biesemans,
+                                                                                        and T. Y. Hoffmann, “Ultra low-EOT (5 Å) gate-first and gate-last high
+stays within a ±5% range for the whole Si cap thickness range                           performance CMOS achieved by gate-electrode optimization,” in Proc.
+considered here. Looking at the sub-threshold swing of the                              IEEE IEDM, 2009, pp. 663–666.
+devices (which ultimately determines the IOFF figure of merit,                      [2] T. Ando, M. M. Frank, K. Choi, C. Choi, J. Bruley,
+                                                                                        M. Hopstaken, M. Copel, E. Cartier, A. Kerber, A. Callegari,
+when combined with the device Vth0 ), a very small increase is                          D. Lacey, S. Brown, Q. Yang, and V. Narayanan, “Understanding
+observed for the thinnest Si cap [< 3%, Fig. 16(c)], thanks to                          mobility mechanisms in extremely scaled HfO2 (EOT 0.42 nm) using
+the higher Cox (i.e., lower Tinv ) reducing the detrimental effect                      remote interfacial layer scavenging technique and Vt -tuning dipoles with
+                                                                                        gate-first process,” in Proc. IEEE IEDM, 2009, pp. 1–4.
+of a poorer interface passivation [see Fig. 16(a) inset].                           [3] E. Cartier, A. Kerber, T. Ando, M. M. Frank, K. Choi, S. Krishnan,
+   In conclusion, the Si cap shows an overall limited impact on                         B. Linder, K. Zhao, F. Monsieur, J. Stathis, and V. Narayanan, “Fun-
+the ION /IOFF device metrics while it has a dramatic impact on                          damental aspects of HfO2 -based high-k metal gate stack reliability and
+                                                                                        implication on tinv-scaling,” in Proc. IEEE IEDM, 2011, pp. 18.4.1–
+the device reliability. Therefore, when implementing a (Si)Ge                           18.4.4.
+channel process we suggest to perform a Si cap thickness opti-                      [4] M. Cho, J.-D. Lee, M. Aoulaiche, B. Kaczer, P. Roussel, T. Kauerauf,
+mization based on performance/leakage metrics first, and then                           R. Degraeve, J. Franco, L. Ragnarsson, and G. Groeseneken, “Insight into
+                                                                                        negative and positive bias temperature instability (N/PBTI) mechanism
+reduce this thickness slightly as to meet the NBTI reliability                          in sub-nanometer EOT devices,” IEEE Trans. Electron Devices, vol. 59,
+specifications.                                                                         no. 8, pp. 2042–2048, Aug. 2012.
+                                                                                    [5] L. Witters, S. Takeoka, S. Yamaguchi, A. Hikavyy, D. Shamiryan, M. Cho,
+                                                                                        T. Chiarella, L. A. Ragnarsson, R. Loo, C. Kerner, Y. Crabbe, J. Franco,
+                           IX. C ONCLUSION                                              J. Tseng, W. E. Wang, E. Rohr, T. Schram, O. Richard, H. Bender,
+                                                                                        S. Biesemans, P. Absil, and T. Hoffmann, “8 Å tinv gate-first dual channel
+   We have discussed the NBTI reliability of Ge-based chan-                             technology achieving low-Vt high performance CMOS,” in Proc. Symp.
+                                                                                        VLSI Technol., 2010, pp. 181–182.
+nel pMOSFETs with SiO2 /HfO2 dielectric stack. The results                          [6] J. Mitard, L. Witters, P. Garcia Bardon, P. Cristie, J. Franco, A. Mercha,
+clearly show significantly improved NBTI reliability for this                           P. Magnone, M. Alioto, F. Crupi, A. Ragnarsson, A. Hikavyy, B. Vincent,
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+FRANCO et al.: NBTI RELIABILITY OF SiGe AND Ge pMOSFETs WITH SiO2 /HfO2 STACK                                                                                      505
+
+
+
+     T. Chiarella, R. Loo, J. Tseng, S. Yamaguchi, S. Takeoka, W.-E. Wang,         [22] A. Hikavyy, R. Loo, L. Witters, S. Takeoka, J. Geypen, B. Brijs,
+     P. Absil, and T. Hoffmann, “Sub-nm EOT SiGe-55% pFETs for high-                    C. Merckling, M. Caymax, and J. Dekoster, “SiGe SEG growth for
+     speed low-VDD technology: A study from capacitor to circuit level,” in             buried channel p-MOS devices,” ECS Trans., vol. 25, no. 7, pp. 201–210,
+     Proc. IEEE IEDM, 2010, pp. 249–252.                                                2009.
+ [7] S. Krishnan, U. Kwon, N. Moumen, M. W. Stoker, E. C. T. Harley,               [23] M. Meuris, P. Mertens, A. Opdebeeck, A. Opdebeeck, M. Depas,
+     S. Bedell, D. Nair, B. Greene, W. Henson, M. Chowdhury, D. P. Prakash,             G. Vereecke, M. Heyns, and A. Philipossian, “The IMEC clean: A new
+     E. Wu, D. Ioannou, E. Cartier, M.-H. Na, S. Inumiya, K. McStay,                    concept for particle and metal removal on Si surfaces,” Solid State Tech-
+     L. Edge, R. Iijima, J. Cai, M. Frank, M. Hargrove, D. Guo, A. Kerber,              nol., vol. 38, no. 7, pp. 109–114, 1995.
+     H. Jagannathan, T. Ando, J. Shepard, S. Siddiqui, M. Dai, H. Bu,              [24] B. Kaczer, T. Grasser, P. J. Roussel, J. Martin-Martinez, R. O’Connor,
+     J. Schaeffer, D. Jaeger, K. Barla, T. Wallner, S. Uchimura, Y. Lee,                B. J. O’Sullivan, and G. Groeseneken, “Ubiquitous relaxation in BTI
+     G. Karve, S. Zafar, D. Schepis, Y. Wang, R. Donaton, S. Saroop,                    stressing—New evaluation and insights,” in Proc. IEEE IRPS, 2008,
+     P. Montanini, Y. Liang, J. Stathis, R. Carter, R. Pal, V. Paruchuri,               pp. 20–27.
+     H. Yamasaki, J.-H. Lee, M. Ostermayr, J.-P. Han, Y. Hu, M. Gribelyuk,         [25] International Technology Roadmap for Semiconductors. [Online]. Avail-
+     D.-G. Park, X. Chen, S. Samavedam, S. Narasimha, P. Agnello, M. Khare,             able: http://public.itrs.net
+     R. Divakaruni, V. Narayanan, and M. Chudzik, “A manufacturable dual           [26] T. Grasser and B. Kaczer, “Negative bias temperature instability:
+     channel (Si and SiGe) high-k metal gate CMOS technology with multiple              Recoverable versus permanent degradation,” in Proc. ESSDERC, 2007,
+     oxides for high performance and low power applications,” in Proc. IEEE             pp. 127–130.
+     IEDM, 2011, pp. 28.1.1–28.1.4.                                                [27] T. Grasser, P.-J. Wagner, H. Reisinger, T. Aichinger, G. Pobegen,
+ [8] K. J. Kuhn, “Considerations for ultimate CMOS scaling,” IEEE Trans.                M. Nelhiebel, and B. Kaczer, “Analytic modeling of the bias tempera-
+     Electron Devices, vol. 59, no. 7, pp. 1813–1828, Jul. 2012.                        ture instability using capture/emission time maps,” in Proc. IEEE IEDM,
+ [9] J. Mitard, K. Martens, B. DeJaeger, J. Franco, C. Shea, C. Plourde,                2011, pp. 27.4.1–27.4.4.
+     F. E. Leys, R. Loo, G. Hellings, G. Eneman, W.-E. Wang, J. C. Lin,            [28] G. Groeseneken, H. E. Maes, N. Beltran, and R. F. De Keersmaecker,
+     B. Kaczer, K. DeMeyer, T. Hoffmann, S. Degendt, M. Caymax,                         “A reliable approach to charge pumping measurements in MOS tran-
+     M. Meuris, and M. M. Heyns, “Impact of Epi-Si growth temperature on                sistors,” IEEE Trans. Electron Devices, vol. 31, no. 1, pp. 42–53,
+     Ge-pFET performance,” in Proc. ESSDERC, 2009, pp. 411–414.                         Jan. 1984.
+[10] B. Kaczer, J. Francoa, J. Mitarda, Ph. J. Roussela, A. Velosoa, and           [29] A. Stesmans and V. Afanas’ev, “ESR of interfaces and nanolayers in
+     G. Groeseneken, “Improvement in NBTI reliability of Si-passivated                  semiconductor heterostructures,” in Characterization of Semiconduc-
+     Ge/high-k/metal-gate pFETs,” Microelectron. Eng., vol. 86, no. 7–9,                tor Heterostructures and Nanostructures. Amsterdam, The Netherlands:
+     pp. 1582–1584, Jul.–Sep. 2009.                                                     Elsevier, 2008, pp. 435–489.
+[11] J. Franco, B. Kaczer, M. Cho, G. Eneman, G. Groeseneken, and                  [30] M. Caymax, F. Leys, J. Mitard, K. Martens, L. Yang, G. Pourtois,
+     T. Grasser, “Improvements of NBTI reliability in SiGe p-FETs,” in Proc.            W. Vandervorst, M. Meuris, and R. Loo, “The influence of the epitaxial
+     IEEE IRPS, 2010, pp. 1082–1085.                                                    growth process parameters on layer characteristics and device perfor-
+[12] J. Franco, B. Kaczer, G. Eneman, J. Mitard, A. Stesmans, V. Afanas’ev,             mance in Si-passivated Ge pMOSFETs,” J. Electrochem. Soc., vol. 156,
+     T. Kauerauf, P. J. Roussel, M. Toledano-Luque, M. Cho, R. Degraeve,                no. 12, pp. H979–H985, 2009.
+     T. Grasser, L. Ragnarsson, L. Witters, J. Tseng, S. Takeoka, W. E. Wang,      [31] A. Kerber, E. Cartier, L. Pantisano, M. Rosmeulen, R. Degraeve,
+     T. Y. Hoffmann, and G. Groeseneken, “6 Å EOT Si0.45 Ge0.55 pMOSFET                 T. Kauerauf, G. Groeseneken, H. E. Maes, and U. Schwalke, “Charac-
+     with optimized reliability (VDD = 1 V): Meeting the NBTI lifetime                  terization of the Vt-instability in SiO2 /HfO2 gate dielectrics,” in Proc.
+     target at ultra-thin EOT,” in Proc. IEEE IEDM, 2010, pp. 4.1.1– 4.1.4.             IEEE IRPS, 2003, pp. 41–45.
+[13] J. Franco, B. Kaczer, G. Eneman, P. J. Roussel, T. Grasser, J. Mitard,        [32] M. Aoulaiche, B. Kaczer, M. Cho, M. Houssa, R. Degraeve,
+     L. Ragnarsson, M. Cho, L. Witters, T. Chiarella, M. Togo, W.-E. Wang,              T. Kauerauf, A. Akheyar, T. Schram, P. Roussel, H. E. Maes, T. Hoffmann,
+     A. Hikavyy, R. Loo, N. Horiguchi, and G. Groeseneken, “Superior NBTI               S. Biesemans, and G. Groeseneken, “Positive and negative bias tempera-
+     reliability of SiGe channel pMOSFETs: Replacement gate, FinFETs, and               ture instability in La2 O3 and Al2 O3 capped high-k MOSFETs,” in Proc.
+     impact of body bias,” in Proc. IEEE IEDM, 2011, pp. 18.5.1–18.5.4.                 IEEE IRPS, 2009, pp. 1014–1018.
+[14] J. Franco, B. Kaczera, M. Toledano-Luquea, Ph. J. Roussela,                   [33] S. Sahhaf, R. Degraeve, V. Srividya, B. Kaczer, D. Gealy, N. Horiguchi,
+     P. Hehenbergerd, T. Grasserd, J. Mitard, G. Eneman, L. Witters,                    M. Togo, T. Y. Hoffmann, and G. Groeseneken, “Correlation between the
+     T. Y. Hoffmann, and G. Groeseneken, “On the impact of the Si passivation           Vth adjustment of nMOSFETs with HfSiO gate oxide and the energy
+     layer thickness on the NBTI of nanoscaled Si0.45 Ge0.55 pMOSFETs,”                 profile of the bulk trap density,” IEEE Electron Device Lett., vol. 31, no. 4,
+     Microelectron. Eng., vol. 88, no. 7, pp. 1388–1391, Jul. 2011.                     pp. 272–274, Apr. 2010.
+[15] J. Franco, B. Kaczer, P. J. Roussel, J. Mitard, L. Witters, T. Grasser, and   [34] W. Gös, “Hole trapping and the negative bias temperature instability,”
+     G. Groeseneken, “SiGe channel technology: Superior reliability toward              Ph.D. dissertation, T.U. Wien, Vienna, Austria, 2011.
+     ultra-thin EOT devices. Part I: NBTI,” IEEE Trans. Electron Devices,          [35] A. S. Foster, F. Lopez Gejo, A. L. Shluger, and R. M. Nieminen, “Vacancy
+     vol. 60, no. 1, pp. 396–404, Jan. 2013.                                            and interstitial defects in hafnia,” Phys. Rev. B, vol. 65, no. 17, pp. 174117-
+[16] J. Franco, B. Kaczer, M. Toledano-Luque, P. J. Roussel, T. Kauerauf,               1–174117-13, 2002.
+     J. Mitard, L. Witters, T. Grasser, and G. Groeseneken, “SiGe chan-            [36] M. V. Fischetti and S. E. Laux, “Band structure, deformation potentials,
+     nel technology: Superior reliability toward ultra-thin EOT devices–                and carrier mobility in strained Si, Ge, and SiGe alloys,” J. Appl. Phys.,
+     Part II: Time-dependent variability in nanoscaled devices and other relia-         vol. 80, no. 4, pp. 2234–2252, Aug. 1996.
+     bility issues,” IEEE Trans. Electron Device, vol. 60, no. 1, pp. 405–412,     [37] X. Gong, S. Sub, B. Liua, L. Wang, W. Wang, Y. Yang, R. Cheng,
+     Jan. 2013.                                                                         E. Kong, B. Cheng, G. Han, and Y.-C. Yeo, “Fabrication and negative bias
+[17] V. Huard, M. Denaisb, and C. Parthasarathy, “NBTI degradation: From                temperature instability (NBTI) study on Ge0.97 Sn0.03 p-MOSFETs with
+     physical mechanism to modeling,” Microelectron. Rel., vol. 46, no. 1,              Si2 H6 passivation and HfO2 high-k and TaN metal gate,” ECS Trans.,
+     pp. 1–23, Jan. 2006.                                                               vol. 50, no. 9, pp. 949–956, 2012.
+[18] T. Grasser, B. Kaczer, W. Goes, H. Reisinger, T. Aichinger,                   [38] S. Narasimha, P. Chang, C. Ortolland, D. Fried, E. Engbrecht, K. Nummy,
+     P. Hehenberger, P.-J. Wagner, F. Schanovsky, J. Franco, M. T. Luque,               P. Parries, T. Ando, M. Aquilino, N. Arnold, R. Bolam, J. Cai, M. Chudzik,
+     and M. Nelhiebel, “The paradigm shift in understanding the bias                    B. Cipriany, G. Costrini, M. Dai, J. Dechene, C. DeWan, B. Engel,
+     temperature instability: From reaction–diffusion to switching oxide                M. Gribelyuk, D. Guo, G. Han, N. Habib, J. Holt, D. Ioannou,
+     traps,” IEEE Trans. Electron Devices, vol. 58, no. 11, pp. 3652–3666,              B. Jagannathan, D. Jaeger, J. Johnson, W. Kong, J. Koshy, R. Krishnan,
+     Nov. 2011.                                                                         A. Kumar, M. Kumar, J. Lee, X. Li, C. Lin, B. Linder, S. Lucarini,
+[19] V. Huard, C. Parthasarathy, C. Guerin, T. Valentin, E. Pion,                       N. Lustig, P. McLaughlin, K. Onishi, V. Ontalus, R. Robison, C. Sheraw,
+     M. Mammasse, N. Planes, and L. Camus, “NBTI Degradation: From                      M. Stoker, A. Thomas, G. Wang, R. Wise, L. Zhuang, G. Freeman,
+     transistor to SRAM arrays,” in Proc. IEEE IRPS, 2008, pp. 289–300.                 J. Gill, E. Maciejewski, R. Malik, J. Norum, and P. Agnello, “22 nm high-
+[20] B. Kaczer, T. Grasser, P. J. Roussel, J. Franco, R. Degraeve,                      performance SOI technology featuring dual-embedded stressors, epi-
+     L.-A. Ragnarsson, E. Simoen, G. Groeseneken, and H. Reisinger, “Origin             plate high-K deep-trench embedded DRAM and self-aligned via 15LM
+     of NBTI variability in deeply scaled pFETs,” in Proc. IEEE IRPS, 2010,             BEOL,” in Proc. IEEE IEDM, 2012, pp. 3.3.1–3.3.4.
+     pp. 26–32.                                                                    [39] J. Mitard, L. Witters, B. Vincent, J. Franco, P. Favia, A. Hikavyy,
+[21] A. Asenov, R. Balasubramaniam, A. R. Brown, and J. H. Davies, “RTS                 G. Eneman, R. Loo, D. P. Brunco, N. Kabir, H. Bender, F. Sebaai,
+     amplitude in decananometer MOSFETs: 3-D simulation study,” IEEE                    R. Vos, P. Mertens, A. Milenin, E. Vecchio, L.-A. Ragnarsson, N. Collaert,
+     Trans. Electron Devices, vol. 50, no. 3, pp. 839–845, Mar. 2003.                   and A. Thean, “First demonstration of strained Ge-in-STI IFQW pFETs
+   Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+506                                                        IEEE TRANSACTIONS ON DEVICE AND MATERIALS RELIABILITY, VOL. 13, NO. 4, DECEMBER 2013
+
+
+
+     featuring raised SiGe75% S/D, replacement metal gate and germanided                                          María Toledano-Luque received the M.Sc. degree
+     local interconnects,” in Proc. Symp. VLSI, 2013, pp. T20–T21.                                                in electrical engineering and the M.Sc. and Ph.D. de-
+[40] J. T. Teherani, W. Chern, D. A. Antoniadis, J. L. Hoyt, L. Ruiz,                                             grees in physics from the Universidad Complutense
+     C. D. Poweleit, and J. Menéndez, “Extraction of large valence-band en-                                       de Madrid, Madrid, Spain, in 2003, 2009, and 2008,
+     ergy offsets and comparison to theoretical values for strained-Si/strained-                                  respectively.
+     Ge type-II heterostructures on relaxed SiGe substrates,” Phys. Rev. B,                                          She has been a Researcher and an Assistant Pro-
+     vol. 85, no. 20, pp. 205 308-1–205 308-10, May 2012.                                                         fessor of electronics with the Department of Applied
+[41] T. Chiarella, L. Witters, A. Mercha, C. Kerner, M. Rakowski,                                                 Physics, Universidad Complutense de Madrid, since
+     C. Ortolland, L.-Å. Ragnarsson, B. Parvais, A. De Keersgieter,                                               2003 and 2007, respectively. Since 2011, she has
+     S. Kubicek, A. Redolfi, C. Vrancken, S. Brus, A. Lauwers, P. Absil,                                          been a Researcher with IMEC, Leuven, Belgium,
+     S. Biesemans, and T. Hoffmann, “Benchmarking SOI and bulk FinFET                                             working in the field of advanced electrical charac-
+     alternatives for planar CMOS scaling succession,” Solid-State Electron.,       terization and reliability.
+     vol. 54, no. 9, pp. 855–860, Sep. 2010.
+[42] M. Toledano-Luque, B. Kaczer, J. Franco, P. J. Roussel, T. Grasser,
+     T. Y. Hoffmann, and G. Groeseneken, “From mean values to distributions                                       Philippe J. Roussel received the Diploma in elec-
+     of BTI lifetime of deeply scaled FETs through atomistic understanding of                                     trical engineering from the Industri Hogeschool of
+     the degradation,” in Proc. Symp. VLSI, 2011, pp. 152–153.                                                    Ghent, Ghent, Belgium, in 1983.
+                                                                                                                     In 1987, he joined IMEC, Leuven, Belgium, where
+                                                                                                                  he is currently with a multidisciplinary team work-
+                                                                                                                  ing on the statistics required for technology-aware
+                                                                                                                  design.
+                           Jacopo Franco (S’10–M’13) received the B.Sc. and
+                           M.Sc. (cum laude) degrees in electronic engineering
+                           from the Università della Calabria, Cosenza, Italy, in
+                           2005 and 2008, respectively, and the Ph.D. (summa
+                           cum laude) degree in engineering from Katholieke
+                           Universiteit Leuven, Leuven, Belgium, in 2013.
+                              He is currently a Researcher with the CMOS
+                           Reliability Group, IMEC, Leuven. He has authored                                       Liesbeth Witters received the B.Sc. degree from
+                           or coauthored more than 80 papers. His research                                        Katholieke Universiteit Leuven, Leuven, Belgium, in
+                           interests focus on the reliability of high-mobility                                    1992 and the M.Sc. degree from the Institut Frans
+                           channel transistors for future CMOS nodes and on                                       du Pétrole, Paris, France, in 1993, both in chemical
+variability issues in nanoscale devices.                                                                          engineering.
+   Dr. Franco was a recipient of the Best Student Paper Award at the Semicon-                                        She was a Graduate Researcher with the Univer-
+ductor Interface Specialists Conference in 2009, the Electron Devices Society                                     sity of California, Irvine, CA, USA, and a Chemical-
+(EDS) Paul Rappaport Award in 2011, the EDS Ph.D. Student Fellowship                                              Mechanical Process Development Engineer with
+in 2012, and the Best Paper Award at the International Reliability Physics                                        Rockwell Semiconductor Systems. In 2001, she
+Symposium in 2012.                                                                                                joined IMEC, Leuven, Belgium, where she is cur-
+                                                                                                                  rently working on CMOS process development.
+
+
+
+                                                                                                               Tibor Grasser (SM’05) received the Diplominge-
+                          Ben Kaczer received the M.S. degree in physi-
+                                                                                                               nieur degree in communications engineering, the
+                          cal electronics from Charles University in Prague,
+                                                                                                               Ph.D. degree in technical sciences, and the venia
+                          Prague, Czech Republic, in 1992 and the M.S. and
+                                                                                                               docendi in microelectronics from the Technische
+                          Ph.D. degrees in physics from The Ohio State Uni-
+                          versity, Columbus, OH, USA, in 1996 and 1998,                                        Universität Wien, Wien, Austria, in 1995, 1999, and
+                                                                                                               2002, respectively.
+                          respectively.
+                                                                                                                  He is a Professor with Technische Universität
+                             In 1998, he joined the Reliability Group, IMEC,
+                                                                                                               Wien, Vienna, Austria, where his research interests
+                          Leuven, Belgium, where he is currently a Principal
+                          Scientist.                                                                           are centered around semiconductor device reliability
+                                                                                                               issues such as bias temperature instabilities and hot-
+                             Dr. Kaczer is currently serving in the Editorial
+                                                                                                               carrier degradation.
+                          Board of the IEEE T RANSACTIONS ON E LECTRON
+                                                                                      Prof. Grasser serves as a Distinguished Lecturer of the Electron Devices
+D EVICES.
+                                                                                    Society. He was a recipient of the Best Paper awards at the International Reli-
+                                                                                    ability Physics Symposium in 2008 and 2010 and at the European Symposium
+                                                                                    on Reliability of Electron Devices, Failure Physics, and Analysis in 2008.
+
+
+                          Jérôme Mitard received the Ph.D. degree in micro-                                       Guido Groeseneken (F’05) received the Ph.D. de-
+                          electronic engineering from the Polytechnic Univer-                                     gree in applied sciences from Katholieke Universiteit
+                          sity School of Marseille, Marseille, France, in 2003.                                   (KU) Leuven, Leuven, Belgium, in 1986.
+                             He was an ST assignee with CEA-LETI, Greno-                                             In 1987, he joined IMEC, Leuven, where he
+                          ble, France, where he worked on alternative gate di-                                    is responsible for research in reliability physics
+                          electrics for sub-70-nm CMOS. He is currently with                                      for deep-submicrometer CMOS technologies and in
+                          IMEC, Leuven, Belgium, working on the integration                                       nanotechnology for post-CMOS applications. Since
+                          of Ge and III-V channels for sub-22-nm nodes.                                           2001, he has been also a Professor with KU Leuven.
+
+
+
+
+ Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:58:11 UTC from IEEE Xplore. Restrictions apply.
+

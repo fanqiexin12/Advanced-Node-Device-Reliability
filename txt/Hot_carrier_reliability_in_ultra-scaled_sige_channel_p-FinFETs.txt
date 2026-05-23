@@ -1,0 +1,209 @@
+        Hot Carrier Reliability in Ultra-Scaled SiGe Channel p-FinFETs
+                          Miaomiao Wang1*, Xin Miao1, James H Stathis2, Richard Southwick1
+                               1
+                               IBM Research @ Albany Nanotech, 257 Fuller Road, Albany NY, 12203, USA
+                      2
+                          IBM Research Division, T. J. Watson Research Center, Yorktown Heights, NY, 10598, USA
+                                                    * Email:mwang@us.ibm.com
+
+  Abstract                                                                       and AC HC stresses in low-to mid-Vg regime
+                                                                                 (|Vg|½|Vd|) were performed at room temperature
+  Hot carrier degradation under DC and AC stress is                              (25oC). AC HCI stresses with pulse-on-time as low as
+  studied in replacement metal gate (RMG) Si1-xGex (x =                          100 ns were performed with the Agilent
+  20%) channel p-FinFETs with high-k gate dielectrics.                           WGFMU-B1530 waveform generator/fast measurement
+  We show that: hot electron injection is the dominant                           unit. The voltage stress was periodically interrupted to
+  degradation mechanism for low- and mid-Vg biases,                              measure the linear drain current (Idlin: Vg = - 0.7V, Vd =
+  which are more representative stress conditions during                         - 0.05V), Ioff (Vg = 0V, Vd = - 0.7V), saturation drain
+  typical CMOS logic circuit operation. The excessive                            current in forward (Idsat: Vg = Vd = - 0.7V) and reverse
+  electron trapping in aggressively scaled SiGe p-FinFETs                        configurations (Issat: Vg = Vs = - 0.7V).
+  can reduce the effective channel length and significantly
+  increase the off-state leakage current (Ioff). We also                         3. Discussion
+  propose an AC test procedure with HCI/NBTI/Off-state
+  HCI stages in each AC cycle, allowing better evaluation                        Time evolution of ¨Idsat%, ¨Issat%, and ¨Idlin% in
+  of circuit relevant device degradation. It is found that the                   SiGe p-FinFETs are plotted in Fig. 1 and compared with
+  effect of electrons trapped during HCI can be recovered                        a Si reference with identical gate stack (Ldesign =20 nm)
+  or masked by the holes induced in subsequent NBTI                              during HCS (Vg = ½Vd+Vt). ¨Idsat%, ¨Issat% and
+  stress.                                                                        ¨Idlin% are HC induced current degradations defined as
+                                                                                 (Idsat0-Idsat)/Idsat0,      (Issat0-Issat)/Issat0,    and
+  1. Introduction                                                                (Idlin0-Ilin)/Idlin0 respectively. Stronger hot electron
+                                                                                 injection/trapping (less hole trapping) is observed in
+  SiGe has attracted a great deal of attention as a novel                        SiGe than Si.
+  channel material for future generation pMOSFETs. The
+  key benefits of SiGe channel include higher hole
+  mobility, flexibility in Vt tuning, and significantly
+  improved NBTI reliability [1-5]. A thorough
+  examination of all reliability elements is crucial for
+  qualifying SiGe channel as a viable solution for
+  advanced technology nodes. In this work, we focus on
+  HC reliability of ultra-scaled SiGe channel pFinFETs
+  (Ldesign =20 nm) in the low-to-mid-Vg regime. We
+  have found that hot electron (HE) injection dominates
+  the HCD for low- to mig-Vg AC and DC HCS and can
+  lead to HC induced punch through (HEIP) in short
+  channel SiGe p-FinFETs [6,7]. The frequency and
+  recovery voltage dependence of AC HCD are carefully
+  studied. It is known that HCD in pFETs only occurs
+  during switching and is followed by NBTI/pTDDB and
+                                                                                 Figure 1. ¨Idsat%, ¨Idlin% and ¨Issat% during HCS Vg
+  off-state HCI stress during one AC cycle in typical
+                                                                                 = 1/2 Vd + Vt) for Si and SiGe p-FinFETs (Ldesign =20
+  CMOS logic circuit operation [8]. To better evaluate the
+                                                                                 nm) at 25Co [8].
+  circuit degradation, AC HCI stress followed by NBTI
+  and subsequent off-state HCI stress is also studied.
+                                                                                 For Si p-FinFETs, HCS leads to a reduction in all three
+  2. Experimental Details                                                        current components, indicating generation of Nit and
+                                                                                 hole trapping. ¨Idsat% is mitigated compared to
+  Test samples are p-type Si1-xGex (x = 20%) channel bulk                        ¨Issat% since the defects located in pinch-off region
+  FinFETs using same test vehicle as described in [9]. DC                        near drain side do not participate in carrier transport.
+
+
+
+
+       978-1-5090-6625-4/17/$31.00 ©2017 IEEE                              666
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:59:59 UTC from IEEE Xplore. Restrictions apply.
+  Note that the negative ¨Idsat% level implies current                           trapping is the dominant degradation mechanism, the
+  enhancement due to electron trapping at short stress time.                     Ioff change and Idsat increase are one-to-one correlated
+  On the contrary, Idsat increases monotonically with tstress                    regardless of the stress Vd/Vg conditions. This enables
+  in SiGe p-FinFETs, suggesting the dominance of hot                             the projection of Ioff-limited-device-lifetime by
+  electrons during HCS. Idlin and Issat reduce at first,                         modeling of ¨Idsat%. It is also worth noting that 1) little
+  followed by an increase, and decrease again owing to the                       change in Ioff (due to positive ¨Vth) at low to moderate
+  competing contributions from Nit, hole and electron                            level of electron trapping (¨Idsat% increase); 2) Ioff
+  trapping. Enhanced electron injection/trapping in SiGe                         rises sharply after certain level of ¨Idsat% is reached,
+  vs. Si can be explained by: (1) lower electron injection                       when enough electrons are trapped near drain to invert
+  barrier and higher hole injection barrier owing to                             the surface and cause substrate punch through.
+  different conduction and valence band alignment in SiGe
+  vs. Si pFETs [4]; (2) magnified electron capture
+  probability in tri-gate architecture [10]; (3) vulnerability
+  to HEIP at aggressively scaled gate length; (4)
+  potentially higher density of pre-existing defects in
+  IL/high-k on SiGe vs. Si substrate; (5) enhanced impact
+  ionization in SiGe vs. Si due to smaller band gap, longer
+  mean free path for holes, and lower impact ionization
+  threshold energy for holes [11].
+  As shown in Fig. 2, mid-Vg HCS at higher stress Vd can
+  lead to HEIP in short channel SiGe p-FinFETs. The
+  drastic Ioff increase is attributed to hot electrons injected
+  into the gate oxide or STI region [6]. The trapped
+  electrons invert the surface near drain or at the corner of
+  the transistor and reduce the effective channel length of
+  pMOSFETs [7].
+                                                                                 Figure 3. Idsat enhancement as a function of stress time
+                                                                                 during low-to-mid-Vg HCS (|Vg|  1/2 |Vd|) for various
+                                                                                 stress conditions, showing log (t) dependence [8].
+
+
+
+
+  Figure 2. |Idlin| -Vg before and after mig-Vg HCS in
+  SiGe p-FinFETs. Ioff dramatically increases after
+  mid-Vg HCS due to channel shortening effect [8].
+
+  The evolution of |¨Idsat%| and Ioff/Ioff0 for mid-Vg
+  HCS (|Vg|  ½ |Vd|) over a wide range of stress Vd/Vg                          Figure 4. Ioff/Ioff0 increase as a function of stress time
+  in SiGe p-FinFETs (Ldesign = 20nm) are shown in Fig.                           during mid-Vg HCI (|Vg|  ½ |Vd|) for various stress
+  3 and Fig. 4 respectively. It is not unexpected to see                         conditions [8].
+  |¨Idsat%|      following     approximately     logarithmic
+  dependence on tstress due to the logarithmic growth of the
+                                                                                 We apply the following measurement sequence to study
+  electron trapping region (length) near the drain [12].
+                                                                                 the recovery or compensation of electron trapping during
+  Ioff/Ioff0 as a function of |¨Idsat%| is plotted in Fig. 5.
+                                                                                 negative Vg stress stage and the recharging effect during
+  We can see that for low-to-mid-Vg HCS, when electron
+                                                                                 off-state HCI stage:
+
+
+
+
+                                                                           667
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:59:59 UTC from IEEE Xplore. Restrictions apply.
+  (1) Mid-Vg HCI in SiGe p-FinFETs for electron trapping                         AC HC stresses were performed to better evaluate the
+  (2) Recovery at Vg=Vd=Vs=0 V                                                   circuit degradation of SiGe p-FinFETs. The frequency
+                                                                                 dependence of AC HCD are shown in Fig. 7. We can see
+  (3) Recovery at Vg = - 1.4V and Vd = Vs = 0 V                                  that HCD has little frequency dependence within the
+  (4) Off-State stress at Vg=Vs =0V Vd= -1.4 V                                   measurement range (102 Hz ~ 105 Hz). The impact from
+  The NBTI and off-state conditions were carefully chosen                        gate voltage during the pulse off time is illustrated in Fig.
+  to avoid detectable hole or electron trapping in                               8. The Idsat change reduces with increasing recovery
+  unstressed devices. Evolution of |¨Idsat%| is plotted in                       voltage, indicating the electron trapping caused by HCI
+  Fig. 6. De-trapping of electrons happens once the HCI                          can be recovered during the NBTI stage in each AC
+  stress is removed. The de-trapping process can be                              cycle. To stress the device with the similar sequence as
+  accelerated by negative Vg during recovery (NBTI).                             in real circuit operation, we propose an AC test
+  Only a small fraction of the defects vacated during                            procedure (Fig. 9) including HCI /NBTI / off-state HCI
+  recovery stage can be refilled by the off-state stress. The                    stages in one cycle. In each cycle, durations of NBTI
+  refill of defects saturates in a very short time. This                         (tNBTI) and off-state HCI stages (toff-state) are set to be
+  indicates a large portion of the electrons trapped in SiGe                     equal. The proportion of HCI stress time (tHCI = tAC – 2*
+  p-FinFETs during switching will be recovered during                            tNBTI) to total AC period (tAC) is tuned in the study, and
+  typical CMOS logic circuit operation.                                          its impact is plotted in Fig. 10. We can see that the
+                                                                                 magnitude of current enhancement reduces as we shorten
+                                                                                 the HC time. The electron trapping caused by HCI is
+                                                                                 largely compensated by subsequent NBTI when HCI
+                                                                                 time is reduced to 2% of the total AC cycle.
+
+
+
+
+  Figure 5. Ioff/Ioff0 vs |¨Idsat%| showing one to one
+  correlation for various stress conditions and stress time
+  as shown in Fig 3. and Fig 4. [8].
+                                                                                 Figure 7. Frequency dependence of mid-Vg AC HCD
+                                                                                 in SiGe p-FinFETs.
+
+
+
+
+  Figure 6. |¨Idsat%| evolution during recovery at Vg =Vd
+  = 0 V, NBTI recovery at Vg = - 1.4V, and subsequent
+  off-state HCS at Vd = -1.4V (Ldesign = 20nm) [8].                              Figure 8. Dependence of AC HCD on gate voltage
+                                                                                 during pulse off time.
+
+
+
+
+                                                                           668
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:59:59 UTC from IEEE Xplore. Restrictions apply.
+  4. Summary                                                                     References
+
+                                                                                       [1]  S. Krishnan, et al., IEDM, p.634, 2011.
+  HC reliability was carefully investigated in SiGe channel
+                                                                                       [2]  J. Stathis, et al., P.20.26.21, IEDM, 2014
+  p-FinFETs. We found that hot electron injection becomes
+                                                                                       [3]  P. Srinivasan, et al., IRPS, 6.A.3, 2014.
+  the dominant degradation mechanism for low- and
+                                                                                       [4]  J. Franco, et al., IRPS, 2F.4, 2015.
+  mid-Vg biases in ultra-scaled SiGe p-FinFETs and can
+                                                                                       [5]  N. Parihar, et al., IRPS, 2D.4, 2017
+  increase Ioff and induce HEIP. AC HCS down to 100 ns
+                                                                                       [6]  M. Koyanagi, et al., TED, Vol. 34, No. 4,
+  pulse-on time with/without off-state HCI in each cycle                                    p.839,1987.
+  showed that HEIP effect can be recovered during the                                  [7] J. K. Lee. et al., SSDRC , p.467-70, 2001.
+  NBTI stress though a small portion of the recovered                                  [8] M. Wang, et al., IEDM, 15.4, 2016
+  defects can be refilled during the off-state HC stage.                               [9] D. Guo, et al., VLSI-Technology 2016.
+                                                                                       [10] S. Ramey, etal., IRPS, 4C.5, 2013.
+                                                                                       [11] K. Yeom, J. Appl. Phys, 80, 6773, 1996
+                                                                                       [12] M. Broa, et al., TED, p.1184, 1994
+
+
+
+
+  Figure 9. Schematic of AC test procedure including
+  HCI /NBTI / off-state HCI in one cycle.
+
+
+
+
+  Figure 10.          The impact of tHCI / tAC on device
+  degradation.
+
+  Acknowledgments
+
+  This work was performed by the research and
+  development alliance teams at various IBM research and
+  development facilities.
+
+
+
+
+                                                                           669
+Authorized licensed use limited to: Birla Institute of Technology & Science. Downloaded on May 23,2026 at 13:59:59 UTC from IEEE Xplore. Restrictions apply.
+
