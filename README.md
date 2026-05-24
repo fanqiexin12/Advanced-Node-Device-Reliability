@@ -36,6 +36,10 @@
 Advanced-Node-Device-Reliability/
 ├── README.md                              # 项目说明
 ├── batch6_advanced_node.md                # 11 篇论文逐篇精读 + 综合提炼 (823行)
+├── deliverables/                          # 汇报交付物
+│   ├── advanced_node_reliability_report.md
+│   ├── advanced_node_reliability_report.docx
+│   └── advanced_node_reliability_slides.pptx
 ├── paper/                                 # 11 篇原始论文 (PDF)
 │   ├── BTI_reliability_of_advanced_gate_stacks_for_Beyond-Silicon_devices*.pdf
 │   ├── BTI_reliability_of_high-mobility_channel_devices_SiGe_Ge_and_InGaAs.pdf
